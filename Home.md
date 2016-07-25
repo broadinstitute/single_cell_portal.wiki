@@ -7,4 +7,4 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initia
 - Overviews of studies and subsets of cells can be visualized as ordinations of cells with annotations describing substructure.
 - Panels of marker genes can be visualized throughout a full study or within sub-clusters of cells.
 - The expression of individual genes can be viewed within study cohorts or sub-clusters, as well as, throughout ordinations of cells painted by the gene's expression.
-- Study data, metadata, lists of marker gene panels, clusters of interest, and tailored ordinations of cells can all be made available by the original study's authors.
+- Study data, metadata, lists of marker gene panels, clusters of interest, and tailored ordinations of cells can all be made available by the original study's authors to directly download from the study.
