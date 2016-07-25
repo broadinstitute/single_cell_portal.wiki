@@ -3,7 +3,10 @@ Several files are associated with uploading studies. Each section here describes
 # Primary Sequencing Files
 ## Fastq
 
+Fastq files contain sequence and sequence quality information. 
 
+
+To learn more about fastq files and their format try [this Wikipedia Entry](https://en.wikipedia.org/wiki/FASTQ_format).
 
 # Analysis Description Files
 ## Cluster Coordinates File
