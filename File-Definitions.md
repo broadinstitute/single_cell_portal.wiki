@@ -7,6 +7,8 @@ Fastq files contain sequence and sequence quality information. We encourage you 
 
 To learn more about fastq files and their format try [this Wikipedia Entry](https://en.wikipedia.org/wiki/FASTQ_format).
 
+**Note:** Not required for study visualization.
+
 # Analysis Description Files
 ## Cluster Coordinates File
 
