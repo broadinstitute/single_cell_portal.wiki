@@ -10,4 +10,5 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initia
 - Study data, metadata, lists of marker gene panels, clusters of interest, and tailored ordinations of cells can all be made available by the original study's authors to directly download from the study.
 
 To try out the portal go to https://portals.broadinstitute.org/single_cell
+
 To read more about the BRIAN Initiative please explore http://www.braininitiative.nih.gov/
