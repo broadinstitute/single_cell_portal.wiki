@@ -3,6 +3,8 @@ Several files are associated with uploading studies. Each section here describes
 # Primary Sequencing Files
 ## Fastq
 
+
+
 # Analysis Description Files
 ## Cluster Coordinates File
 
@@ -21,3 +23,7 @@ Several files are associated with uploading studies. Each section here describes
 ## Marker Gene Lists
 
 [Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
+
+## Other
+
+There is an option to upload an "Other" type file. Please use this to upload files you find important to communicate or document the findings of your study that are not supported specifically. Please make sure the description of the file is clear so other scientists can interpret the file correctly.
