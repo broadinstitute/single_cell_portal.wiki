@@ -38,3 +38,5 @@ To learn more about fastq files and their format try [this Wikipedia Entry](http
 ## Other
 
 There is an option to upload an "Other" type file. Please use this to upload files you find important to communicate or document the findings of your study that are not supported specifically. Please make sure the description of the file is clear so other scientists can interpret the file correctly.
+
+**Note:** Not required for study visualization.
