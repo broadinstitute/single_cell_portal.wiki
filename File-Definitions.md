@@ -1,9 +1,9 @@
 Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can also be received as a part of study downloads.
 
 # Primary Sequencing Files
-## Fastq
+## Fastq.gz
 
-**Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. We encourage you to load primary fastq files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq file or a link to human fastq files in an external archive are both supported. When loading data it is possible to set a date for data before which download is not allowed. This "embargo" period can be used if you want to load data into the study for the review process but not want the data to be downloaded until acceptance of the reviewed publication.
+**Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. Fastq files must be gzip compressed before uploading. This allows faster uploading and downloading for users of the portal. We encourage you to load primary fastq.gz files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq.gz file or a link to human fastq files in an external archive are both supported. When loading data it is possible to set a date for data before which download is not allowed. This "embargo" period can be used if you want to load data into the study for the review process but not want the data to be downloaded until acceptance of the reviewed publication.
 
 **Format:** To learn more about fastq files and their format try [this Wikipedia entry](https://en.wikipedia.org/wiki/FASTQ_format).
 
