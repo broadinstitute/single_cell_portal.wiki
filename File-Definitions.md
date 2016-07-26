@@ -3,7 +3,7 @@ Several files are associated with uploading studies. Each section here describes
 # Primary Sequencing Files
 ## Fastq
 
-**Purpose:** Fastq files contain sequence and sequence quality information. We encourage you to load primary fastq files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq file or a link to human fastq files in an external archive are both supported. When loading data it is possible to set a date for data before which download is not allowed. This "embargo" period can be used if you want to load data into the study for the review process but not want the data to be downloaded until acceptance of the reviewed publication.
+**Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. We encourage you to load primary fastq files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq file or a link to human fastq files in an external archive are both supported. When loading data it is possible to set a date for data before which download is not allowed. This "embargo" period can be used if you want to load data into the study for the review process but not want the data to be downloaded until acceptance of the reviewed publication.
 
 **Format:** To learn more about fastq files and their format try [this Wikipedia Entry](https://en.wikipedia.org/wiki/FASTQ_format).
 
@@ -26,7 +26,7 @@ Several files are associated with uploading studies. Each section here describes
 
 **Purpose:** This file indicates which samples are in which cluster and/or subcluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene expression's, expression is grouped into box plots per cluster.
 
-**Format:** This is a tab
+**Format:** This is a tab delimited file of three columns: cell name, cluster, and subcluster. The first column contains a cell id, the major cluster grouping for the cell, and a subcluster grouping for the cell (if given).
 
 [Example Cluster Assignments File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_assignments_example.txt)
 
@@ -49,6 +49,6 @@ Several files are associated with uploading studies. Each section here describes
 
 ## Other
 
-Purpose: There is an option to upload an "Other" type file. Please use this to upload files you find important to communicate or document the findings of your study that are not supported specifically. Please make sure the description of the file is clear so other scientists can interpret the file correctly.
+**Purpose:** There is an option to upload an "Other" type file. Please use this to upload files you find important to communicate or document the findings of your study that are not supported specifically. Please make sure the description of the file is clear so other scientists can interpret the file correctly.
 
 **Note:** Not required for study visualization.
