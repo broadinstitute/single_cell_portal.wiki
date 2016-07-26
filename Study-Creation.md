@@ -1,0 +1,1 @@
+A study can be set to public or private
