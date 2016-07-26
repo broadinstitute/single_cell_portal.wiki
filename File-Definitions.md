@@ -12,6 +12,8 @@ To learn more about fastq files and their format try [this Wikipedia Entry](http
 # Analysis Description Files
 ## Cluster Coordinates File
 
+This file creates the main ordination of cells in the study. This is a tab delimited file of three columns: cell name, x coordinate, and y coordinate.
+
 [Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_coordinates_example.txt)
 
 **Note:** Required for study visualization.
