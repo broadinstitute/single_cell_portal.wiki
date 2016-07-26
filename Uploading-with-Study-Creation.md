@@ -27,3 +27,6 @@
 ## Step 7. Miscellaneous
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7.png)
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_button.png)
+
+## Finished!
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_finished_1.png)
