@@ -14,7 +14,7 @@ A study can be set to private or public. Data can be private, public, or embargo
 
 # Creating a Study
 ## Start at the portal home page.
-[Visit the site here]()
+[Visit the site here](https://portals.broadinstitute.org/single_cell)
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/home_site.png)
 
 ## Login
