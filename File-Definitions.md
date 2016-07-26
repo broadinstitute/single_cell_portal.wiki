@@ -36,9 +36,9 @@ Several files are associated with uploading studies. Each section here describes
 
 ## Expression Matrices
 
-**Purpose:**
+**Purpose:** This file contains the RNA-Seq expression of a study. The values are used throughout the study in many visualizations. Although the form of the expression data is ultimately up to the author of the study, we recommend some variant of log(TPM +1).
 
-**Format:**
+**Format:** This is a tab delimited file; columns as cells, rows as genes. The upper left corner should be "Gene". the first column and first row should be gene ids and cell ids respectively.
 
 [Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_matrix_example.txt)
 
