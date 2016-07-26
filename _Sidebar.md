@@ -1,5 +1,6 @@
 1. [Overview](https://github.com/broadinstitute/single_cell_portal/wiki)
 2. [Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation)
+   - [Overview and Permissions](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation)
 3. [Uploading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Data)
 4. [File Definitions](https://github.com/broadinstitute/single_cell_portal/wiki/File-Definitions)
 5. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
