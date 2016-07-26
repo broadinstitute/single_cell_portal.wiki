@@ -15,10 +15,12 @@ A study can be set to private or public. Data can be private, public, or embargo
 # Creating a Study
 ## Start at the portal home page.
 [Visit the site here](https://portals.broadinstitute.org/single_cell)
+
+Click "+ Add a Study" which will ask you to log in if you have not already. 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/home_site.png)
 
 ## Login
-Click "+ Add a Study" which will ask you to log in if you have not already. Either login with your google account or create an account for the portal.
+Either login with your google account or create an account for the portal.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/log_in.png)
 
 ## After Login Add a Study
@@ -31,7 +33,7 @@ Give your study a name and describe the study. The description will be prominent
 
 ## Set Study Permissions
 Indicate if the study is private (only seen by the authors and those given permission) or public (seen by all).
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study_permission.png)
 
 ## Set Data Embargo if Needed
 Select a time in the calendar after when data associated with the study can be downloaded. This is **not** a required step. Private data is always private, no matter embargo status. This only affects public data.
