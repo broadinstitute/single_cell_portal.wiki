@@ -9,6 +9,6 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initia
 - The expression of individual genes can be viewed within study cohorts or sub-clusters, as well as, throughout ordinations of cells painted by the gene's expression.
 - Study data, metadata, lists of marker gene panels, clusters of interest, and tailored ordinations of cells can all be made available by the original study's authors to directly download from the study.
 
-Visit the portal at https://portals.broadinstitute.org/single_cell
+Explore the portal at https://portals.broadinstitute.org/single_cell
 
-To read more about the BRIAN Initiative please explore http://www.braininitiative.nih.gov/
+To read more about the BRIAN Initiative please visit http://www.braininitiative.nih.gov/
