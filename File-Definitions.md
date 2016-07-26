@@ -24,7 +24,7 @@ Several files are associated with uploading studies. Each section here describes
 
 ## Cluster Assignments
 
-**Purpose:** This file indicates which samples are in which cluster and/or subcluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene expression's, expression is grouped into box plots per cluster.
+**Purpose:** This file indicates which samples are in which cluster and/or subcluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene expression's, expression is grouped into box plots per cluster. Optional subclusters can be defined; subclusters are used in tiered analysis when, after clusters large clusters are determined, clusters are decomposed to groups of finer resolution.
 
 **Format:** This is a tab delimited file of three columns: cell name, cluster, and subcluster. The first column contains a cell id, the major cluster grouping for the cell, and a subcluster grouping for the cell (if given).
 
@@ -34,16 +34,27 @@ Several files are associated with uploading studies. Each section here describes
 
 **Note:** Required for study visualization.
 
-
 ## Expression Matrices
 
+**Purpose:**
+
+**Format:**
+
 [Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_matrix_example.txt)
+
+![](Expression Matrices)
 
 **Note:** Required for study visualization.
 
 ## Marker Gene Lists
 
+**Purpose:**
+
+**Format:**
+
 [Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
+
+![](Gene Lists)
 
 **Note:** Required for study visualization.
 
