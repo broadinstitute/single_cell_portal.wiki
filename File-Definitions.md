@@ -14,26 +14,26 @@ To learn more about fastq files and their format try [this Wikipedia Entry](http
 
 [Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_coordinates_example.txt)
 
-**Note:** 
+**Note:** Required for study visualization.
 
 ## Cluster Assignments
 
 [Example Cluster Assignments File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_assignments_example.txt)
 
-**Note:** 
+**Note:** Required for study visualization.
 
 
 ## Expression Matrices
 
 [Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_matrix_example.txt)
 
-**Note:**
+**Note:** Required for study visualization.
 
 ## Marker Gene Lists
 
 [Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
 
-**Note:** 
+**Note:** Required for study visualization.
 
 ## Other
 
