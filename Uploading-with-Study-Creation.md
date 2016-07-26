@@ -12,5 +12,3 @@
 ## Step 6. Fastq Data
 
 ## Step 7. Miscellaneous
-
-# Uploading After Study Creation
