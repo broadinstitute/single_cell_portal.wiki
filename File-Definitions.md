@@ -1,4 +1,4 @@
-Several files are associated with uploading studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can also be received as a part of study downloads.
+Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can also be received as a part of study downloads.
 
 # Primary Sequencing Files
 ## Fastq
