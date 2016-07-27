@@ -82,7 +82,7 @@
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_add_url.png)
 
 ***To add additional files select "+ Add a Fastq File", when complete select "Next".***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_next.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_add_another.png)
 
 ## Step 7. Miscellaneous
 
