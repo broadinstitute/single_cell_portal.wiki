@@ -18,9 +18,9 @@
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2_button.png)
 
 **Note:** "Skip" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2_button.png)
 
 ## Step 3. Expression Matrix
 
@@ -28,9 +28,9 @@
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_3.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_3_button.png)
 
 **Note:** "Skip" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_3_button.png)
 
 ## Step 4. Sub-Cluster Coordinates
 
