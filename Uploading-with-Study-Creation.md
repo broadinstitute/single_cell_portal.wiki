@@ -78,6 +78,9 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_button.png)
 
+***To complete the upload process, click "Finished".*** You will always be able to come back to your study to add and remove files.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_finished.png)
+
 ## Finished!
 
 ***Done! You will now see a summary your study.*** This will cover different files, some information in your files like clusters, and study permissions. If you loaded the required visualization files you may click on "View Study" and explore your data online!
