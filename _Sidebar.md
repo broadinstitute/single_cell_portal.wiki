@@ -8,3 +8,4 @@
    - [Uploading after Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-after-Study-Creation)
 4. [File Definitions](https://github.com/broadinstitute/single_cell_portal/wiki/File-Definitions)
 5. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
+6. [Sharing Private Studies]()
