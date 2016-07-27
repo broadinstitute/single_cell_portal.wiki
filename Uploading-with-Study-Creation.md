@@ -42,12 +42,20 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5_button.png)
 
-## Step 6. Fastq.gz Data
+## Step 6. Fastq.gz Data (Non-human)
 
 ***Upload one or more compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_button.png)
+
+## Step 6. Fastq.gz Data (Human)
+
+***The portal should not store human sequence data, this should be stored in an external biological sequence archive of your choice and then linked to your portal study.*** After securely storing the data in an external repository, you may link that repository here. To store a link, write a description of what is being linked to and then enter the URL to the sample in the external repository.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6.png)
+
+***Click "Start Upload", this will begin the upload of the file.***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_button.png)
 
 ## Step 7. Miscellaneous
