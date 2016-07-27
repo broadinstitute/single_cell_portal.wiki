@@ -3,7 +3,7 @@
    - [Overview and Permissions](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Overview-and-Permission)
    - [Creating a Study](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation)
 3. [Uploading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Data)
-   - [Uploading Overview](https://github.com/broadinstitute/single_cell_portal/wiki/Upload-Overview)
+   - [Upload Wizard Overview](https://github.com/broadinstitute/single_cell_portal/wiki/Upload-Overview)
    - [Uploading with Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-with-Study-Creation)
    - [Uploading after Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-after-Study-Creation)
 4. [File Definitions](https://github.com/broadinstitute/single_cell_portal/wiki/File-Definitions)
