@@ -64,8 +64,11 @@
 ***The portal should not store human sequence data, this should be stored in an external biological sequence archive of your choice and then linked to your portal study.*** After securely storing the data in an external repository, you may link that repository here. To store a link, select "Yes" for "Primary Human Data?".
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_select_yes.png)
 
-***Add the link (URL) to the file and a description of the sequenced sample.***
+***Add the link (URL) to the file, a description of the sequenced sample, and click "Save".*** 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_add_url.png)
+
+***To add additional files select "+ Add a Fastq File", when complete select "Next".***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_next.png)
 
 ## Step 7. Miscellaneous
 
