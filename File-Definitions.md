@@ -18,8 +18,6 @@ Several files are associated with different aspects of studies. Each section her
 
 [Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_coordinates_example.txt)
 
-![](Main Study Ordination)
-
 **Note:** Required for study visualization.
 
 ## Cluster Assignments
@@ -29,8 +27,6 @@ Several files are associated with different aspects of studies. Each section her
 **Format:** This is a tab delimited file of three columns: cell name, cluster, and subcluster. The first column contains a cell id, the major cluster grouping for the cell, and a subcluster grouping for the cell (if given).
 
 [Example Cluster Assignments File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_assignments_example.txt)
-
-![](Cell Clusters)
 
 **Note:** Required for study visualization.
 
@@ -42,19 +38,15 @@ Several files are associated with different aspects of studies. Each section her
 
 [Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_matrix_example.txt)
 
-![](Expression Matrices)
-
 **Note:** Required for study visualization.
 
 ## Marker Gene Lists
 
-**Purpose:** Panels of genes are often important results in analysis. These can be derived by many methods including differential expression, enrichment analysis, or expert knowledge. Multiple gene lists can be uploaded which will allow others to explore the expression pattern the set of genes in the list. These panels of genes will be visualized as their average group expression within cluster or subclusters of cells.
+**Purpose:** Panels of genes are often important results in analysis. These can be derived by many methods including differential expression, enrichment analysis, or expert knowledge. Multiple gene lists can be uploaded which will allow others to explore the expression pattern the set of genes in the list. These panels of genes will be visualized as their average group expression within cluster or sub-clusters of cells.
 
-**Format:** This is a tab delimited file of at least 2 columns. The first column is the genes. The next columns are the average expression of the genes in a cluster or subcluster. There can be many columns representing different cluster or subclusters.
+**Format:** This is a tab delimited file of at least 2 columns. The first column is the genes. The next columns are the average expression of the genes in a cluster or sub-cluster. There can be many columns representing different cluster or sub-clusters.
 
 [Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
-
-![](Gene Lists)
 
 **Note:** Required for study visualization.
 
