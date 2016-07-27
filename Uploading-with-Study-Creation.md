@@ -55,4 +55,6 @@
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_button.png)
 
 ## Finished!
+
+***Done! You will now see a summary your study.*** This will cover different files, some information in your files like clusters, and study permissions. If you loaded the required visualization files you may click on "View Study" and explore your data online!
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_finished_1.png)
