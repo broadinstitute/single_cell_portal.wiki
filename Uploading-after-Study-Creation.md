@@ -11,10 +11,11 @@ After a study is created all files can be updated and new files can be added to 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_after_select_upload.png)
 
 ## Select the File of Interest
-***Select he file of interest to update in the top of the wizard.*** If the wizard has not yet visited the file type and the file type is not clickable you can also click "Skip" or "Next" to progress the wizard to the file type.***
+***Select the file of interest to update in the top of the wizard.*** If the wizard has not yet visited the file type and the file type is not clickable you can also click "Skip" or "Next" to progress the wizard to the file type.***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_after_select_file.png)
 
 ## Add a New File or Update
+***Click "Add a Fastq File" to add an additional fastq.gz file.*** Additionally, you can click "Delete" to remove already uploaded files.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_after_add_fastq.png)
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_after_add_new_fastq_b.png)
