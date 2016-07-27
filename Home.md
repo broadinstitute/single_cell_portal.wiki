@@ -1,5 +1,7 @@
 # Single-Cell Portal Overview
 
+**Please note the portal and wiki are in Beta! Your feedback is so valuable and thank you!**
+
 Welcome!
 
 The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initiative is part of a presidential directive to harness and develop technologies to better understand the brain The Single-cell RNA-Seq Portal for Brain Research was developed to facilitate sharing scientific results, and disseminate datasets resulting from the NIH's BRAIN initiative. 
