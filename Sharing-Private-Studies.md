@@ -21,9 +21,11 @@ While a study is in progress it can be private to the owner of the study. As a s
 ***Select "Share Study" to edit sharing.***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_5_share_study.png)
 
-***Update user information.*** Please supply the email they are using in the portal. Select "View" if the user should only see the study; select "Edit" if the user should be able to see and change the study.
+***Update user information and click "Update Study".*** Please supply the email they are using in the portal. Select "View" if the user should only see the study; select "Edit" if the user should be able to see and change the study.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_6_add_email.png)
 
-
+***Select "Show Details" to look at the study information.***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_7_select_to_confirm.png)
+
+***Scroll to the bottom of the page to confirm the user is added.***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_8_confirm.png)
