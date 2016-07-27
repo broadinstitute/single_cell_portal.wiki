@@ -1,7 +1,7 @@
 # Uploading During Study Creation
 ## Step 1. Cluster Assignments
-Load the cluster assignment file by writing a description of the clusters and choosing a file to upload. The description of the cluster could comment of the biology being displayed and the method generating the ordination.
 
+Load the cluster assignment file by writing a description of the clusters and choosing a file to upload.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_1.png)
 
 Select your file and click "Open".
@@ -11,24 +11,33 @@ Click "Start Upload", this will begin the upload of the file. This step could ta
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_1_button.png)
 
 ## Step 2. Primary Cluster Coordinates
+
+Load the primary cluster coordinates file by writing a description of the ordination and choosing a file to upload. The description on the cluster could comment of the biology being displayed and the method generating the ordination. This will be the main visualization showing the relationship between all cells in the study.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2.png)
 
 Click "Start Upload", this will begin the upload of the file. This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2_button.png)
 
 ## Step 3. Expression Matrix
+
+Load the expression matrix file by writing a description of the matrix and choosing a file to upload. The description of the matrix could comment on the study (biology / treatments) and technology generating the measurements. You may also want to mention the units of the expression being uploaded.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_3.png)
 
 Click "Start Upload", this will begin the upload of the file. This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_3_button.png)
 
 ## Step 4. Sub-Cluster Coordinates
+
+
+Load one or many sub-cluster coordinates files by writing a description of the file and choosing a file to upload. This file is not required unless you studied subsets of cells in the study in addition to all cells in the study as a whole. Often groups of cells are identified as a population sharing biology that is interesting and are studied separately to explore finer resolution within that population. This file allows you to show an ordination of such a sub-cluster.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_4.png)
 
 Click "Start Upload", this will begin the upload of the file. This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_4_button.png)
 
 ## Step 5. Marker Gene Lists
+
+Load one or many maker gene lists by writing a description of the file and choosing a file to upload. Panels of genes are important results from transcriptome analysis. Many types of analysis produce a list or group of genes including panels that discriminate biological groupings or express in interesting or novel ways.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5.png)
 
 Click "Start Upload", this will begin the upload of the file. This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
