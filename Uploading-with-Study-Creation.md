@@ -42,7 +42,9 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5_button.png)
 
-## Step 6. Fastq Data
+## Step 6. Fastq.gz Data
+
+***Upload one or more compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
