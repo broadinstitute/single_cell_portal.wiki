@@ -4,12 +4,12 @@ Study data is housed and can be downloaded directly from the portal. This data c
 
 # To Download 
 ## Select the Study to Download From
-View studies by clicking on the Upper left hand corner text "Single Cell Portal" and then select your study of interest.
+View studies by clicking on the upper left corner text "Single Cell Portal" and then select your study of interest.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/download_select_study.png)
 
 ## Open Download Data Area
 
-Select "Download [Study Name] Data" to view the data available for download.
+Click on "Download [Study Name] Data" to view the data available for download.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/download_select_download.png)
 
 ## Download Data
