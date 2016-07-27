@@ -6,7 +6,7 @@ Creating a study makes a space in the portal for others to download and interact
 
 A study can be set to private or public. Data can be private, public, or embargoed. These permissions are under the control of the owner of the study.
 
-**Private Studies** A private study (and associated data) can not be seen by anyone who has not been given access to the study by the authors. It is possible to keep a study private and share the study to targeted individuals while keeping the study private to others. [Read More Here]()
+**Private Studies** A private study (and associated data) can not be seen by anyone who has not been given access to the study by the authors. It is possible to keep a study private and share the study to targeted individuals while keeping the study private to others. [Read More Here](https://github.com/broadinstitute/single_cell_portal/wiki/Sharing-Private-Studies)
 
 **Public Studies** A public study (and associated data) can be seen by and downloaded by anyone visiting the site.
 
