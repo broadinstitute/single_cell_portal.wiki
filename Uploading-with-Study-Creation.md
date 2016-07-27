@@ -34,6 +34,9 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_4_button.png)
 
+***When finished uploading files, click next.***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_4_next.png)
+
 ## Step 5. Marker Gene Lists
 
 ***Load one or many maker gene lists by writing a description of the file and choosing a file to upload.*** Panels of genes are important results from transcriptome analysis. Many types of analysis produce a list or group of genes including panels that discriminate biological groupings or express in interesting or novel ways.
@@ -42,6 +45,9 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5_button.png)
 
+***When finished uploading files, click next.***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5_next.png)
+
 ## Step 6. Fastq.gz Data (Non-human)
 
 ***Upload one or more compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
@@ -49,6 +55,9 @@
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_button.png)
+
+***When finished uploading files, click next.***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_next.png)
 
 ## Step 6. Fastq.gz Data (Human)
 
