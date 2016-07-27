@@ -68,7 +68,7 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_button.png)
 
-***When finished uploading files, click "Next".***
+***To add additional files select "+ Add a Fastq File", when complete select "Next.***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_next.png)
 
 ## Step 6. Fastq.gz Data (Human)
