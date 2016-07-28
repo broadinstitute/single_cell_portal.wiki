@@ -40,11 +40,11 @@ Several files are associated with different aspects of studies. Each section her
 
 **Note:** Required for study visualization.
 
-## Marker Gene Lists
+## Gene Lists
 
-**Purpose:** Panels of genes are often important results in analysis. These can be derived by many methods including differential expression, enrichment analysis, or expert knowledge. Multiple gene lists can be uploaded which will allow others to explore the expression pattern the set of genes in the list. These panels of genes will be visualized as their average group expression within cluster or sub-clusters of cells.
+**Purpose:** Panels of genes are often important results in analysis. These can be derived by many methods including differential expression, enrichment analysis, or expert knowledge. Multiple gene lists can be uploaded which will allow others to explore the expression pattern of the set of genes in the list. Parts of the portal will visualize these panels of genes as a group expression within clusters or sub-clusters of cells (eg. using boxplots). Given clusters, the expression of genes in the cluster is under the control of the author and supplied in this file. Different authors may wish to use different methods to define a measurement that works like an average gene expression in each cluster for the gene.
 
-**Format:** This is a tab delimited file of at least 2 columns. The first column is the genes. The next columns are the average expression of the genes in a cluster or sub-cluster. There can be many columns representing different cluster or sub-clusters.
+**Format:** This is a tab delimited file of at least 2 columns. The first column contains the gene names. The next columns are the measurement (like an average expression) of the genes in a cluster or sub-cluster (the details of this summary measurement are up to the author of the study). There can be many columns representing different clusters or sub-clusters.
 
 [Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
 
