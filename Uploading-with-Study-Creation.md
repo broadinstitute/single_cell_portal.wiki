@@ -47,7 +47,7 @@
 
 ## Step 5. Gene Lists
 
-***Load one or many maker gene lists by writing a description of the file and choosing a file to upload.*** Panels of genes are important results from transcriptome analysis. Many types of analysis produce a list or group of genes including panels that discriminate biological groupings or express in interesting or novel ways.
+***Load one or many gene lists by writing a description of the file and choosing a file to upload.*** Panels of genes are important results from transcriptome analysis. Many types of analysis produce a list or group of genes including panels that discriminate biological groupings or express in interesting or novel ways.
 
 **Note:** "Next" will allow you to move forward and not add this type of file. You can add it later.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5.png)
