@@ -3,7 +3,7 @@
 
 ***Load the cluster assignment file by writing a description of the clusters and choosing a file to upload.***
 
-**Note:** "Skip" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
+**Note:** "Skip"/"Next" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_1.png)
 
 ***Select your file and click "Open".***
@@ -16,7 +16,7 @@
 
 ***Load the primary cluster coordinates file by writing a description of the ordination and choosing a file to upload.*** The description on the cluster could comment of the biology being displayed and the method generating the ordination. This will be the main visualization showing the relationship between all cells in the study.
 
-**Note:** "Skip" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
+**Note:** "Skip"/"Next" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
@@ -26,7 +26,7 @@
 
 ***Load the expression matrix file by writing a description of the matrix and choosing a file to upload.*** The description of the matrix could comment on the study (biology / treatments) and technology generating the measurements. You may also want to mention the units of the expression being uploaded.
 
-**Note:** "Skip" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
+**Note:** "Skip"/"Next" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_3.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
