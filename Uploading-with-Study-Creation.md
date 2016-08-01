@@ -34,9 +34,9 @@
 
 ## Step 4. Subcluster coordinates
 
-***Load one or many sub-cluster coordinates files by writing a description of the file and choosing a file to upload.*** This file is not required unless you studied subsets of cells in the study in addition to all cells in the study as a whole. Often groups of cells are identified as a population sharing biology that is interesting and are studied separately to explore finer resolution within that population. This file allows you to show an ordination of such a sub-cluster.
+***Load one or many subcluster coordinates files by writing a description of the file and choosing a file to upload.*** This file is not required unless you studied subsets of cells in the study in addition to all cells in the study as a whole. Often groups of cells are identified as a population sharing biology that is interesting and are studied separately to explore finer resolution within that population. This file allows you to show an ordination of such a subcluster.
 
-**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later.
+**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_4.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
@@ -49,7 +49,7 @@
 
 ***Load one or many gene lists by writing a description of the file and choosing a file to upload.*** Panels of genes are important results from transcriptome analysis. Many types of analysis produce a list or group of genes including panels that discriminate biological groupings or express in interesting or novel ways.
 
-**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later.
+**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
@@ -62,20 +62,20 @@
 
 ***Upload one or more compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
 
-**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later.
+**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6.png)
 
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_button.png)
 
-***To add additional files select "+ Add a Fastq File", when complete select "Next.***
+***To add additional files select "+ Add a Fastq File", when complete select "Next".***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_next.png)
 
 ## Step 6. Fastq.gz data (Human)
 
 ***The portal should not store human sequence data, this should be stored in an external biological sequence archive of your choice and then linked to your portal study.*** After securely storing the data in an external repository, you may link that repository here. To store a link, select "Yes" for "Primary Human Data?".
 
-**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later.
+**Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_select_yes.png)
 
 ***Add the link (URL) to the file, a description of the sequenced sample, and click "Save".*** 
@@ -92,10 +92,10 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_button.png)
 
-***To complete the upload process, click "Finished".*** You will always be able to come back to your study to add and remove files.
+***To complete the upload process, click "Finished".*** You will always be able to come back to your study to add, update, and remove files.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_finished.png)
 
 ## Finished!
 
-***Done! You will now see a summary your study.*** This will cover different files, some information in your files like clusters, and study permissions. If you loaded the required visualization files you may click on "View Study" and explore your data online!
+***Done! You will now see a summary of your study.*** This will cover uploaded files, some information in your files like clusters, and study permissions. If you loaded the required visualization files you may click on "View Study" and explore your data online!
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_finished_1.png)
