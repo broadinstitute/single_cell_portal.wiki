@@ -1,5 +1,5 @@
-# Uploading During Study Creation
-## Step 1. Cluster Assignments
+# Uploading during study creation
+## Step 1. Cluster assignments
 
 ***Load the cluster assignment file by writing a description of the clusters and choosing a file to upload.***
 
@@ -12,7 +12,7 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_1_button.png)
 
-## Step 2. Primary Cluster Coordinates
+## Step 2. Primary cluster coordinates
 
 ***Load the primary cluster coordinates file by writing a description of the ordination and choosing a file to upload.*** The description on the cluster could comment of the biology being displayed and the method generating the ordination. This will be the main visualization showing the relationship between all cells in the study.
 
@@ -22,7 +22,7 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2_button.png)
 
-## Step 3. Expression Matrix
+## Step 3. Expression matrix
 
 ***Load the expression matrix file by writing a description of the matrix and choosing a file to upload.*** The description of the matrix could comment on the study (biology / treatments) and technology generating the measurements. You may also want to mention the units of the expression being uploaded.
 
@@ -32,7 +32,7 @@
 ***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_3_button.png)
 
-## Step 4. Sub-Cluster Coordinates
+## Step 4. Subcluster coordinates
 
 ***Load one or many sub-cluster coordinates files by writing a description of the file and choosing a file to upload.*** This file is not required unless you studied subsets of cells in the study in addition to all cells in the study as a whole. Often groups of cells are identified as a population sharing biology that is interesting and are studied separately to explore finer resolution within that population. This file allows you to show an ordination of such a sub-cluster.
 
@@ -45,7 +45,7 @@
 ***When finished uploading files, click "Next".***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_4_next.png)
 
-## Step 5. Gene Lists
+## Step 5. Gene lists
 
 ***Load one or many gene lists by writing a description of the file and choosing a file to upload.*** Panels of genes are important results from transcriptome analysis. Many types of analysis produce a list or group of genes including panels that discriminate biological groupings or express in interesting or novel ways.
 
@@ -58,7 +58,7 @@
 ***When finished uploading files, click "Next".***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5_next.png)
 
-## Step 6. Fastq.gz Data (Non-human)
+## Step 6. Fastq.gz data (Non-human)
 
 ***Upload one or more compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
 
@@ -71,7 +71,7 @@
 ***To add additional files select "+ Add a Fastq File", when complete select "Next.***
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_next.png)
 
-## Step 6. Fastq.gz Data (Human)
+## Step 6. Fastq.gz data (Human)
 
 ***The portal should not store human sequence data, this should be stored in an external biological sequence archive of your choice and then linked to your portal study.*** After securely storing the data in an external repository, you may link that repository here. To store a link, select "Yes" for "Primary Human Data?".
 
