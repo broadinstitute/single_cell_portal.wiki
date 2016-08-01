@@ -1,4 +1,4 @@
-# Single-Cell Portal Overview
+# Single-Cell Portal overview
 
 **Please note the portal and wiki are in Alpha! Your feedback is so valuable and thank you!**
 
