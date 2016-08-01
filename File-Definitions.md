@@ -22,9 +22,9 @@ Several files are associated with different aspects of studies. Each section her
 
 ## Cluster assignments
 
-**Purpose:** This file indicates which samples are in which cluster and/or sub-cluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene expression's, expression is grouped into box plots per cluster. Optional sub-clusters can be defined; sub-clusters are used in tiered analysis when, after clusters large clusters are determined, clusters are decomposed to groups of finer resolution.
+**Purpose:** This file indicates which samples are in which cluster and/or subcluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene's expression, expression is grouped into box plots per cluster. Optional subclusters can be defined; subclusters are used in tiered analysis when, after large clusters are determined, clusters are decomposed to subgroups of finer resolution.
 
-**Format:** This is a tab delimited file of three columns: cell name, cluster, and sub-cluster. The first column contains a cell id, the major cluster grouping for the cell, and a sub-cluster grouping for the cell (if given). Please use names and not numbers for the different cluster groupings to better describe what the grouping represents.
+**Format:** This is a tab delimited file of three columns: cell name, cluster, and subcluster. The first column contains a cell id, the major cluster grouping for the cell, and a subcluster grouping for the cell (if given). Please use names and not numbers for the different cluster groupings to better describe what the grouping represents.
 
 [Example Cluster Assignments File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_assignments_example.txt)
 
@@ -32,9 +32,9 @@ Several files are associated with different aspects of studies. Each section her
 
 ## Expression matrices
 
-**Purpose:** This file contains the RNA-Seq expression of a study. The values are used throughout the study in many visualizations. Although the form of the expression data is ultimately up to the author of the study, we recommend some variant of log(TPM +1).
+**Purpose:** This file contains the RNA-Seq expression of a study. The values are used throughout the study in many visualizations. Although the form of the expression data is ultimately up to the author of the study, we recommend some variant of log2(TPM +1).
 
-**Format:** This is a tab delimited file; columns as cells, rows as genes. The upper left corner should be "Gene". The first column and first row should be gene ids and cell ids respectively.
+**Format:** This is a tab or column delimited file; columns as cells, rows as genes. The first column and first row should be gene ids and cell ids respectively.
 
 [Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_matrix_example.txt)
 
@@ -44,7 +44,7 @@ Several files are associated with different aspects of studies. Each section her
 
 **Purpose:** Panels of genes are often important results in analysis. These can be derived by many methods including differential expression, enrichment analysis, or expert knowledge. Multiple gene lists can be uploaded which will allow others to explore the expression pattern of the set of genes in the list. Parts of the portal will visualize these panels of genes as a group expression within clusters or sub-clusters of cells (eg. using boxplots). Given clusters, the expression of genes in the cluster is under the control of the author and supplied in this file. Different authors may wish to use different methods to define a measurement that works like an average gene expression in each cluster for the gene.
 
-**Format:** This is a tab delimited file of at least 2 columns. The first column contains the gene names. The next columns are the measurement (like an average expression) of the genes in a cluster or sub-cluster (the details of this summary measurement are up to the author of the study). There can be many columns representing different clusters or sub-clusters.
+**Format:** This is a tab delimited file of at least 2 columns. The first column contains the gene names. The next columns are the measurement (like an average expression) of the genes in a cluster or subcluster (the details of this summary measurement are up to the author of the study). There can be many columns representing different clusters or subclusters.
 
 [Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
 
