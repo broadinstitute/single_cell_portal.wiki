@@ -1,8 +1,8 @@
-# Study Overview
+# Study overview
 
 Creating a study makes a space in the portal for others to download and interact with your study. This is a great way to support the exploration of a publication by others, as well as, create a web presence for your science (a url is created you can reference in your publication). Data can be added to the study allowing others to download and reproduce analysis.
 
-# Study and Data Permissions
+# Study and data permissions
 
 A study can be set to private or public. Data can be private, public, or embargoed. These permissions are under the control of the owner of the study.
 
