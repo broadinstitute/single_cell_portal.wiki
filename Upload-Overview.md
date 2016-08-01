@@ -1,4 +1,4 @@
-# Overview of the Upload Wizard
+# Overview of the upload wizard
 
 When first creating a study, you will be brought to a wizard to walkthrough data upload. Below highlights key areas of the wizard.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_wizard_detail.png)
