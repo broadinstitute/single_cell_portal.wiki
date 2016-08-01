@@ -1,4 +1,4 @@
-Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can supplied and downloaded as a part of a study. When creating a study, it is possible to set a date before which data can not be downloaded. This "embargo" period can be used if you want to load data into the study for the review process but not allow the data to be downloaded until acceptance of the reviewed publication.
+Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can supplied and downloaded as a part of a study.
 
 # Primary sequencing files
 ## Fastq.gz
