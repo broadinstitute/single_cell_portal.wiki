@@ -1,6 +1,6 @@
 Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can also be received as a part of study downloads.
 
-# Primary Sequencing Files
+# Primary sequencing files
 ## Fastq.gz
 
 **Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. Fastq files must be gzip compressed before uploading. This allows faster uploading and downloading for users of the portal. We encourage you to load primary fastq.gz files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq.gz file or a link to human fastq files in an external archive are both supported. When loading data it is possible to set a date for data before which download is not allowed. This "embargo" period can be used if you want to load data into the study for the review process but not want the data to be downloaded until acceptance of the reviewed publication.
@@ -9,8 +9,8 @@ Several files are associated with different aspects of studies. Each section her
 
 **Note:** Not required for study visualization.
 
-# Analysis Description Files
-## Cluster Coordinates File
+# Analysis description files
+## Cluster coordinates file
 
 **Purpose:** This file creates the main ordination of cells in the study.
 
@@ -20,7 +20,7 @@ Several files are associated with different aspects of studies. Each section her
 
 **Note:** Required for study visualization.
 
-## Cluster Assignments
+## Cluster assignments
 
 **Purpose:** This file indicates which samples are in which cluster and/or sub-cluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene expression's, expression is grouped into box plots per cluster. Optional sub-clusters can be defined; sub-clusters are used in tiered analysis when, after clusters large clusters are determined, clusters are decomposed to groups of finer resolution.
 
@@ -30,7 +30,7 @@ Several files are associated with different aspects of studies. Each section her
 
 **Note:** Required for study visualization.
 
-## Expression Matrices
+## Expression matrices
 
 **Purpose:** This file contains the RNA-Seq expression of a study. The values are used throughout the study in many visualizations. Although the form of the expression data is ultimately up to the author of the study, we recommend some variant of log(TPM +1).
 
