@@ -1,4 +1,4 @@
-Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can supplied and donwloaded as a part of a study.
+Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can supplied and downloaded as a part of a study.
 
 # Primary sequencing files
 ## Fastq.gz
