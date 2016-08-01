@@ -42,7 +42,7 @@ Several files are associated with different aspects of studies. Each section her
 
 ## Gene Lists
 
-**Purpose:** Panels of genes are often important results in analysis. These can be derived by many methods including differential expression, enrichment analysis, or expert knowledge. Multiple gene lists can be uploaded which will allow others to explore the expression pattern of the set of genes in the list. Parts of the portal will visualize these panels of genes as a group expression within clusters or sub-clusters of cells (eg. using boxplots). Given clusters, the expression of genes in the cluster is under the control of the author and supplied in this file. Different authors may wish to use different methods to define a measurement that works like an average gene expression in each cluster for the gene.
+**Purpose:** Panels of genes are often important results in analysis. These can be derived by many methods including differential expression, enrichment analysis, or expert knowledge. Multiple gene lists can be uploaded which will allow others to explore the expression pattern of the set of genes in the list. Parts of the portal will visualize these panels of genes as a group expression within clusters or subclusters of cells (eg. using boxplots). Given clusters, the expression of genes in the cluster is under the control of the author and supplied in this file. Different authors may wish to use different methods to define a measurement that works like an average gene expression in each cluster for the gene.
 
 **Format:** This is a tab delimited file of at least 2 columns. The first column contains the gene names. The next columns are the measurement (like an average expression) of the genes in a cluster or subcluster (the details of this summary measurement are up to the author of the study). There can be many columns representing different clusters or subclusters.
 
@@ -52,6 +52,6 @@ Several files are associated with different aspects of studies. Each section her
 
 ## Other
 
-**Purpose:** There is an option to upload an "Other" type file. Please use this to upload files you find important to communicate or document the findings of your study that are not supported specifically. Please make sure the description of the file is clear so other scientists can interpret the file correctly.
+**Purpose:** There is an option to upload an "Other" type file. Please use this to upload files you find important to communicate or document the findings of your study that are not currently supported. Please make sure the description of the file is clear so other scientists can interpret the file correctly.
 
 **Note:** Not required for study visualization.
