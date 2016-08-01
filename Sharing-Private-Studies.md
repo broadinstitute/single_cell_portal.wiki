@@ -1,6 +1,6 @@
 # Sharing private studies to targeted individuals
 
-While a study is in progress it can be private to the owner of the study. As a study progresses there may be needs to add people to the study or expose the study to study collaborators, while keeping the study private to the general public. It is possible to add individuals to private studies to support this flexibility as your study grows.
+While a study is in progress it can be private to the owner of the study. As a study progresses there may be a need to add people to the study or expose the study to collaborators, while keeping the study private to the general public. It is possible to add individuals to private studies to support this flexibility as your study grows.
 
 ## Accessing study permissions
 
@@ -15,7 +15,7 @@ While a study is in progress it can be private to the owner of the study. As a s
 
 ## Adding a person to the study
 
-***Select "Edit Study".*** This can also be selected from your list of studies when you click on "My Studies" in the upper right corner of the portal.
+***Select "Edit Study".*** This can also be selected from your list of studies after you click on "My Studies" in the upper right corner of the portal.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_4_edit_study.png)
 
 ***Select "Share Study" to edit sharing.***
