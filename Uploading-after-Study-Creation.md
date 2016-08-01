@@ -14,7 +14,7 @@ After a study is created all files can be deleted or updated and new files can b
 ***Select the file of interest to update in the top of the wizard.*** You can also click "Skip" or "Next" to progress the wizard to the file type.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_after_select_file.png)
 
-## Add a new file or update
+## Add a new file or update (as an example, Fastq.gz file)
 ***Click "Add a Fastq File" to add an additional fastq.gz file.*** Additionally, you can click "Delete" to remove already uploaded files.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_after_add_fastq.png)
 
