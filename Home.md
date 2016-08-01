@@ -1,6 +1,6 @@
 # Single-Cell Portal Overview
 
-**Please note the portal and wiki are in Beta! Your feedback is so valuable and thank you!**
+**Please note the portal and wiki are in Alpha! Your feedback is so valuable and thank you!**
 
 Welcome!
 
