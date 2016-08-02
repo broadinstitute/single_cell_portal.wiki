@@ -7,12 +7,19 @@
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/account_creation_select_my_studies.png)
 
 # Step 2. Click to create a new account
+
 ***Select "Sign up" to create a new account.***
+
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/account_creation_select_sign_up.png)
 
 # Step 3. Provide account information.
 
 ***Fill out your email address, a password for the account, and retype the password to confirm. Then click "Sign up".***
 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/account_creation_enter_info.png)
+
 # Step 4. Finished creating account!
 
 ***On successful account creation, you will be brought to your studies overview page.*** If you have need of assistance when creating an account please contact ttickle@broadinstitute.org .
+
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/account_creation_finished.png)
