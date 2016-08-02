@@ -4,6 +4,8 @@
 
 ***At the portal's landing page, click "My Studies".*** [Click here to visit the landing page](https://portals.broadinstitute.org/single_cell).
 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/account_creation_select_my_studies.png)
+
 # Step 2. Click to create a new account
 ***Select "Sign up" to create a new account.***
 
