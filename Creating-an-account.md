@@ -20,6 +20,6 @@
 
 # Step 4. Finished creating account!
 
-***On successful account creation, you will be brought to your studies overview page.*** If you have need of assistance when creating an account please contact ttickle@broadinstitute.org .
+***On successful account creation, you will be brought to your studies overview page.*** If you have need of assistance when creating an account please contact single_cell_portal@broadinstitute.org .
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/account_creation_finished.png)
