@@ -14,3 +14,7 @@ The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initia
 Explore the portal at https://portals.broadinstitute.org/single_cell
 
 To read more about the BRIAN Initiative, please visit http://www.braininitiative.nih.gov/
+
+# Need Help?
+
+Email us at single_cell_portal@broadinstitute.org
