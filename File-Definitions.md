@@ -1,9 +1,11 @@
 Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can supplied and downloaded as a part of a study.
 
 # Primary sequencing files
-## Fastq.gz
+## Fastq.gz or Fastq.tar.gz
 
-**Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. Fastq files must be gzip compressed before uploading. This allows faster uploading and downloading for users of the portal. We encourage you to load primary fastq.gz files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq.gz file or a link to a human fastq file in an external archive are both supported.
+**Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. Fastq files must be gzip compressed before uploading. This allows faster uploading and downloading for users of the portal. We encourage you to load primary fastq.gz files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq.gz file or a link to a human fastq file in an external archive are both supported. 
+
+If you are loading many files, you are welcome to use tarred archives of fastq files. Please make sure they have the extension fastq.tar.gz.
 
 **Format:** To learn more about fastq files and their format try [this Wikipedia entry](https://en.wikipedia.org/wiki/FASTQ_format).
 
@@ -14,7 +16,7 @@ Several files are associated with different aspects of studies. Each section her
 
 **Purpose:** This file creates the main ordination of cells in the study.
 
-**Format:** This is a tab delimited file of three columns: cell name, x coordinate, and y coordinate. Each row of this file is a point in the main study ordination.
+**Format:** This is a tab delimited file of three columns: cell name, x coordinate, and y coordinate. Each row of this file is a point in the main study ordination. When defining cell names, please use alphanumeric characters; underscores are also valid.
 
 [Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_coordinates_example.txt)
 
@@ -24,7 +26,7 @@ Several files are associated with different aspects of studies. Each section her
 
 **Purpose:** This file indicates which samples are in which cluster and/or subcluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene's expression, expression is grouped into box plots per cluster. Optional subclusters can be defined; subclusters are used in tiered analysis when, after large clusters are determined, clusters are decomposed to subgroups of finer resolution.
 
-**Format:** This is a tab delimited file of three columns: cell name, cluster, and subcluster. The first column contains a cell id, the major cluster grouping for the cell, and a subcluster grouping for the cell (if given). Please use names and not numbers for the different cluster groupings to better describe what the grouping represents.
+**Format:** This is a tab delimited file of three columns: cell name, cluster, and subcluster. The first column contains a cell id, the major cluster grouping for the cell, and a subcluster grouping for the cell (if given). Please use names and not numbers for the different cluster groupings to better describe what the grouping represents. When defining cluster names, please use alphanumeric characters; underscores are also valid.
 
 [Example Cluster Assignments File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_assignments_example.txt)
 
@@ -34,7 +36,7 @@ Several files are associated with different aspects of studies. Each section her
 
 **Purpose:** This file contains the RNA-Seq expression of a study. The values are used throughout the study in many visualizations. Although the form of the expression data is ultimately up to the author of the study, we recommend some variant of log2(TPM +1).
 
-**Format:** This is a tab or column delimited file; columns as cells, rows as genes. The first column and first row should be gene ids and cell ids respectively.
+**Format:** This is a tab or column delimited file; columns as cells, rows as genes. The first column and first row should be gene ids and cell ids respectively. When defining ids, please use alphanumeric characters; underscores are also valid.
 
 [Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_matrix_example.txt)
 
