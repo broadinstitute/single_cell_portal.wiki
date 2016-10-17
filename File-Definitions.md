@@ -31,6 +31,7 @@ If you are loading many files, you are welcome to use tarred archives of fastq f
 [Example Cluster Assignments File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_assignments_example.txt)
 
 **Note:** Required for study visualization.
+**Note:** If this file is deleted, so will the cluster coordinates file be deleted. This is to assure both files are updated when one is updated (these are very related files).
 
 ## Expression matrices
 
