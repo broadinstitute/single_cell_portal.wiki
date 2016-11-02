@@ -10,3 +10,4 @@
    - [Uploading with Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-with-Study-Creation)
    - [Uploading after Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-after-Study-Creation)
 7. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
+8. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
