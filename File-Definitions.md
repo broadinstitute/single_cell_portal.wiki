@@ -22,6 +22,12 @@ If you are loading many files, you are welcome to use tarred archives of fastq f
 
 **Note:** Required for study visualization.
 
+```
+# To check the format of your file use the script verify_portal_file.py
+# Requires python 3.x
+python verify_portal_file.py --coordinates_file cluster_coordinates_example.txt
+```
+
 ## Cluster assignments
 
 **Purpose:** This file indicates which samples are in which cluster and/or subcluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene's expression, expression is grouped into box plots per cluster. Optional subclusters can be defined; subclusters are used in tiered analysis when, after large clusters are determined, clusters are decomposed to subgroups of finer resolution.
@@ -33,6 +39,12 @@ If you are loading many files, you are welcome to use tarred archives of fastq f
 **Note:** Required for study visualization.   
 **Note:** If this file is deleted, so will the cluster coordinates file be deleted. This is to assure both files are updated when one is updated (these are very related files).
 
+```
+# To check the format of your file use the script verify_portal_file.py
+# Requires python 3.x
+python verify_portal_file.py --cluster_file cluster_assignments_example.txt
+```
+
 ## Expression matrices
 
 **Purpose:** This file contains the RNA-Seq expression of a study. The values are used throughout the study in many visualizations. Although the form of the expression data is ultimately up to the author of the study, we recommend some variant of log2(TPM +1).
@@ -42,6 +54,12 @@ If you are loading many files, you are welcome to use tarred archives of fastq f
 [Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_matrix_example.txt)
 
 **Note:** Required for study visualization.
+
+```
+# To check the format of your file use the script verify_portal_file.py
+# Requires python 3.x
+python verify_portal_file.py --expression expression_matrix_example.txt
+```
 
 ## Gene lists
 
