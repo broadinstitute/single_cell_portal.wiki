@@ -9,5 +9,6 @@
    - [Upload Wizard Overview](https://github.com/broadinstitute/single_cell_portal/wiki/Upload-Overview)
    - [Uploading with Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-with-Study-Creation)
    - [Uploading after Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-after-Study-Creation)
-7. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
-8. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
+7. [Uploading Many FastQ Files](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Many-Fastq-Files)
+8. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
+9. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
