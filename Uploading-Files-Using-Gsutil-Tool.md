@@ -2,9 +2,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 ## Getting Ready
 
-1. Download Gsutil Tool
-
-The following are the [official install instructions](https://cloud.google.com/storage/docs/gsutil_install) for several operating systems. If you do not have administrative rights to your system, we found the following document's instructions for [installing from a tar archive](http://ec2-54-66-129-240.ap-southeast-2.compute.amazonaws.com/httrack/docs/cloud.google.com/storage/docs/gsutil_install.html) very useful.
+1. Download Gsutil Tool. The following are the [official install instructions](https://cloud.google.com/storage/docs/gsutil_install) for several operating systems. If you do not have administrative rights to your system, we found the following document's instructions for [installing from a tar archive](http://ec2-54-66-129-240.ap-southeast-2.compute.amazonaws.com/httrack/docs/cloud.google.com/storage/docs/gsutil_install.html) very useful.
 
 2. Have your data (eg.fastq.gz files) in a directory you can access with a command line console (terminal program on a Mac).
 
