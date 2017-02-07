@@ -11,7 +11,13 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 ## Let's Upload!
 
 1. Move to your directory
-
     cd /the/path/to/your/directory/holding/your/data
 
-2. 
+2. Authenticate to get access to the bucket.
+    gcloud auth activate-service-account
+
+3. Copy a file to the bucket
+
+4. Or copy all files to the bucket.
+
+5. Done! Let us know you are complete and we will attach your data to the portal study.
