@@ -10,10 +10,12 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 ## Let's Upload!
 
-1. Move to your directory
+1. Move to your directory.
+
     cd /the/path/to/your/directory/holding/your/data
 
 2. Authenticate to get access to the bucket.
+
     gcloud auth activate-service-account
 
 3. Copy a file to the bucket
