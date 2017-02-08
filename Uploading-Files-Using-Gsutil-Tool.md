@@ -12,32 +12,34 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 1. Move to your directory.
 
-    cd /the/path/to/your/directory/holding/your/data
+```cd /the/path/to/your/directory/holding/your/data```
 
-2. Authenticate to get access to the portal project.
+1. Authenticate to get access to the portal project.
 
-    gcloud init
+```gcloud init```
 
-3. Type 'Y' to login.
+1. Type 'Y' to login.
 
-4. If you are on your machine a page will be opened in your browser. If you are in a terminal on a server a URL will be given to open in a browser (paste this URL in a browser).
+1. If you are on your machine a page will be opened in your browser. If you are in a terminal on a server a URL will be given to open in a browser (paste this URL in a browser).
 
-5. Log in with the google account you use with the portal.
+1. Log in with the google account you use with the portal.
 
-6. Copy the code and paste it in your terminal.
+1. Copy the code and paste it in your terminal.
 
-7. Select the project 'single-cell-portal'
+1. Select the project 'single-cell-portal'
 
-8a. Copy a file to the bucket
-gsutil cp file.fastq.gz gs://bucket_id 
+1. Copy a file to the bucket
 
-8b. Or copy all compressed fastq files to the bucket.
-gsutil cp *.fastq.gz gs://bucket_id
+```gsutil cp file.fastq.gz gs://bucket_id```
 
-9. Done! Let us know you are complete and we will attach your data to the portal study.
+1. Or copy all compressed fastq files to the bucket.
+
+```gsutil cp *.fastq.gz gs://bucket_id```
+
+1. Done! Let us know you are complete and we will attach your data to the portal study.
 
 ## Troubleshooting:
 
 1. If you get a syntax error for a *.py file on the gcloud init command, set up your system to point to a version of python 2.7.X. Use the following command with the path to your python install and try again.
 
-    export CLOUDSDK_PYTHON=/path/to/your/python_2.7.1-sqlite3-rtrees/bin/python
+```export CLOUDSDK_PYTHON=/path/to/your/python_2.7.1-sqlite3-rtrees/bin/python```
