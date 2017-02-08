@@ -1,8 +1,8 @@
-Our wizard is useful if you want to upload a couple, small files into the portal. Often primary data (eg. Fastq files) are many files or big files. To upload these files, it is easier to use more appropriate tools like the gsutil tool. This tool allows you to upload files directly into your study in the cloud. This tool does require some use of command line, but we are happy to help you get acclimated to the process. Let's get started!
+Our wizard is useful if you want to upload a couple, small files into the portal. Often primary data (eg. Fastq files) are many files or big files. To upload these files, it is easier to use more appropriate tools like the gsutil tool (a part of the Google Cloud SDK). This tool allows you to upload files directly into your study in the cloud. This tool does require some use of command line, but we are happy to help you get acclimated to the process. Let's get started!
 
 ## Getting Ready
 
-1. Download Gsutil Tool. The following are the [official install instructions](https://cloud.google.com/storage/docs/gsutil_install) for several operating systems. If you do not have administrative rights to your system, we found the following document's instructions for [installing from a tar archive](http://ec2-54-66-129-240.ap-southeast-2.compute.amazonaws.com/httrack/docs/cloud.google.com/storage/docs/gsutil_install.html) very useful.
+1. Download Google Cloud SDK (which contains a Gsutil Tool). The following are the [official install instructions](https://cloud.google.com/storage/docs/gsutil_install) for several operating systems. If you do not have administrative rights to your system, we found the following document's instructions for [installing from a tar archive](https://cloud.google.com/sdk/downloads) very useful. If you use these instructions, step 3 and 4 are optional.
 
 2. Have your data (eg.fastq.gz files) in a directory you can access with a command line console (terminal program on a Mac).
 
@@ -16,10 +16,25 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 2. Authenticate to get access to the bucket.
 
-    gcloud auth activate-service-account
+    gcloud init
+
+3. Type 'Y' to login.
+
+4. If you are on your machine a page will be opened in your browser. If you are in a terminal on a server a URL will be given to open in a browser (paste this URL in a browser).
+
+5. Log in with the google account you use with the portal.
+
+6. Copy the code and paste it in your terminal.
+
+7. Select the project 'single-cell-portal'
 
 3. Copy a file to the bucket
 
 4. Or copy all files to the bucket.
+
+troubleshooting:
+1. If you get a syntax error for a *.py file on the gcloud init command, set up your system to point to a version of python 2.7.X. Use the following command with the path to your python install and try again.
+
+    export CLOUDSDK_PYTHON=/path/to/your/python_2.7.1-sqlite3-rtrees/bin/python
 
 5. Done! Let us know you are complete and we will attach your data to the portal study.
