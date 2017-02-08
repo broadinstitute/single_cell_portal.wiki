@@ -14,7 +14,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
     cd /the/path/to/your/directory/holding/your/data
 
-2. Authenticate to get access to the bucket.
+2. Authenticate to get access to the portal project.
 
     gcloud init
 
@@ -28,13 +28,16 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 7. Select the project 'single-cell-portal'
 
-3. Copy a file to the bucket
+8a. Copy a file to the bucket
+gsutil cp file.fastq.gz gs://bucket_id 
 
-4. Or copy all files to the bucket.
+8b. Or copy all compressed fastq files to the bucket.
+gsutil cp *.fastq.gz gs://bucket_id
 
-troubleshooting:
+9. Done! Let us know you are complete and we will attach your data to the portal study.
+
+## Troubleshooting:
+
 1. If you get a syntax error for a *.py file on the gcloud init command, set up your system to point to a version of python 2.7.X. Use the following command with the path to your python install and try again.
 
     export CLOUDSDK_PYTHON=/path/to/your/python_2.7.1-sqlite3-rtrees/bin/python
-
-5. Done! Let us know you are complete and we will attach your data to the portal study.
