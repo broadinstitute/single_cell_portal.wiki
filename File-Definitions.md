@@ -14,9 +14,9 @@ If you are loading many files, we are available to help guide you through the pr
 # Analysis description files
 ## Cluster coordinates file
 
-**Purpose:** This file creates the main ordination of cells in the study.
+**Purpose:** These files create the different ordinations/plot of cells in the study. You are welcome to create as many of these plots as you would like, each needs a different file. These plots can be 2D or 3D and can contain metadata specific to just the plot (and not shared with other plots).
 
-**Format:** This is a tab delimited file of three columns: cell name, x coordinate, and y coordinate. Each row of this file is a point in the main study ordination. When defining cell names, please use alphanumeric characters; underscores are also valid.
+**Format:** This is a tab delimited file of three required columns: cell name, X coordinate, and Y coordinate with an optional Z coordinate for 3D plotting. If additional column are given they will be treated as metadata to be potentially plotted on this plot but not other plots (global metadata should be in the metadata file). Each row of this file is a point/cell in the main study ordination. When defining cell names, please use alphanumeric characters; underscores are also valid. IF a Z coordinate is given, the plot will automatically be plotted in 3D. Not all cells in the expression matrix must be in this file, you are welcome to plot subsets of your cell.
 
 [Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_coordinates_example.txt)
 
