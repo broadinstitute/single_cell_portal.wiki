@@ -18,7 +18,7 @@ If you are loading many files, we are available to help guide you through the pr
 
 **Format:** This is a tab delimited file of three required columns: cell name, X coordinate, and Y coordinate with an optional Z coordinate for 3D plotting. If additional column are given they will be treated as metadata to be potentially plotted on this plot but not other plots (global metadata should be in the metadata file). Each row of this file is a point/cell in the main study ordination. When defining cell names, please use alphanumeric characters; underscores are also valid. IF a Z coordinate is given, the plot will automatically be plotted in 3D. Not all cells in the expression matrix must be in this file, you are welcome to plot subsets of your cell.
 
-[Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_coordinates_example.txt)
+[Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/coordinates_example.txt)
 
 **Note:** Required for study visualization.
 
