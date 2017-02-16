@@ -2,7 +2,7 @@
 Several files are associated with different aspects of studies. Each section here describes a file, indicates their use, and provides an example. Depending on the wishes of the study owner, these files can be supplied and downloaded as a part of a study.
 
 ## Primary sequencing files
-[Fastq.gz or Fastq.tar.gz]()
+[Fastq.gz or Fastq.tar.gz](https://github.com/broadinstitute/single_cell_portal/wiki/Fastq-Files)
 
 ## Visualization files  
 [Coordinates files](https://github.com/broadinstitute/single_cell_portal/wiki/Coordinates-Files)  
