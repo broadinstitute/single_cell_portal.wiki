@@ -11,3 +11,12 @@ _Rows:_ The first row starts with the entry "GENE NAMES" and the name of the cat
 [Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
 
 **Note:** Not required for study visualization.
+
+```
+# To check the format of your file use the script verify_portal_file.py
+# Requires python 3.x
+python verify_portal_file.py --gene_list genes_1.txt
+
+# Checking multiple gene lists at once
+python verify_portal_file.py --gene_list genes_1.txt --gene_file gene_2.txt
+```
