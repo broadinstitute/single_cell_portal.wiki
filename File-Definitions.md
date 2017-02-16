@@ -3,22 +3,22 @@ Several files are associated with different aspects of studies. Each section her
 # Primary sequencing files
 ## Fastq.gz or Fastq.tar.gz
 
-**Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. Fastq files must be gzip compressed before uploading. This allows faster uploading and downloading for users of the portal. We encourage you to load primary fastq.gz files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq.gz file or a link to a human fastq file in an external archive are both supported. 
+**Purpose:** Fastq files contain sequence and sequence quality information, availability of these files allows analysis to be repeated and explored at the sequence level. Fastq files must be gzip compressed before uploading. Compression allows faster uploading and downloading for users of the portal. We encourage you to load primary fastq.gz files of non-human samples. Sequence files derived from human samples should be placed in a biological sequence archive and linked to your study. Loading a non-human fastq.gz file or a link to a human fastq file in an external archive are both supported. 
 
-If you are loading many files, we are available to help guide you through the process. Large files or many files are best uploaded using other methods and **not** the wizard. [Learn more here](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool)
+If you are loading large or many files, we are available to help guide you through the process. Large files or many files are best uploaded using other methods and **not** the wizard. [Learn more here](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool)
 
 **Format:** To learn more about fastq files and their format try [this Wikipedia entry](https://en.wikipedia.org/wiki/FASTQ_format).
 
 **Note:** Not required for study visualization.
 
 # Analysis description files
-## Cluster coordinates file
+## Coordinates files
 
-**Purpose:** These files create the different ordinations/plot of cells in the study. You are welcome to create as many of these plots as you would like, each needs a different file. These plots can be 2D or 3D and can contain metadata specific to just the plot (and not shared with other plots).
+**Purpose:** These files create the different ordinations/plots of cells in the study. You are welcome to create as many of these plots as you would like. Each plot is created by loading a different file. These plots can be 2D or 3D and can contain metadata specific to just the plot (and not shared with other plots). These files/plots do not need to contain all your cells, giving you freedom to plot subsets of your study for targeted visualization.
 
-**Format:** This is a tab delimited file of three required columns: cell name, X coordinate, and Y coordinate with an optional Z coordinate for 3D plotting. If additional column are given they will be treated as metadata to be potentially plotted on this plot but not other plots (global metadata should be in the metadata file). Each row of this file is a point/cell in the main study ordination. When defining cell names, please use alphanumeric characters; underscores are also valid. IF a Z coordinate is given, the plot will automatically be plotted in 3D. Not all cells in the expression matrix must be in this file, you are welcome to plot subsets of your cell.
+**Format:** This is a tab delimited file. Columns 1 - 3 are required and are as follows: cell name (NAME), X coordinate (X), and Y coordinate (Y). Additional columns can be included. If a fourth column Z coordinate (Z) column is given, the plot will be 3D using the Z column as the third dimension. Any other additional columns included after the required columns (NAME, X, and Y) will be treated as metadata to be potentially plotted on this plot but not other plots (global metadata should be in the metadata file). Each row of this file is a point/cell in the plot. When defining cell names, please use alphanumeric characters; underscores are also valid. These cell names should match cell names in your other documents. Not all cells in the expression matrix must be in this file, you are welcome to plot subsets of your cell.
 
-[Example Cluster Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/coordinates_example.txt)
+[Example Coordinates File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/coordinates_example.txt)
 
 **Note:** Required for study visualization.
 
