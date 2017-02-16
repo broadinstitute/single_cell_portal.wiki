@@ -4,15 +4,19 @@
 
 Welcome!
 
-The BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initiative is part of a presidential directive to harness and develop technologies to better understand the brain. The Single-Cell RNA-Seq Portal for Brain Research was developed to facilitate sharing scientific results, and disseminate datasets resulting from the NIH's BRAIN initiative. 
+The Single-Cell Portal was developed to facilitate sharing scientific results, and disseminating data generated from single cell technologies. We strive to make open science and open data interactive, easy, and powerful. We hope you will be a part of this amazing effort for science!
 
-- Overviews of studies and subsets of cells can be visualized as ordinations of cells with annotations describing substructure.
-- Panels of marker genes can be visualized throughout a full study or within subclusters of cells.
-- The expression of individual genes can be viewed within study cohorts or subclusters, as well as, throughout ordinations of cells painted by the gene's expression.
-- Study data, metadata, notable lists of genes, clusters of interest, and tailored ordinations of cells can all be made available by the authors of the study for directly download.
+When you make a study in the portal, others will be able to:
+- Survey multiple highly interactive visualizations of how your cells and subsets of cells cluster. To enhance those plots, you may specify many metadata (categorical and continuous) for others to explore on your cell clusters using color.  
+- Visualize the expression of genes plotted through cells and grouped by metadata. For instance, one could explore genes through your different tests and controls or through novel cell populations you are communicating to the world.  
+- Discover expression of genes on different cell clusterings, giving them a chance to explore patterns of gene expression in different cell groups (known _a priori_ as marker genes for certain cells, or genes responsible for new categorization or functions in cells).  
+- Interact with panels of genes you stored in the study that you found important to your science.  
+- Download data, potentially expression matrices or fastqs files to further explore and build on your science, generating collaborations and citings in the scientific literature.
+
 
 Explore the portal at https://portals.broadinstitute.org/single_cell
 
+The Single Cell Portal was initially developed as a part of the BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initiative. A presidential directive to harness and develop technologies to better understand the brain.
 To read more about the BRIAN Initiative, please visit http://www.braininitiative.nih.gov/
 
 # Need Help?
