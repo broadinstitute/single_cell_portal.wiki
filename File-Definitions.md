@@ -11,7 +11,7 @@ If you are loading large or many files, we are available to help guide you throu
 
 **Note:** Not required for study visualization.
 
-# Analysis description files
+# Analysis and Visualization files
 ## Coordinates files
 
 **Purpose:** These files create the different ordinations/plots of cells in the study. You are welcome to create as many of these plots as you would like. Each plot is created by loading a different file. These plots can be 2D or 3D and can contain metadata specific to just the plot (and not shared with other plots). These files/plots do not need to contain all your cells, giving you freedom to plot subsets of your study for targeted visualization.
