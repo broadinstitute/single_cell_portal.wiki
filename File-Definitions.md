@@ -34,19 +34,22 @@ python verify_portal_file.py --coordinates_file coordinates_example.txt
 
 ## Cluster assignments
 
-**Purpose:** This file indicates which samples are in which cluster and/or subcluster. The current system supports visualizing cells as clusters. In ordinations all members of clusters are painted the same color; when viewing a gene's expression, the expression is grouped into box plots per cluster. Optional subclusters can be defined; subclusters are used in tiered analysis when, after large clusters are determined, clusters are decomposed to subgroups of finer resolution.
+**Purpose:** This file provides metadata describing cells in the study. The metadatum provided in this file are interpreted as either "group" (categorical/factor) or "numeric" (continuous) data. These metadata are available throughout the visualization portal. Metadata will be available to paint cell plots. Categorical metadata will paint the cells with discrete color panels (as discrete groups, each with their own color). Continuous metadata will paint cells as a gradient of color. Not only do these metadata determine color on plots of cells, when viewing genes across cells these metadata are also used. If a categorical metadata is currently being viewed and a gene is searched, the gene will be viewed as boxplots, each boxplot of cells a group in the metadata. If continuous metadata is currently being viewed, gene will be plotted against the metadata as a scatter plot. There is no restriction on the number of metadata to make available. These metadata will be globally available to all plots; if you would like metadata to be restricted to a specific plot of cells, include it in coordinates file used to make that specific plot.
 
-**Format:** This is a tab delimited file of three columns: cell name, cluster, and subcluster. The first column contains a cell id, the major cluster grouping for the cell, and a subcluster grouping for the cell (if given). Please use names and not numbers for the different cluster groupings to better describe what the grouping represents. When defining cluster names, please use alphanumeric characters; underscores are also valid.
+**Format:** This is a tab delimited file with one required column and two required rows.
 
-[Example Cluster Assignments File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_assignments_example.txt)
+_Columns:_ The first column is required are cell names, one should include all cells given in the expression file. Additional columns are different metadata to be viewed.
 
-**Note:** Required for study visualization.   
-**Note:** If this file is deleted, so will the cluster coordinates file be deleted. This is to assure both files are updated when one is updated (these are very related files).
+_Rows:_ The first of the two rows starts with the entry "NAME", after this the name of the metadata contained in each column is given. This is the name users will see and select in the portal. The second row starts with "TYPE" and then contains the value "group" or "numeric" describing the column of metadata. Additional rows describe a cell, given first a cell name and then metadata entries. The cell names should match cell names in other files. Please try to use descriptive metadata, naming groups in ways others will understand as they view them. Please use alphanumeric characters; underscores are also valid.
+
+[Example Metadata File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/metadata_example.txt)
+
+**Note:** Required for study visualization.
 
 ```
 # To check the format of your file use the script verify_portal_file.py
 # Requires python 3.x
-python verify_portal_file.py --cluster_file cluster_assignments_example.txt
+python verify_portal_file.py --metadata_file metadata_example.txt
 ```
 
 ## Expression matrices
