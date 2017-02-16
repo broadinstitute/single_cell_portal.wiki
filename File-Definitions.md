@@ -4,10 +4,10 @@ Several files are associated with different aspects of studies. Each section her
 ## Primary sequencing files
 [Fastq.gz or Fastq.tar.gz]()
 
-## Visualization files
-[Coordinates files](https://github.com/broadinstitute/single_cell_portal/wiki/Coordinates-Files)
-[Metadata file](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File)
-[Expression file](https://github.com/broadinstitute/single_cell_portal/wiki/Expression-File)
+## Visualization files  
+[Coordinates files](https://github.com/broadinstitute/single_cell_portal/wiki/Coordinates-Files)  
+[Metadata file](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File)  
+[Expression file](https://github.com/broadinstitute/single_cell_portal/wiki/Expression-File)  
 
 ## Analysis files
 [Gene lists](https://github.com/broadinstitute/single_cell_portal/wiki/Gene-Lists)
