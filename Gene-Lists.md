@@ -18,5 +18,5 @@ _Rows:_ The first row starts with the entry "GENE NAMES" and the name of the cat
 python verify_portal_file.py --gene_list genes_1.txt
 
 # Checking multiple gene lists at once
-python verify_portal_file.py --gene_list genes_1.txt --gene_file gene_2.txt
+python verify_portal_file.py --gene_list genes_1.txt gene_2.txt
 ```
