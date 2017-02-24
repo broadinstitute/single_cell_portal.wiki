@@ -18,5 +18,5 @@ _Rows:_ Rows are tab delimited. The first two rows are required. The first row s
 python verify_portal_file.py --coordinates_file coordinates_example.txt
 
 # Checking multiple coordinates files at once
-python verify_portal_file.py --coordinates_file coordinates_1.txt --coordinates_file coordinates_2.txt
+python verify_portal_file.py --coordinates_file coordinates_1.txt coordinates_2.txt
 ```
