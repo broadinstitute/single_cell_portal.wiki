@@ -1,6 +1,6 @@
 # Sharing private studies to targeted individuals
 
-While a study is in progress it can be private to the owner of the study. As a study progresses there may be a need to add people to the study or expose the study to collaborators while keeping the study private to the general public. It is possible to add individuals to private studies to support this flexibility as your study grows.
+While a study is in progress it can be privately viewed by only the owner of the study. As a study progresses there may be a need to add people to the study or expose the study to collaborators while keeping the study private to the general public. It is possible to add individuals to private studies to support this flexibility as your study grows.
 
 ## Accessing study permissions
 
