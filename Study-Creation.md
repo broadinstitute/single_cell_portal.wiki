@@ -13,18 +13,21 @@ Either sign in with your google account (preferred) or create an account for the
 After sign in, you will be able to view your studies and add new ones. In the upper right corner, click on your user name and then click on "+ Add a Study".
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_add.png)
 
-## Name and describe the study
-Give your study a name and describe the study. The description will be prominent on the portal and will be the main way to communicate to others the focus and design of your study. You are welcome to add your abstract, pictures, links or other items to create a rich description of your science.
+## Name the study
+Give your study a name, this will be how people refer to and identify your study in the portal.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_name.png)
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_description.png)
+
+## Set data embargo if needed
+Select a time in the calendar after when data associated with the study can be downloaded. This is **not** a required step. Private data is always private, no matter embargo status. This only affects public data.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_embargo.png)
 
 ## Set study permissions
 Indicate if the study is private (only seen by the study owner and collaborators with permission) or public (seen by all).
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_permission.png)
 
-## Set data embargo if needed
-Select a time in the calendar after when data associated with the study can be downloaded. This is **not** a required step. Private data is always private, no matter embargo status. This only affects public data.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_embargo.png)
+## Describe the study
+The description will be prominent on the portal and will be the main way to communicate to others the context and design of your study. You are welcome to add your abstract, pictures, links or other items to create a rich description of your science.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_description.png)
 
 ## Complete creating the study
 Click the "Create Study" button.
