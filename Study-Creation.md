@@ -2,15 +2,15 @@
 ## Start at the portal home page.
 [Visit the site here](https://portals.broadinstitute.org/single_cell)
 
-## Sign in
+## Log in
 If you have not already, log in. 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/account_creation_select_my_studies.png)
 
-Either sign in with your google account (preferred) or create an account for the portal.
+Either log in with your google account (preferred) or create an account for the portal.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_login.png)
 
-## After sign in, add a study
-After sign in, you will be able to view your studies and add new ones. In the upper right corner, click on your user name and then click on "+ Add a Study".
+## After log in, add a study
+After log in, you will be able to view your studies and add new ones. In the upper right corner, click on your user name and then click on "+ Add a Study".
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/create_study_add.png)
 
 ## Name the study
