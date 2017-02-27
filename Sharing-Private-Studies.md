@@ -4,28 +4,21 @@ While a study is in progress it can be privately viewed by only the owner of the
 
 ## Accessing study permissions
 
-***Select "My Studies" to access your studies.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_1_select_my_studies.png)
+***After logging in, click on your user name in the upper right corner and select "My Studies" to access your studies.***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_my_studies.png)
 
-***Click "Show Details" on the study you would like to view permissions.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_2_select_show_details.png)
+***Click "Edit Study" on the study you would like to update permissions.***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_edit_study.png)
 
-***Navigate to the bottom of the page to view permissions.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_3_sharing_area.png)
+***Select "+ Share Study" to edit sharing.***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_sharing.png)
 
-## Adding a person to the study
-
-***Select "Edit Study".*** This can also be selected from your list of studies after you click on "My Studies" in the upper right corner of the portal.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_4_edit_study.png)
-
-***Select "Share Study" to edit sharing.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_5_share_study.png)
-
-***Update user information and click "Update Study".*** Please supply the email they are using in the portal. Select "View" if the user should only see the study; select "Edit" if the user should be able to see and change the study.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_6_add_email.png)
+***Update user information and click "Update Study".*** Please supply the email they are using in the portal (case sensitive). Select "View" if the user should only see the study; select "Edit" if the user should be able to see and change the study.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_add_user.png)
 
 ***Select "Show Details" to look at the study information.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_7_select_to_confirm.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_show_details.png)
 
 ***Scroll to the bottom of the page to confirm the user is added.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/permissions_8_confirm.png)
+Note, the added user will get automatically receive an email informing them they have been given access to the study.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_check.png)
