@@ -2,8 +2,8 @@
 ## Start at the portal home page.
 [Visit the site here](https://portals.broadinstitute.org/single_cell)
 
-Click "+ Add a Study" which will ask you to sign in if you have not already. 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/home_site.png)
+If you have not already, log in. 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/account_creation_select_my_studies.png)
 
 ## Sign in
 Either sign in with your google account or create an account for the portal.
