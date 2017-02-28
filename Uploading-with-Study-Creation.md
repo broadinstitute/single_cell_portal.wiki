@@ -77,7 +77,10 @@
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/misc_enter.png)
 
 ***Click "Upload & Save File", this will begin the upload of the file.*** A progress bar is given to help monitor the upload status. This is a two step process, (1) the file is loaded using the browser, then (2) the file is checked and loaded into the portal. Checking and loading the file can take a moment and so is done on our end and an email is sent to you on completion. Loading a file can take a little time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other windows of the browser.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/metadata_upload.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/misc_upload.png)
+
+***After completing the upload a notification will be shown on your screen.*** An email will follow once your file is checked and loaded into the portal. Feel free to use the "+ Add a Study File" button to add more files.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/misc_complete.png)
 
 ***To complete the study upload process, click "Finish".*** You will always be able to come back to your study to add, update, and remove files.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/misc_finished.png)
