@@ -27,7 +27,7 @@
 
 ## Step 3. Upload cluster coordinates
 
-***Load a cluster coordinates files by entering a name, a description of the ordination, entering axes for the plot (Z axis optional and only used for 3D plots), and choosing a file to upload.*** The name will be used to refer to the plot in the portal. The description should comment on the biology being displayed and the method generating the plot. You can load as many of these files as you would like.
+***Load a cluster coordinates files by entering a name, a description of the ordination, entering axes for the plot, and choosing a file to upload.*** The name will be used to refer to the plot in the portal. The description should comment on the biology being displayed and the method generating the plot. The Z axis is optional and only used for 3D plots. You can load as many of these files as you would like.
 
 **Note:** "Skip"/"Next" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/cluster_enter.png)
