@@ -40,7 +40,7 @@
 
 ## Step 4a. Fastq.gz data (Non-human)
 
-***Upload a couple, small fastqs*** If you are loading large or many files, there are better ways to upload to the portal (more here). Make sure "Primary Human Data" is set to No, enter a description, and click on "Choose File" to upload a compressed fastq. ***Please compress (gzip) your fastq files before loading.*** This is important to allow more efficient upload and download of data for portal users.
+***Upload a couple, small fastqs*** If you are loading large or many files, there are better ways to upload to the portal ([more here](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool)). Make sure "Primary Human Data" is set to No, enter a description, and click on "Choose File" to upload a compressed fastq. ***Please compress (gzip) your fastq files before loading.*** This is important to allow more efficient upload and download of data for portal users.
 
 **Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/fastq_enter_nonhuman.png)
