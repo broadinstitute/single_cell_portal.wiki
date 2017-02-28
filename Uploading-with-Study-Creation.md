@@ -43,13 +43,13 @@
 ***Load one or many gene lists by writing a description of the file and choosing a file to upload.*** Panels of genes are important results from transcriptome analysis. Many types of analysis produce a list or group of genes including panels that discriminate biological groupings or express in interesting or novel ways.
 
 **Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/gene_list_enter.png)
 
-***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5_button.png)
+***Click "Upload & Save File", this will begin the upload of the file.*** A progress bar is given to help monitor the upload status. This is a two step process, (1) the file is loaded using the browser, then (2) the file is checked and loaded into the portal. Checking and loading the file can take a moment and so is done on our end and an email is sent to you on completion. Loading a file can take a little time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other windows of the browser.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/gene_list_upload.png)
 
-***When finished uploading files, click "Next".***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_5_next.png)
+***After completing the upload a notification will be shown on your screen.*** An email will follow once your file is checked and loaded into the portal. Feel free to use the "+ Add a Gene List File" button to add more files. When finished uploading files, click "Next".
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/gene_list_complete.png)
 
 ## Step 5. Fastq.gz data (Non-human)
 
