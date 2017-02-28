@@ -27,13 +27,16 @@
 
 ## Step 3. Upload cluster coordinates
 
-***Load the primary cluster coordinates file by writing a description of the ordination and choosing a file to upload.*** The description on the cluster could comment of the biology being displayed and the method generating the ordination. This will be the main visualization showing the relationship between all cells in the study.
+***Load a cluster coordinates files by entering a name, a description of the ordination, entering axes for the plot (Z axis optional and only used for 3D plots), and choosing a file to upload.*** THe name will be used to refere to the plot in the portal. The description should comment on the biology being displayed and the method generating the plot. You can load as many of these files as you would like.
 
 **Note:** "Skip"/"Next" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/cluster_enter.png)
 
-***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_2_button.png)
+***Click "Upload & Save File", this will begin the upload of the file.*** A progress bar is given to help monitor the upload status. This is a two step process, (1) the file is loaded using the browser, then (2) the file is checked and loaded into the portal. Checking and loading the file can take a moment and so is done on our end and an email is sent to you on completion. Loading a file can take a little time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other windows of the browser.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/cluster_upload.png)
+
+***After completing the upload a notification will be shown on your screen.*** An email will follow once your file is checked and loaded into the portal. Feel free to use the "+ Add a Cluster File" button ot add more files.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/cluster_complete.png)
 
 ## Step 4. Gene lists
 
