@@ -48,7 +48,7 @@
 ***Click "Upload & Save File", this will begin the upload of the file.*** A progress bar is given to help monitor the upload status. This is a two step process, (1) the file is loaded using the browser, then (2) the file is checked and loaded into the portal. Checking and loading the file can take a moment and so is done on our end and an email is sent to you on completion. Loading a file can take a little time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other windows of the browser.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/fastq_upload.png)
 
-***After completing the upload a notification will be shown on your screen.*** An email will follow once your file is checked and loaded into the portal. ***To add additional files select "+ Add a Fastq File", when complete select "Next".***
+***After completing the upload a notification will be shown on your screen.*** An email will follow once your file is checked and loaded into the portal. To add additional files select "+ Add a Fastq File", when complete select "Next".
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/fastq_complete.png)
 
 ## Step 4b. Fastq.gz data (Human)
