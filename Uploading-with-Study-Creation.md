@@ -40,7 +40,7 @@
 
 ## Step 4a. Fastq.gz data (Non-human)
 
-***Upload one or more compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
+***Upload a couple, small fastqs*** If you are loading large or many files, there are better ways to upload to the portal (more here). Upload one or more small, compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
 
 **Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6.png)
@@ -53,16 +53,10 @@
 
 ## Step 4b. Fastq.gz data (Human)
 
-***The portal should not store human sequence data, this should be stored in an external biological sequence archive of your choice and then linked to your portal study.*** After securely storing the data in an external repository, you may link that repository here. To store a link, select "Yes" for "Primary Human Data?".
+***The portal should not store human sequence data, this should be stored in an external biological sequence archive of your choice and then linked to your portal study.*** After securely storing the data in an external repository, you may link that repository here. To store a link, select "Yes" for "Primary Human Data?". Add the link (URL) to the file or study, a name for the linked resource, a description of the sequenced sample(s), and click "Save". To add additional files select "+ Add a Fastq File", when complete select "Next".*
 
 **Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_select_yes.png)
-
-***Add the link (URL) to the file, a description of the sequenced sample, and click "Save".*** 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_add_url.png)
-
-***To add additional files select "+ Add a Fastq File", when complete select "Next".***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_human_add_another.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/fastq_enter_human.png)
 
 ## Step 5. Gene lists
 
