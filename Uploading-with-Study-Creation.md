@@ -74,13 +74,13 @@
 ## Step 6. Miscellaneous
 
 ***If you would like to share a file we have not mentioned so far, please share it here. Write a description of the file and choose a file to share.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/misc_enter.png)
 
-***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_button.png)
+***Click "Upload & Save File", this will begin the upload of the file.*** A progress bar is given to help monitor the upload status. This is a two step process, (1) the file is loaded using the browser, then (2) the file is checked and loaded into the portal. Checking and loading the file can take a moment and so is done on our end and an email is sent to you on completion. Loading a file can take a little time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other windows of the browser.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/metadata_upload.png)
 
-***To complete the upload process, click "Finished".*** You will always be able to come back to your study to add, update, and remove files.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_7_finished.png)
+***To complete the study upload process, click "Finish".*** You will always be able to come back to your study to add, update, and remove files.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/misc_finished.png)
 
 ## Finished!
 
