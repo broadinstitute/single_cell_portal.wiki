@@ -1,16 +1,13 @@
 # Uploading during study creation
-## Step 1. Cluster assignments
+## Step 1. Expression Matrix
 
-***Load the cluster assignment file by writing a description of the clusters and choosing a file to upload.***
+***Load your expression matrix file by writing a description of the file, an axis label to use when plotting expression, and choosing a file to upload.***
 
 **Note:** "Skip"/"Next" will allow you to move forward and not add this file but your study will not have visualizations generated until this file is uploaded.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_1.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/expression_matrix_enter.png)
 
-***Select your file and click "Open".***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_1_files.png)
-
-***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_1_button.png)
+***Click "Upload and Save File", this will begin the upload of the file.*** A progress bar is given to help monitor the upload status. This is a two step process, (1) the file is loaded using the browser, then (2) the file is checked and loaded into the portal. Checking and loading the file can take a moment and so is done on our end and an email is sent to you on completion. Loading a file can take a little time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other windows of the browser. 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/expression_load_file.png)
 
 ## Step 2. Primary cluster coordinates
 
