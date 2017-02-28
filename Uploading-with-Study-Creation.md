@@ -40,16 +40,16 @@
 
 ## Step 4a. Fastq.gz data (Non-human)
 
-***Upload a couple, small fastqs*** If you are loading large or many files, there are better ways to upload to the portal (more here). Upload one or more small, compressed fastq file by writing a description of the sample sequenced and choosing a file.*** Please compress (gzip) your fastq files before loading. This is important to allow more efficient upload and download of data for portal users.
+***Upload a couple, small fastqs*** If you are loading large or many files, there are better ways to upload to the portal (more here). Make sure "Primary Human Data" is set to No, enter a description, and click on "Choose File" to upload a compressed fastq. ***Please compress (gzip) your fastq files before loading.*** This is important to allow more efficient upload and download of data for portal users.
 
 **Note:** "Next" will allow you to move forward and not add this type of file. You can add it later as needed.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/fastq_enter_nonhuman_fastq.png)
 
-***Click "Start Upload", this will begin the upload of the file.*** This step could take time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other instances of the browser. A progress bar is given to help monitor the upload status.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_button.png)
+***Click "Upload & Save File", this will begin the upload of the file.*** A progress bar is given to help monitor the upload status. This is a two step process, (1) the file is loaded using the browser, then (2) the file is checked and loaded into the portal. Checking and loading the file can take a moment and so is done on our end and an email is sent to you on completion. Loading a file can take a little time depending on the size of the file and your connection speed. During this step please do not navigate away from the page. You are welcome to use your browser in other tabs or other windows of the browser.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/fastq_upload.png)
 
-***To add additional files select "+ Add a Fastq File", when complete select "Next".***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/upload_step_6_next.png)
+***After completing the upload a notification will be shown on your screen.*** An email will follow once your file is checked and loaded into the portal. ***To add additional files select "+ Add a Fastq File", when complete select "Next".***
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/fastq_complete.png)
 
 ## Step 4b. Fastq.gz data (Human)
 
