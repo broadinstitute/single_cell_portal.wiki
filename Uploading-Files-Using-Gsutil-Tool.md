@@ -31,6 +31,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 1. Move to your directory.
 
 ```cd /the/path/to/your/directory/holding/your/data```
+
 1. Copy a file to the bucket
 
 ```gsutil cp file.fastq.gz gs://bucket_id```
