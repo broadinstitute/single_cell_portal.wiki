@@ -24,8 +24,6 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 1. Copy the code and paste it in your terminal.
 
-1. Select the project 'single-cell-portal'
-
 ### The following commands will always be executed to load data.
 
 1. Move to your directory.
