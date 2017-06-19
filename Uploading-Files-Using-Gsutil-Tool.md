@@ -22,9 +22,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 ### The following steps only need to be executed once. Afterward, as long as you are logged in to the same server with the same username, you will already be configured.
 
-1. Authenticate to get access to the portal project.
-
-  ```gcloud init```
+1. Authenticate to get access to the portal project.  ```gcloud init```
 
 1. Type 'Y' to login.
 
@@ -36,17 +34,11 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 ### The following commands will always be executed to load data.
 
-1. Move to your directory.
+1. Move to your directory.  ```cd /the/path/to/your/directory/holding/your/data```
 
-```cd /the/path/to/your/directory/holding/your/data```
+1. Copy a file to the bucket  ```gsutil cp file.fastq.gz gs://bucket_id```
 
-1. Copy a file to the bucket
-
-```gsutil cp file.fastq.gz gs://bucket_id```
-
-1. Or copy all compressed fastq files to the bucket.
-
-```gsutil cp *.fastq.gz gs://bucket_id```
+1. Or copy all compressed fastq files to the bucket.  ```gsutil cp *.fastq.gz gs://bucket_id```
 
 1. Done! Let us know you are complete and we will attach your data to the portal study.
 
