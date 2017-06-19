@@ -24,7 +24,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 1. Authenticate to get access to the portal project.
 
-```gcloud init```
+  ```gcloud init```
 
 1. Type 'Y' to login.
 
