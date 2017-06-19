@@ -7,13 +7,13 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 2. Have your data (eg.fastq.gz files) in a directory you can access with a command line console (terminal program on a Mac).
 
 3a. Get your bucket id from the portal (if you have already created a study):
-# Log in, and select 'My Studies' from the profile dropdown menu:
+### Step 1: Log in, and select 'My Studies' from the profile dropdown menu.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/gsutil/00_profile_menu.png) 
 
-# Click 'Show Details' next to the study you want to upload data to:
+### Step 2: Click 'Show Details' next to the study you want to upload data to:
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/gsutil/01_studies_list.png) 
 
-# At the top of the page, your bucket id is listed in the 'General Info & Defaults' panel:
+### Step 3: At the top of the page, your bucket id is listed in the 'General Info & Defaults' panel:
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/gsutil/02_study_details.png) 
 
 3b. Or, you can email us at single_cell_portal@broadinstitute.org and we will set up a bucket for you! When you get your first bucket, you will also get an email about registering for FireCloud. Please register with FireCloud (this is the framework we are using to access our underlying cloud services). You are also welcome to access your studies and data through FireCloud; many advanced services can be found here for expert users. [Read more here.](https://software.broadinstitute.org/firecloud/)
