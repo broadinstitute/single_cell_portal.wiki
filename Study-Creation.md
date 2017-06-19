@@ -6,7 +6,7 @@
 If you have not already, log in. 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/00_home.png)
 
-Log in with your google account credentials (will be redirected back to the portal once you enter your email and password).
+Log in with your google account credentials.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/01_google_login.png)
 
 ## After log in, add a study
