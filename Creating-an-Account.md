@@ -8,7 +8,7 @@
 
 # Step 2. Click to create a new account
 
-***Click the "Sign in with G+" button to login with a google account (you must use a Google-based account to interact with the portal).  Signing in with your Google account automatically creates you an account in the portal.***
+***Click the "Sign in with G+" button to login with a google account (you must use a Google-based account to interact with the portal).***
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/01_google_login.png)
 
