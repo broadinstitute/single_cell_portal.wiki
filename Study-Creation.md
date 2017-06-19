@@ -17,7 +17,7 @@ After log in, you will be able to view your studies and add new ones. In the upp
 Give your study a name, this will be how people refer to and identify your study in the portal.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/03_add_study_name.png)
 
-## Set data embargo if needed
+## Set data embargo if needed (optional)
 Select a time in the calendar after when data associated with the study can be downloaded. This is **not** a required step. Private data is always private, no matter embargo status. This only affects public data.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/04_add_study_embargo.png)
 
@@ -25,8 +25,8 @@ Select a time in the calendar after when data associated with the study can be d
 Indicate if the study is private (only seen by the study owner and collaborators with permission) or public (seen by all).
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/05_add_study_public.png)
 
-## Study FireCloud workspace
-If you are creating a new study from scratch, leave this set to 'No'.  However, if you have an existing FireCloud workspace that already has data, you can use it with this study by selecting 'Yes' and then entering the name of the workspace in the provided field.  _NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal._
+## Study FireCloud workspace (optional)
+**If you are creating a new study from scratch, leave this set to 'No'.**  However, if you have an existing FireCloud workspace that already has data, you can use it with this study by selecting 'Yes' and then entering the name of the workspace in the provided field.  _NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal._
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/06_add_study_workspace.png)
 
