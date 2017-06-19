@@ -26,7 +26,9 @@ Indicate if the study is private (only seen by the study owner and collaborators
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/05_add_study_public.png)
 
 ## Study FireCloud workspace (optional)
-**If you are creating a new study from scratch, leave this set to 'No'.**  However, if you have an existing FireCloud workspace that already has data, you can use it with this study by selecting 'Yes' and then entering the name of the workspace in the provided field.  _NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal._
+**If you are creating a new study from scratch, leave this set to 'No'.**  
+However, if you have an existing FireCloud workspace that already has data, you can use it with this study by selecting 'Yes' and then entering the name of the workspace in the provided field.  
+_NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal._
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/06_add_study_workspace.png)
 
