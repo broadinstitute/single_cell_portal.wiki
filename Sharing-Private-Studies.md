@@ -20,5 +20,5 @@ While a study is in progress it can be privately viewed by only the owner of the
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/04_show_details_btn.png)
 
 ***Scroll to the bottom of the page to confirm the user is added.***
-Note, the added user will get automatically receive an email informing them they have been given access to the study.
+Note, the added user will get automatically receive an email informing them they have been given access to the study.  Also, if the user does not have a FireCloud account, they will receive an additional email asking them to complete their FireCloud registration.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/05_study_details.png)
