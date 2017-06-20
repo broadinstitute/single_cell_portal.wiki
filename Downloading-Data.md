@@ -6,7 +6,7 @@ Study data can be downloaded directly from the portal. This data can include ana
 
 ## Daily Download Quotas
 
-Currently, the portal employs a daily cap on the amount of data that you are allowed to download.  This is set to 0.5 terabytes.  If you download enough data to use up your daily quota, you will be prevented from downloading any additional files until your quota resets the following day.
+Currently, the portal employs a daily cap on the amount of data that you are allowed to download.  This is set to 512 GB of data (0.5 terabyte).  If you download enough data to use up your daily quota, you will be prevented from downloading any additional files until your quota resets the following day.
 
 # To download 
 ## Select a study
