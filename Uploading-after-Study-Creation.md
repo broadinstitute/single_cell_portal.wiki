@@ -12,8 +12,8 @@ After a study is created all files can be deleted or updated and new files can b
 
 ## Select the study to add or update data
 ***Select "Upload/Edit Data" for the study of interest.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/uploading_after_created_edit.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/21_upload_data.png)
 
 ## Use the file wizard to add or remove files
 ***In the file upload wizard, select the tab for the file of interest and upload or remove files as needed.*** You can also click "Skip" or "Next" to progress the wizard to the file type.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/wizard_overview_plain.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/22_exp_matrix_info.png)
