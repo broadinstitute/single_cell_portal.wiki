@@ -44,7 +44,7 @@ _NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/03_sync_study_btn.png)
 
-**You will see a dialog while the portal is synchronizing your study**
+**You will see a dialog while the portal is synchronizing your study.  Depending on how many files there are in your workspace, this make take a little while.**
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/03a_sync_modal.png)
 
