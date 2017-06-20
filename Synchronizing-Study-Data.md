@@ -99,7 +99,7 @@ If you select 'Documentation' or 'Other', you will be prompted to provide a desc
 
 If you have uploaded multiple fastq files to your workspace, rather than entering information about each file individually, the portal will instead group files together by their directory path inside the Google storage bucket in your workspace.  You will see a form for each group of files showing you the location where they were found and the number of files found there.  You will be able to provide a description that will be used for all files found at that location.
 
-In other words, if you had 3 directories at the locations /sample_a, /sample_b, and /sample_c, you would see forms for each location.  _**NOTE: The portal currently only supports one level of directory nesting.  Any subdirectories below the first will not be listed as separate entries**_
+In other words, if you had 3 directories at the locations /sample_a, /sample_b, and /sample_c, you would see forms for each location.  _**NOTE: The portal currently only supports one level of directory nesting.  Any subdirectories below the first will not be listed as separate entries.**_
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/11_sync_data_directory.png)
 
