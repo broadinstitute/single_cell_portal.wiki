@@ -115,6 +115,6 @@ In other words, if you had 3 directories at the locations /sample_a, /sample_b, 
 
 ### Review Synchronized Files
 
-**After you have completed entering information about all of your files, you can review the current information for each file as it is now.  You can also use these forms to make any edits to the files (like names, descriptions, etc.) if you wish.**
+**After you have completed entering information about all of your files, you can review the current information for each file as it is now by clicking the 'Synced Data' header.  You can also use these forms to make any edits to the files (like names, descriptions, etc.) if you wish.**
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/12_sync_completed.png)
