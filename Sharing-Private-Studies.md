@@ -5,20 +5,20 @@ While a study is in progress it can be privately viewed by only the owner of the
 ## Accessing study permissions
 
 ***After logging in, click on your user name in the upper right corner and select "My Studies" to access your studies.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_my_studies.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/00_my_studies_btn.png)
 
 ***Click "Edit Study" on the study you would like to update permissions.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_edit_study.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/01_edit_study_btn.png)
 
 ***Select "+ Share Study" to edit sharing.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_sharing.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/02_share_btn.png)
 
 ***Update user information and click "Update Study".*** Please supply the email they are using in the portal (case sensitive). Select "View" if the user should only see the study; select "Edit" if the user should be able to see and change the study.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_add_user.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/03_share_details.png)
 
 ***Select "Show Details" to look at the study information.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_show_details.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/04_show_details_btn.png)
 
 ***Scroll to the bottom of the page to confirm the user is added.***
 Note, the added user will get automatically receive an email informing them they have been given access to the study.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_check.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/05_study_details.png)
