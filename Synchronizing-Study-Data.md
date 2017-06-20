@@ -40,29 +40,29 @@ If you add or edit data directly to your FireCloud workspace outside of the port
 
 ** Click 'Sync Workspace' for the corresponding study.
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/03_sync_study_btn.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/03_sync_study_btn.png)
 
 ** You will see a dialog while the portal is synchronizing your study **
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/03a_sync_modal.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/03a_sync_modal.png)
 
 ### View list of discovered files
 
 ** You will see a list of all files that were found in the workspace that the portal does not have a record of. **
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/04_sync_overview.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/04_sync_overview.png)
 
 ### Fill out forms for new files
 
 ** For every file found in the workspace, you will be prompted to provide details for each one.  Depending on what type of file it is, the forms will update to match your selection. **
 
-*** If you select 'Cluster', you will be prompted to provide a name (what the cluster will be labeled), a description, labels for each axis, and optionally the domain ranges of each axis.  When you are finished, click 'Sync' to save your entry. 
+** If you select 'Cluster', you will be prompted to provide a name (what the cluster will be labeled), a description, labels for each axis, and optionally the domain ranges of each axis.  When you are finished, click 'Sync' to save your entry. **
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/05_sync_cluster_info.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/05_sync_cluster_info.png)
 
 After you sync the file, you will see a dialog notifying you that the file is being loaded into the portal, and that you will receive an email when it has completed.
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/06_sync_cluster_completed.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/06_sync_cluster_completed.png)
 
 ***
 
