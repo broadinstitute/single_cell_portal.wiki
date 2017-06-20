@@ -6,7 +6,7 @@ If you add or edit data directly to your FireCloud workspace outside of the port
 
 * Any files found in the workspace that do not have a matching entry in your study will be added to your study (you will have a chance to choose which files to include and provide details about each one before saving).
 
-* All workspace & study permissions (i.e. people you have shared your study with) will be mirrored, **using the FireCloud workspace permissions as the master list**.  In other words, if you have shared your workspace with someone outside of the portal, a matching share will be added in the portal for your study.
+* Your study permissions (i.e. people you have shared your study with) will be made to match the permissions of the FireCloud workspace.  In other words, if you have shared your workspace with someone outside of the portal, a matching share will be added in the portal for your study.
 
 ## Synchronizing a study 
 
