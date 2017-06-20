@@ -20,7 +20,7 @@ If you add or edit data directly to your FireCloud workspace outside of the port
 
 **After you enter all of the normal information for a study (name, description, embargo date, public/private), select 'Yes' for 'Use an existing workspace?' and enter the name of your FireCloud workspace in the text field.** 
 
-_NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal.  You will need to email [single_cell_portal@broadinstitute.org](mailto:single_cell_portal@broadinstitute.org) for help creating a workspace in this project._
+_NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal.  Please email [single_cell_portal@broadinstitute.org](mailto:single_cell_portal@broadinstitute.org) for help creating a workspace in this project._
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/01_sync_from_workspace.png)
 
