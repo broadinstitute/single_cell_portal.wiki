@@ -1,4 +1,7 @@
 # Creating a Study
+
+Every study created in the portal also comes with a workspace in [FireCloud](https://software.broadinstitute.org/firecloud/), which has an attached Google Cloud Storage bucket.  This is where uploaded data files are stored.  When you create a study, you will receive an invitation email from FireCloud asking you to complete your registration.  While you can still interact with your study & data through the portal, you will not be able to view your FireCloud workspace or associated Google storage bucket until you complete the registration.
+
 ## Start at the portal home page.
 [Visit the site here](https://portals.broadinstitute.org/single_cell)
 
