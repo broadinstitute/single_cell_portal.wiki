@@ -4,7 +4,7 @@
 
 If you add or edit data directly to your FireCloud workspace outside of the portal, and would like to 'sync' the study with the workspace, you may do so in the portal.  This will have several effects on your study in the portal:
 
-* Any files found in the workspace that do not have a matching entry in your study will be added to your study (you will have a chance to choose which files to include and provide details about each one before saving).  If your study has an entry for a particular file that cannot be found
+* Any files found in the workspace that do not have a matching entry in your study will be added to your study (you will have a chance to choose which files to include and provide details about each one before saving).
 
 * All workspace & study permissions (i.e. people you have shared your study with) will be mirrored, **using the FireCloud workspace permissions as the master list**.  In other words, if you have shared your workspace with someone outside of the portal, a matching share will be added in the portal for your study.
 
