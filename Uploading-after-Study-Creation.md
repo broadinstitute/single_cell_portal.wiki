@@ -4,11 +4,11 @@ After a study is created all files can be deleted or updated and new files can b
 
 ## Log into the Portal
 ***Click "Login" in the upper right corner of the portal.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/account_creation_select_my_studies.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/00_home.png)
 
 ## Select your studies
 ***Select "My Studies" in the upper right hand corner.***
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/sharing_my_studies.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sharing_private_studies/00_my_studies_btn.png)
 
 ## Select the study to add or update data
 ***Select "Upload/Edit Data" for the study of interest.***
