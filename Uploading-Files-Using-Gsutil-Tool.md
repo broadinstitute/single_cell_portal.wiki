@@ -30,6 +30,8 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 1. Log in with the google account you use with the portal.
 
+1. *NOTE: You will most likely be asked to pick a project to use with your session.*  Since you will not be able to see the Single Cell Portal GCP project, please select any existing project you have, or create a new one.  This will not impact your permissions with the bucket in your study.
+
 1. Copy the code and paste it in your terminal.
 
 ### The following commands will always be executed to load data.
