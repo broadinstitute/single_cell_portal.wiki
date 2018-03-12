@@ -19,4 +19,5 @@
 8. [Uploading Many FastQ Files](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool)
 9. [Uploading Large FastQ Files](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool)
 10. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
-11. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
+11. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
+12. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
