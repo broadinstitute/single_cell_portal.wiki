@@ -27,6 +27,12 @@ You will need to upload your raw data to your bucket associated with the study.
 
 Please note, **it may be easier for you long term to collect all your fastqs.gz files in a "folder" in the bucket**. This is simply done by adding the directory you want to copy to in the gsutil cp command (the directory will automatically be made for you).
 
-An example of this if you were wanting to copy all fastq.gz files in your current directory and put them in the "fastqs" directory in the bucket.
+```
+# Initial example command
+# If you were wanting to copy all fastq.gz files in your current directory and put them in the bucket
 
+# Modified example command
+# Same as above but collecting the fastq.gz files in a "fastqs" directory in the bucket.
+
+```
 
