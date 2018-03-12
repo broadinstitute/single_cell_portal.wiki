@@ -14,7 +14,7 @@ Please go here to apply for free credits. If set up correctly, free credits in F
 # Step 2. Create a study
 
 You will first need to create a study so there is a place to work with your file.
-Please see instructions here.
+[Please see instructions here](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation).
 
 # Step 3. Upload data to a study
 
