@@ -4,7 +4,7 @@ We currently have the ability to run pipelines in the portal!!!! These pipelines
 
 Eventually, you will need a billing object to run pipelines but we offer free credits to get you going :-)
 
-# Step 0. Contact us to get access as an **alpha user**.
+# Step 0. Contact us to get **alpha user access**.
 Email us at single_cell_portal@broadinstitute.org
 
 # Step 1. Get free credits!
@@ -42,7 +42,10 @@ gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/fastqs/
 ## Select the workflow you would like to run and click next.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v1.png)
 ## Select the samples of interest and click next.
-The portal tried to guess files that are paired. Please review and if they are not right please download, edit, upload, and save).
+The portal tried to guess file names and pairings.  
+Please review and if they are not right please download, edit, upload, and save.  
+When samples are paired and named correctly, select the samples you would like to run.  
+Click next.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_samples_v1.png)
 ## Select parameters and submit.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/submit_workflow_v1.png)
