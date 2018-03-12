@@ -36,4 +36,10 @@ gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 # Same as above but collecting the fastq.gz files in a "fastqs" directory in the bucket.
 gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/fastqs/
 ```
-
+# Step 4. Run pipeline
+## Go to the "Workflows" tab in your study.
+## Select the workflow you would like to run and click next.
+## Select the samples of interest and click next.
+The portal tried to guess files that are paired. Please review and if they are not right please download, edit, upload, and save).
+## Select parameters and submit.
+## Feel free check in on the pipeline at the top of the page (click refresh as needed).
