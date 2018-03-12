@@ -45,5 +45,6 @@ gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/fastqs/
 The portal tried to guess files that are paired. Please review and if they are not right please download, edit, upload, and save).
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_samples_v1.png)
 ## Select parameters and submit.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/submit_workflow_v1.png)
 ## Feel free check in on the pipeline at the top of the page (click refresh as needed).
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/monitor_runs_v1.png)
