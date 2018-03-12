@@ -30,10 +30,10 @@ Please note, **it may be easier for you long term to collect all your fastqs.gz 
 ```
 # Initial example command
 # If you were wanting to copy all fastq.gz files in your current directory and put them in the bucket
-gsutil cp *.fastq.gz gs://bucket_id
+gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 
 # Modified example command
 # Same as above but collecting the fastq.gz files in a "fastqs" directory in the bucket.
-gsutil cp *.fastq.gz gs://bucket_id/fastqs
+gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/fastqs/
 ```
 
