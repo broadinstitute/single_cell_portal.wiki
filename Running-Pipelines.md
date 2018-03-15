@@ -11,7 +11,7 @@ Email us at single_cell_portal@broadinstitute.org
 
 [Please go here to apply for free credits.](https://software.broadinstitute.org/firecloud/documentation/freecredits).
 
-If set up correctly, free credits in FireCloud will work as free credits in the Singel Cell Portal.
+If set up correctly, free credits in FireCloud will work as free credits in the Single Cell Portal.
 
 # Step 2. Create a study
 
