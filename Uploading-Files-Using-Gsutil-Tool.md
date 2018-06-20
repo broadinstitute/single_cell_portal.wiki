@@ -42,7 +42,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 1. Or copy all compressed fastq files to the bucket.  ```gsutil cp *.fastq.gz gs://bucket_id```
 
-1. Done! Let us know you are complete and we will attach your data to the portal study.
+1. Once this is complete, log back into the portal, click 'My Studies' in your profile menu, and then click 'Sync' next to the study from above.  This will let you 'synchronize' the data in the bucket to the study.
 
 ## Troubleshooting:
 
