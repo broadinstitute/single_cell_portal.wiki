@@ -6,13 +6,11 @@ Single Cell Portal sends e-mail notifications for changes made by others to all 
 
 ## Modify your notification settings in your user profile
 After logging into the portal, click your user name in the upper right corner, and choose "My Profile" from the dropdown menu.
-![]
-(https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/portal_profile.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/portal_profile.png)
 
 ### Admin Email Delivery (A)
 Toggle to turn off/on delivery of information emails from Single Cell Portal Administrators
 
 ### My Study Subscriptions (B)
 Delivery of emails can be controlled on a per-study basis for notifications sent directly by Single Cell Portal.
-
-(https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/portal_notifications.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/portal_notifications.png)
