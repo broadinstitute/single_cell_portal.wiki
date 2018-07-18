@@ -2,7 +2,7 @@
 
 Email notifications are on by default for all studies that are accessible to you
  
-# To turn off/on study notifications and Single Cell Portal information emails
+# To turn off/on Single Cell Portal email notifications
 
 ## Start at the portal home page.
 [Visit the site here](https://portals.broadinstitute.org/single_cell)
