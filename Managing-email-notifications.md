@@ -1,25 +1,18 @@
 # About email notifications
 
-Email notifications are on by default for all studies that are accessible to you
+Single Cell Portal sends e-mail notifications for changes made by others to all studies that are accessible to you. Email notifications are on by default but can be configured on a per-study basis. Delivery of Single Cell Portal administrative emails can also be configured. Emails are also sent by FireCloud when access permissions are changed for for FireCloud workspaces that are accessible to you. FireCloud email notifications are managed through the FireCloud user interface.
  
 # To turn off/on Single Cell Portal email notifications
 
-## Start at the portal home page.
-[Visit the site here](https://portals.broadinstitute.org/single_cell)
-
-## Log in
-If you have not already, log in. 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/00_home.png)
-
-Log in with your google account credentials.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/01_google_login.png)
-
-## After log in, visit your user profile
-After log in, modify your notifications settings located in your user profile. In the upper right corner, click on your user name and then click on "My Profile".
+## Modify your notification settings in your user profile
+After logging into the portal, click your user name in the upper right corner, and choose "My Profile" from the dropdown menu.
 ![]
+https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/portal_profile.png
 
-1. Access your Single Cell Portal user profile using the dropdown in the upper right hand corner 
+###Admin Email Delivery (A)
+Toggle to turn off/on delivery of information emails from Single Cell Portal Administrators
 
-To turn off/on delivery of information emails from Single Cell Portal Administrators
-
+###My Study Subscriptions (B)
 Delivery of emails can be controlled on a per-study basis for notifications sent directly by Single Cell Portal.
+
+https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/portal_notifications.png
