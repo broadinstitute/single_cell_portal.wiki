@@ -35,7 +35,8 @@ Manage notifications on a per-study basis for emails sent directly by Single Cel
 ## Modify your FireCloud notification settings
 1. After logging into [FireCloud](https://portal.firecloud.org/), click your user name in 
 the upper right corner, and choose "notifications" from the dropdown menu
-<br/>
+
+
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/firecloud_notifications.png)
 
 <br/>
