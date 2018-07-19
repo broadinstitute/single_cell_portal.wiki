@@ -19,10 +19,10 @@ After logging into the portal, click your user name in the upper right corner, a
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/portal_profile.png)
 
-### Admin Email Delivery (A)
+### A. Admin Email Delivery
 Toggle to turn off/on delivery of information emails from Single Cell Portal Administrators
 
-### My Study Subscriptions (B)
+### B. My Study Subscriptions
 Manage notifications on a per-study basis for emails sent directly by Single Cell Portal.
 <br/>
 
@@ -32,13 +32,13 @@ Manage notifications on a per-study basis for emails sent directly by Single Cel
 # To turn off/on FireCloud email notifications
 
 ## Modify your FireCloud notification settings
-After logging into [FireCloud] (https://portal.firecloud.org/), click your user name in 
+1. After logging into [FireCloud](https://portal.firecloud.org/), click your user name in 
 the upper right corner, and choose "notifications" from the dropdown menu
 <br/>
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/firecloud_notifications.png)
 
-Enable/Disable FireCloud e-mails by notification type:
+2. Enable/Disable FireCloud e-mails by notification type:
 <br/>
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/notification_choices.png)
+<img src="https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/notification_choices.png" alt="notification choices" width="300" height="300">
