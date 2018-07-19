@@ -41,4 +41,4 @@ the upper right corner, and choose "notifications" from the dropdown menu
 Enable/Disable FireCloud e-mails by notification type:
 <br/>
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/notification_choices.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/managing_notifications/notification_choices.png){:height="50%" width="50%"}
