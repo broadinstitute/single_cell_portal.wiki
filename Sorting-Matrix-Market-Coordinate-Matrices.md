@@ -12,7 +12,7 @@ We have provided a Python script for sorting coordinate matrices into the correc
 
 `python3 SortSparseMatrix.py /path/to/your/unsorted/matrix.mtx`
 
-This will create a new matrix with 'gene_sorted-' appended to the beginning of the filename.
+This will create a new matrix with `gene_sorted-` appended to the beginning of the filename.
 
 ## Requirements
 
