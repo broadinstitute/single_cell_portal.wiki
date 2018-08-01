@@ -16,4 +16,4 @@ This will create a new matrix with `gene_sorted-` appended to the beginning of t
 
 ## Requirements
 
-`SortSparseMatrix.py` requires [Python 3](https://www.python.org/downloads/) and the `[pandas](https://pandas.pydata.org/)` library.
+`SortSparseMatrix.py` requires [Python 3](https://www.python.org/downloads/) and the [`pandas`](https://pandas.pydata.org/) library.
