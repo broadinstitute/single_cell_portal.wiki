@@ -1,6 +1,6 @@
 # Overview
 
-Before a [coordinate matrix](https://math.nist.gov/MatrixMarket/formats.html#coord) (also known as a gene-barcode matrix, from [10X Genomics](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/matrices)) can be uploaded to the Single Cell Portal, it must be sorted by the order of the gene indices (values in the first column of the matrix).  Default output from 10X has the matrix sorted by the barcode indices (values in the second column).
+Before a [coordinate matrix](https://math.nist.gov/MatrixMarket/formats.html#coord) (also known as a gene-barcode matrix, from [10x Genomics](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/matrices)) can be uploaded to the Single Cell Portal, it must be sorted by the order of the gene indices (values in the first column of the matrix).  Default output from 10x has the matrix sorted by the barcode indices (values in the second column).
 
 ## Reasoning
 
