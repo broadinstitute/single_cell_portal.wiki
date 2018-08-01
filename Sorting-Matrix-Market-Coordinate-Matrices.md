@@ -9,6 +9,7 @@ Due to the nature of how data is parsed and stored in the Single Cell Portal, pa
 ## Sorting your coordinate matrix
 
 We have provided a Python script for sorting coordinate matrices into the correct order for parsing in the Single Cell Portal.  The script can be downloaded [here](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/scripts/SortSparseMatrix.py).  To sort the matrix, download the script, and type the following on the command line:
+
 `python3 SortSparseMatrix.py /path/to/your/unsorted/matrix.mtx`
 
 This will create a new matrix with 'gene_sorted-' appended to the beginning of the filename.
