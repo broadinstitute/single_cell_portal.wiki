@@ -13,7 +13,3 @@ We have provided a [Python script](https://raw.githubusercontent.com/broadinstit
 `python3 SortSparseMatrix.py /path/to/your/unsorted/matrix.mtx`
 
 This will create a new matrix with `gene_sorted-` appended to the beginning of the filename.  You can also run `python3 SortSparseMatrix.py -h` for usage help.
-
-## Requirements
-
-`SortSparseMatrix.py` requires [Python 3](https://www.python.org/downloads/) and the [`pandas`](https://pandas.pydata.org/) library.
