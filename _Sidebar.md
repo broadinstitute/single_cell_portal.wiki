@@ -22,3 +22,4 @@
 11. [Managing Email Notifications](https://github.com/broadinstitute/single_cell_portal/wiki/Managing-email-notifications)
 12. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
 13. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
+14. [Sorting Matrix Marker Coordinate Matrices](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices)
