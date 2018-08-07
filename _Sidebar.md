@@ -23,4 +23,4 @@
 12. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
 13. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
 14. [Sorting Matrix Market Coordinate Matrices](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices)
-15. [Viewing Dot Plots](https://github.com/broadinstitute/single_cell_portal/wiki/viewing-dotplots)
+15. [Viewing Dot Plots](https://github.com/broadinstitute/single_cell_portal/wiki/Viewing-Dot-Plots)
