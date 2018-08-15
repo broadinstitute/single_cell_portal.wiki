@@ -8,7 +8,7 @@ You will first need to create a study so there is a place to work with your file
 
 If you see the "Workflows" tab, you have a study that is set up correctly for you to run pipelines.
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_samples_v1.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
 
 # Step 2. Upload data to a study
 
