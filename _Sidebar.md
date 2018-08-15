@@ -21,6 +21,8 @@
 10. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
 11. [Managing Email Notifications](https://github.com/broadinstitute/single_cell_portal/wiki/Managing-email-notifications)
 12. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
+   - [Add Billing Projects](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects)
+   - [Pipelines for 10X](https://github.com/broadinstitute/single_cell_portal/wiki/Pipelines-10X)
 13. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
 14. [Sorting Matrix Market Coordinate Matrices](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices)
 15. [Viewing Dot Plots](https://github.com/broadinstitute/single_cell_portal/wiki/Viewing-Dot-Plots)
