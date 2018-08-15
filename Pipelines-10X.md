@@ -6,7 +6,7 @@ You will first need to create a study so there is a place to work with your file
 
 # Step 2. Check for Computes Access
 
-If you see the "Workflows" tab, you have a study that is set up correctly for you to run pipelines.
+If you see the "Analysis" tab, you have a study that is set up correctly for you to run pipelines.
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
 
