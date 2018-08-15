@@ -2,4 +2,4 @@ We have a growing collection of standardized pipelines from different consortium
 
 Running a pipeline will occur computing costs, these tend to be minimal and much less than the cost of the assay but do change with the size of the data and the nature of the pipeline. To have pipelines turned on in your study you will need to provide a Google Billing Project to fund the study. The charges accrued from running pipelines come from Google Cloud Platform and not the Single Cell Portal. These can be monitored using Google Cloud Platform Billing and Admin Consoles.
 
-[Learn more about free credits for first-time users!](https://github.com/broadinstitute/single_cell_portal/wiki/Free-Credits).
+[Learn more about free credits for first-time users!](https://github.com/broadinstitute/single_cell_portal/wiki/Free-Credits)
