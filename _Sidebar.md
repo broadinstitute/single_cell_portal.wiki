@@ -1,5 +1,5 @@
 1. [Overview](https://github.com/broadinstitute/single_cell_portal/wiki)
-2. [Creating an Account](https://github.com/broadinstitute/single_cell_portal/wiki/Creating-an-account)
+1. [Creating an Account](https://github.com/broadinstitute/single_cell_portal/wiki/Creating-an-account)
 3. [Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Overview-and-Permission)
    - [Overview and Permissions](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Overview-and-Permission)
    - [Creating a Study](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation)
