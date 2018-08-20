@@ -12,5 +12,5 @@ This process will differ per institute. [Learn from Google about Billing Account
 
 ## Add a Google Billing Account to the Single Cell Portal
 
-**Please note this process creates a Firecloud billing project as that the Single Cell Portal uses. Both systems will be set-up with your billing.**
+**Please note this process creates a Firecloud billing project which the Single Cell Portal will use. Both systems will be set-up with your billing.**
 
