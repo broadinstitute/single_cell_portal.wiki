@@ -17,7 +17,7 @@ When you make a study in the portal, others will be able to:
 Explore the portal at https://portals.broadinstitute.org/single_cell
 
 The Single Cell Portal was initially developed as a part of the BRAIN (Brain Research through Advancing Innovative Neurotechnologies) initiative. A presidential directive to harness and develop technologies to better understand the brain.
-To read more about the BRIAN Initiative, please visit http://www.braininitiative.nih.gov/
+To read more about the BRIAN Initiative, please visit http://www.braininitiative.nih.gov/ . The Single Cell Portal continues to be operated and developed as a generous gift from the Klarman Family as a part of the Klarman Cell Observatory.
 
 # Need Help?
 
