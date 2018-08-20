@@ -60,7 +60,7 @@ After running a pipeline, you have access to the files if you want to inspect th
    - You can sync some files now and some files later.   
 
 # Step 5. Review and Sync!
-For every file found in the workspace, you will be prompted to provide details for each one. Depending on what type of file it is, the forms will update to match your selection. For 10X we will make guesses for you on how you want to sync the run to optimize portal functionality. Feel free to edit or just use defaults. Click sync to sync each file. For more details, please read our (sync detail page)[https://github.com/broadinstitute/single_cell_portal/wiki/Synchronizing-Study-Data].
+For every file found in the workspace, you will be prompted to provide details for each one. Depending on what type of file it is, the forms will update to match your selection. For 10X we will make guesses for you on how you want to sync the run to optimize portal functionality. Feel free to edit or just use defaults. Click sync to sync each file. For more details, please read our [sync detail page](https://github.com/broadinstitute/single_cell_portal/wiki/Synchronizing-Study-Data).
 
 **NOTE: If you do not want a file to show up in your study, you can either leave the form blank, or click "Don't Sync" to remove the form from the page.** The portal will ignore that file for now. You can add it in at a later date if you wish by re-running the 'Sync Workspace' function for this study.
 
