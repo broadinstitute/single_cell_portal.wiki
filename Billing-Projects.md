@@ -16,11 +16,11 @@ This process will differ per institute. [Learn more here, in section 1.](https:/
 
 After logging in, select the "My Billing Projects" drop-down.
 
-![]()
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/billing-projects/select-billing-projects.png)
 
 Click "+ New Billing Project".
 
-![]()
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/billing-projects/billing-projects-select-create.png)
 
 A simple form will appear to fill out. Please note the following restrictions on project names:   
 - Use only lowercase letters, numbers, and hyphens.   
@@ -29,7 +29,7 @@ A simple form will appear to fill out. Please note the following restrictions on
 
 **Also note, you can only try a project name once. If not successful, that project name is no longer usable.**
 
-![]()
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/billing-projects/create-billing-project.png)
 
 ## Use and Administration
 
@@ -37,5 +37,5 @@ Now that you have a billing project, you can use it when you create a study. It 
 
 Add users in the My Billing Projects page with "Add User".
 
-![]()
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/billing-projects/billing-projects-add-users.png)
 
