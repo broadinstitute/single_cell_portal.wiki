@@ -10,4 +10,7 @@ When you add a study to a billing account, your billing account will be charged 
 
 This process will differ per institute. [Learn from Google about Billing Accounts here](https://cloud.google.com/billing/docs/how-to/manage-billing-account)
 
-## Modify your notification settings in your user profile
+## Add a Google Billing Account to the Single Cell Portal
+
+**Please note this process creates a Firecloud billing project as that the Single Cell Portal uses. Both systems will be set-up with your billing.**
+
