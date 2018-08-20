@@ -8,7 +8,7 @@ When you add a study to a billing account, your billing account will be charged 
  
 # Obtain a Google Billing Account
 
-This process will differ per institute. [Learn more here, in section 1.](https://software.broadinstitute.org/firecloud/documentation/article?id=9762) Note please add the billing object through the portal and not FireCloud (instructions below).
+This process will differ per institute. [Learn more here, in section 1.](https://software.broadinstitute.org/firecloud/documentation/article?id=9762) Note, please add the billing object through the portal and not FireCloud (instructions below).
 
 ## Add a Google Billing Account to the Single Cell Portal
 
