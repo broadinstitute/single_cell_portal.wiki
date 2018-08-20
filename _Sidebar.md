@@ -20,8 +20,6 @@
 1. [Uploading Large FastQ Files](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool)
 1. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
 1. [Managing Email Notifications](https://github.com/broadinstitute/single_cell_portal/wiki/Managing-email-notifications)
-1. [Uploading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Data)
-   - [Upload Wizard Overview](https://github.com/broadinstitute/single_cell_portal/wiki/Upload-Overview)
 1. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
    - [Add Billing Projects](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects)
    - [Pipelines for 10X](https://github.com/broadinstitute/single_cell_portal/wiki/Pipelines-10X)
