@@ -14,3 +14,7 @@ This process will differ per institute. [Learn from Google about Billing Account
 
 **Please note this process creates a Firecloud billing project which the Single Cell Portal will use. Both systems will be set-up with your billing.**
 
+## Use and Administration
+
+Now that you have a billing project, you can use it when you create a study. It will be available to you to select to if you want to create a study that requires computes. You can add people to your billing object and enable their ability to run computes through "My Billing Projects". *Please note the Single Cell Portal is not responsible for costs accrued by the use of billing project; please only add users to your project that will be responsible with the use of the project.*
+
