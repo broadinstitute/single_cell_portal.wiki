@@ -64,5 +64,9 @@ For every file found in the workspace, you will be prompted to provide details f
 
 **NOTE: If you do not want a file to show up in your study, you can either leave the form blank, or click "Don't Sync" to remove the form from the page.** The portal will ignore that file for now. You can add it in at a later date if you wish by re-running the 'Sync Workspace' function for this study.
 
+Here is an example form for syncing an expression matrix as well as the sync button to complete the action.
+
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/07_sync_expression_info.png)
+
 # Step 6. Enjoy Your Data in Your Study
 Ok, done! If you selected defaults, you should have a study full of interactive plots, metadata labels, and files to download and share.
