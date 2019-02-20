@@ -15,5 +15,5 @@ _Rows:_ The first of the two rows starts with the entry "NAME", after this the n
 ```
 # To check the format of your file use the script verify_portal_file.py
 # Requires python 3.x
-python verify_portal_file.py --metadata_file metadata_example.txt
+python verify_portal_file.py --metadata-file metadata_example.txt
 ```
