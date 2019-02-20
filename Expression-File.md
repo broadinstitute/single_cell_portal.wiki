@@ -11,5 +11,5 @@
 ```
 # To check the format of your file use the script verify_portal_file.py
 # Requires python 3.x
-python verify_portal_file.py --expression expression_example.txt
+python verify_portal_file.py --expression-files expression_example.txt
 ```
