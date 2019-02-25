@@ -21,5 +21,5 @@ Several of the file types below can be checked with the [verify_portal_file.py s
 ```
 # To check the format of your file use the script verify_portal_file.py
 # Requires python 3.x
-python verify_portal_file.py --coordinates_file coordinates_1.txt coordinates_2.txt --metadata_file metadata_example.txt --expression-files expression_example.txt --gene_list genes_1.txt gene_2.txt
+python verify_portal_file.py --coordinates-file coordinates_1.txt coordinates_2.txt --metadata-file metadata_example.txt --expression-files expression_example.txt --gene_list genes_1.txt gene_2.txt
 ```
