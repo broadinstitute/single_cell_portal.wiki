@@ -68,16 +68,15 @@ Now we will declare our workflow inputs.  If you are familiar with FireCloud, yo
 
 Here is what you need to fill for submission inputs to run inferCNV in SCP (take care to use quotations marks where shown!):
 
-
-**infercnv.ref_cluster_name: References**  
-**infercnv.ref_cluster_file: References**  
-**infercnv.obs_cluster_name: Observations**  
 **infercnv.delimiter: “\t”**  
-**infercnv.reference_cell_annotation: “Sample”**  
-**infercnv.observation_cell_annotation: "Sample"**  
-**infercnv.matrix_file: oligodendroglioma\_expression\_downsampled.counts.matrix.txt**  
-**infercnv.ref_group_name: “Sample”**  
+**infercnv.matrix_file: oligodendroglioma_expression_downsampled.counts.matrix.txt**  
 **infercnv.obs_cluster_file: Observations**  
+**infercnv.obs_cluster_name: Observations**  
+**infercnv.observation_cell_annotation: "Sample"**  
+**infercnv.ref_cluster_file: References**  
+**infercnv.ref_cluster_name: References**  
+**infercnv.ref_group_name: “Sample”**  
+**infercnv.reference_cell_annotation: “Sample”**  
 
 It should look like this:
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/infercnv/infercnv_image4.png)
@@ -90,10 +89,9 @@ Your workflow will likely take less than 15 minutes to complete.   While it runs
 The inferCNV workflow in SCP requires designating some cells as reference (i.e. normal) cells.  This provides baseline expression values that yield more precise CNV classification among  observation (i.e. tumor) cells.  Reference cells are labeled in our reference cluster file.
 
 Reference cell parameters include:
-
-**infercnv.ref_cluster_name: References**
-**infercnv.ref_cluster_file: References**
-**infercnv.reference_cell_annotation: “Sample”**
+**infercnv.ref_cluster_file: References**  
+**infercnv.ref_cluster_name: References**  
+**infercnv.reference_cell_annotation: “Sample”**  
 
 Open **oligodendroglioma_references_clusters.test.txt**, the reference cluster file.  This is the cluster file you named “**References**”.  The “**Sample**” value for **infercnv.reference_cell_annotation** corresponds to the “Sample” cell annotation heading in oligodendroglioma_references_clusters.test.txt.  This file contains only reference cells; the 44 rows represent the reference cells in this example dataset.  
 
@@ -110,7 +108,7 @@ The SCP inferCNV workflow also requires designating some cells as observation (t
 
 Observation cell parameters are as follows:
 
-**infercnv.obs_cluster_name: Observations**
+**infercnv.obs_cluster_name: Observations**  
 **infercnv.observation_cell_annotation: "Sample"**
 
 Open **oligodendroglioma_observations_clusters.test.txt**.  This is the cluster file you named “**Observations**”  This file contains only reference cells; the 144 rows represent the observation cells in this example dataset.  Note that the The “**Sample**” value for **infercnv.observation_cell_annotation** corresponds to the “Sample” cell annotation heading in the metadata file you uploaded in Step 1c above.  
