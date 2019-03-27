@@ -2,7 +2,7 @@
 
 [Single Cell Portal](https://portals.broadinstitute.org/single_cell) supports running inferCNV workflows and visualizing results in interactive genomic heatmaps on the web.  InferCNV is an analysis method for inferring copy number variations (CNVs) from single-cell RNA-seq data.  It is useful for researching cancer genomes.  Running inferCNV in SCP is an easy way to explore your RNA-seq cancer data and share insightful visualizations with other researchers.
 
-This tutorial will get you up and running with inferCNV in SCP by stepping through an example analysis workflow.  It should take 15-30 minutes.  Reach out to (<a href="scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>) or on the [#scp Slack channel](https://broadinstitute.slack.com/messages/C9YSEMSFR/)#scp Slack channel with any questions or comments.  
+This tutorial will get you up and running with inferCNV in SCP by stepping through an example analysis workflow.  It should take 15-30 minutes.  Reach out to (<a href="scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>) or on the [#scp Slack channel](https://broadinstitute.slack.com/messages/C9YSEMSFR/) with any questions or comments.  
 
 By the end, you will reproduce the following interactive visualization in Single Cell Portal:
 
@@ -13,7 +13,7 @@ By the end, you will reproduce the following interactive visualization in Single
 Before running the example inferCNV workflow, you will need to get test data, create a study, and sync existing example data into it.
 ### 1a: Fetch test data
 
-### First, fetch test data from GitHub like so:
+First, fetch test data from GitHub like so:  
 ```
 mkdir ~/scp_infercnv
 cd ~/scp_infercnv
@@ -24,12 +24,12 @@ git checkout 46893f7
 cp WDL/infercnv/test_data/oligodendroglioma_* ..
 ```
 
-Ensure your expected test data was copied successfully:
+Ensure your expected test data was copied successfully:  
 ```
 ls ../oligodendroglioma_*
 ```
 
-You should see:
+You should see:  
 ```
 ../oligodendroglioma_expression_downsampled.counts.matrix.txt 
 ../oligodendroglioma_observation_clusters.test.txt
@@ -69,15 +69,15 @@ Now we will declare our workflow inputs.  If you are familiar with FireCloud, yo
 Here is what you need to fill for submission inputs to run inferCNV in SCP (take care to use quotations marks where shown!):
 
 
-**infercnv.ref_cluster_name: References**
-**infercnv.ref_cluster_file: References**
-**infercnv.obs_cluster_name: Observations**
-**infercnv.delimiter: “\t”**
-**infercnv.reference_cell_annotation: “Sample”**
-**infercnv.observation_cell_annotation: "Sample"**
-**infercnv.matrix_file: oligodendroglioma\_expression\_downsampled.counts.matrix.txt**
-**infercnv.ref_group_name: “Sample”**
-**infercnv.obs_cluster_file: Observations**
+**infercnv.ref_cluster_name: References**  
+**infercnv.ref_cluster_file: References**  
+**infercnv.obs_cluster_name: Observations**  
+**infercnv.delimiter: “\t”**  
+**infercnv.reference_cell_annotation: “Sample”**  
+**infercnv.observation_cell_annotation: "Sample"**  
+**infercnv.matrix_file: oligodendroglioma\_expression\_downsampled.counts.matrix.txt**  
+**infercnv.ref_group_name: “Sample”**  
+**infercnv.obs_cluster_file: Observations**  
 
 It should look like this:
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/infercnv/infercnv_image4.png)
