@@ -68,15 +68,15 @@ Now we will declare our workflow inputs.  If you are familiar with FireCloud, yo
 
 Here is what you need to fill for submission inputs to run inferCNV in SCP (take care to use quotations marks where shown!):
 
-**infercnv.delimiter: “\t”**  
+**infercnv.delimiter: "\t"**  
 **infercnv.matrix_file: oligodendroglioma_expression_downsampled.counts.matrix.txt**  
 **infercnv.obs_cluster_file: Observations**  
 **infercnv.obs_cluster_name: Observations**  
 **infercnv.observation_cell_annotation: "Sample"**  
 **infercnv.ref_cluster_file: References**  
 **infercnv.ref_cluster_name: References**  
-**infercnv.ref_group_name: “Sample”**  
-**infercnv.reference_cell_annotation: “Sample”**  
+**infercnv.ref_group_name: "Sample"**  
+**infercnv.reference_cell_annotation: "Sample"**  
 
 It should look like this:
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/infercnv/infercnv_image4.png)
@@ -91,7 +91,7 @@ The inferCNV workflow in SCP requires designating some cells as reference (i.e. 
 Reference cell parameters include:
 **infercnv.ref_cluster_file: References**  
 **infercnv.ref_cluster_name: References**  
-**infercnv.reference_cell_annotation: “Sample”**  
+**infercnv.reference_cell_annotation: "Sample"**  
 
 Open **oligodendroglioma_references_clusters.test.txt**, the reference cluster file.  This is the cluster file you named “**References**”.  The “**Sample**” value for **infercnv.reference_cell_annotation** corresponds to the “Sample” cell annotation heading in oligodendroglioma_references_clusters.test.txt.  This file contains only reference cells; the 44 rows represent the reference cells in this example dataset.  
 
@@ -100,7 +100,7 @@ _Figure 1: Excerpt of oligodendroglioma_references_clusters.test.txt, the exampl
 
 The final parameter for references is:
 
-**infercnv.ref_group_name: “Sample”**
+**infercnv.ref_group_name: "Sample"**
 
 This corresponds to the cell annotation heading in our references cluster file, **oligodendroglioma_references_clusters.test.txt**.  In this case the value “Sample” for ref_group_name is also the value for reference_cell_annotation.  That may not be so in your other datasets.  In that case, remember that ref_group_name corresponds to the name of the SCP annotation containing references with values that will label observation cells, and reference_cell_annotation corresponds to the name of the SCP annotation with values that will be used to label reference cells.
 
