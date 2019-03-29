@@ -21,4 +21,4 @@ To read more about the BRIAN Initiative, please visit http://www.braininitiative
 
 # Need Help?
 
-Email us at single_cell_portal@broadinstitute.org
+Email us at scp-support@broadinstitute.zendesk.com
