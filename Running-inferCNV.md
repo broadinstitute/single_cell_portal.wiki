@@ -134,3 +134,8 @@ The Explore tab is where we will visualize and interact with inferCNV results in
 Congratulations, you have successfully run inferCNV in Single Cell Portal!  
 
 Here, you can filter by cluster label (e.g. “malignant_MGH36”) and also adjust margins between chromosomes.  The genomic heatmap shows averages within each cluster of the expression values processed by inferCNV.
+
+# Data requirements
+Running inferCNV in Single Cell Portal has a few data requirements:
+* Expression matrix must be a square, dense matrix that is in .txt format, and not gzipped.
+* Expression matrix must be < 4 GB.
