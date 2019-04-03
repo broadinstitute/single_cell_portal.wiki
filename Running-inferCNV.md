@@ -137,5 +137,5 @@ Here, you can filter by cluster label (e.g. “malignant_MGH36”) and also adju
 
 # Data requirements
 Running inferCNV in Single Cell Portal has a few data requirements:
-* Expression matrix must be a square, dense matrix that is in .txt format, and not gzipped.
+* Expression matrix must be a square, dense matrix file that ends in ".txt" and is not gzipped.
 * Expression matrix must be < 4 GB.
