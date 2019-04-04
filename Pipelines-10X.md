@@ -1,6 +1,6 @@
 # Step 1. Create a study
 
-You will first need to create a study so there is a place to work with your file. When you create the study, make sure to select the correct billing project. If you do not know what the billing project is or do not have access to your billing project (do not see it in the drop down), please contact the person who is responsible for adding it to the portal to confirm they did and you have access to it. Note: if you would like to use our analysis test billing project that is free of charge, please contact us at scp-support@broadinstitute.zendesk.com.
+You will first need to create a study so there is a place to work with your file. When you create the study, make sure to you use a billing project that is not the Default Project.  Note: if you would like to use our analysis test billing project that is free of charge, please contact us at scp-support@broadinstitute.zendesk.com.
 
 [Please see instructions here to create a study](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation).
 
