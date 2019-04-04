@@ -23,7 +23,7 @@
 1. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
    - [Add Billing Projects](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects)
    - [Running inferCNV](https://github.com/broadinstitute/single_cell_portal/wiki/Running-inferCNV)
-   - [Pipelines for 10X](https://github.com/broadinstitute/single_cell_portal/wiki/Pipelines-10X)
+   - [Running cellranger_scCloud](https://github.com/broadinstitute/single_cell_portal/wiki/Running-cellranger_scCloud)
 1. [Sorting Matrix Market Coordinate Matrices](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices)
 1. [Viewing Dot Plots](https://github.com/broadinstitute/single_cell_portal/wiki/Viewing-Dot-Plots)
 1. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
