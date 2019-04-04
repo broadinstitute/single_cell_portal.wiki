@@ -1,6 +1,6 @@
 # Step 1. Create a study
 
-You will first need to create a study so there is a place to work with your file. When you create the study, make sure to select the correct billing project. If you do not know what the billing project is or do not have access to your billing project (do not see it in the drop down), please contact the person who is responsible for adding it to the portal to confirm they did and you have access to it.
+You will first need to create a study so there is a place to work with your file. When you create the study, make sure to select the correct billing project. If you do not know what the billing project is or do not have access to your billing project (do not see it in the drop down), please contact the person who is responsible for adding it to the portal to confirm they did and you have access to it. Note: if you would like to use our analysis test billing project that is free of charge, please contact us at scp-support@broadinstitute.zendesk.com.
 
 [Please see instructions here to create a study](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation).
 
@@ -12,7 +12,7 @@ If you see the "Analysis" tab, you have a study that is set up correctly for you
 
 # Step 3. Upload data to a study
 
-You will need to upload your fastq.gz files from your sequencing run to your bucket associated with the study.
+You will need to upload your csv file and the fastq.gz files from your sequencing run to your bucket associated with the study.
 
 [Here are instructions to upload to your bucket using gsutil](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool).
 
@@ -32,15 +32,11 @@ gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/fastqs/
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
 ## Select the pipeline “Cell Ranger”.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v1.png)
-## Select the samples of interest and click next.
-The portal tries to guess file names and pairings.
-Please review and if they are not right please export, edit, upload, and save.
-When samples are paired and named correctly, select the samples you would like to run.
-Click next.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_samples_v1.png)
-## Select parameters and submit.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/submit_workflow_v1.png)
+## Set parameters and submit.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/submit_workflow_v2.png)
+ - Version info:
+   - CellRanger: 2.2.0
+   - scCloud: 0.6.0
 ## Feel free to check in on the pipeline (click refresh as needed).
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/monitor_runs_v1.png)
 You can come back to the submission history to check on the status your workflows. Feel free to refresh as needed.
