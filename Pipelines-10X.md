@@ -30,8 +30,8 @@ gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/fastqs/
 # Step 4. Run pipeline
 ## Go to the "Analysis" tab in your study.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
-## Select the pipeline “Cell Ranger”.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v1.png)
+## Select the pipeline “cellranger_scCloud_workflow”.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v2.png)
 ## Set parameters and submit.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/submit_workflow_v2.png)
  - Version info:
