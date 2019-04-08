@@ -13,7 +13,7 @@ By the end, you will reproduce the following interactive visualization in Single
 Before running the example inferCNV workflow, you will need to get test data, create a study, and sync existing example data into it.
 ### 1a: Fetch test data
 
-First, fetch test data from GitHub like so:  
+First, fetch test data from GitHub like so:
 ```
 mkdir ~/scp_infercnv
 cd ~/scp_infercnv
@@ -37,7 +37,7 @@ You should see:
 ../oligodendroglioma_reference_clusters.test.txt
 ```
 ### 1b: Create study
-Create a study at [https://portals.broadinstitute.org/single_cell](https://portals.broadinstitute.org/single_cell) by clicking the menu at upper right and “Add a Study”.  Name your study “inferCNV walkthrough for <your name>”, e.g. “inferCNV walkthrough for Alice”.  Any unique study name will do.  Select “Public: No” to ensure your walkthrough is only visible to you. Then, select “FireCloud Billing Project: <your billing project name>”. Note: if you would like to use our analysis test billing project that is free of charge, please contact us at <a href="mailto:scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>.
+Create a study at [https://portals.broadinstitute.org/single_cell](https://portals.broadinstitute.org/single_cell) by clicking the menu at upper right and “Add a Study”.  Name your study “inferCNV walkthrough for \<your name>”, e.g. “inferCNV walkthrough for Alice”.  Any unique study name will do.  Select “Public: No” to ensure your walkthrough is only visible to you. Then, select “FireCloud Billing Project: \<your billing project name>”. Note: if you would like to use our analysis test billing project that is free of charge, please contact us at <a href="mailto:scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>.
 
 Your study is ready.  It should look like this (with your name, not “eweitz”, in the “Name” field):
 
