@@ -4,5 +4,5 @@ Running a pipeline will occur computing costs, these tend to be minimal and much
 
 [Learn more about free credits for first-time users!](https://github.com/broadinstitute/single_cell_portal/wiki/Free-Credits)
 
-[How to run pipelines for 10X Assays](https://github.com/broadinstitute/single_cell_portal/wiki/Running-cellranger_scCloud)
+[How to run pipelines for 10X Assays](https://github.com/broadinstitute/single_cell_portal/wiki/Running-cellranger_scCloud)  
 [How to run inferCNV in Single Cell Portal](https://github.com/broadinstitute/single_cell_portal/wiki/Running-inferCNV)
