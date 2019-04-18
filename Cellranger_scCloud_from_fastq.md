@@ -14,7 +14,7 @@ You will first need to create a study so there is a place to work with your file
 
 [Please see instructions here to create a study](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation).
 
-# Step 2. Check for Computes Access
+# Step 2. Check for Compute Access
 
 If you see the "Analysis" tab, you have a study that is set up correctly for you to run pipelines.
 
@@ -23,14 +23,14 @@ If you see the "Analysis" tab, you have a study that is set up correctly for you
 
 # Step 3. Upload data to a study
 
-For this tutorial, please download [1k Brain Nuclei from an E18 Mouse](https://support.10xgenomics.com/single-cell-gene-expression/datasets/2.1.0/nuclei_900), a  10x Genomics public data set.
+For this tutorial, please download [1k Brain Nuclei from an E18 Mouse](https://support.10xgenomics.com/single-cell-gene-expression/datasets/2.1.0/nuclei_900), a 10x Genomics public data set.
 
 You will need to upload the fastq.gz files from the nuclei_900_fastqs folder to the bucket associated with the study you created in step 1.
 
 [Here are instructions to upload files to your bucket using gsutil](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Files-Using-Gsutil-Tool).
 
 ## Upload folders of FASTQS
-**Each folder should contain all FASTQ files for one sample**. Use sample names for the folder names. This is simply done by adding the folder name (eg. the sample name) you want into the gsutil cp command before the name of the file (the folder will automatically be made for you), see example below:
+**Each folder should contain all FASTQ files for one sample**. Use sample names for the folder names. This is simply done by adding the folder name (ie. the sample name) you want into the gsutil cp command before the name of the file (the folder will automatically be made for you), see example below:
 
 ```
 # Initial example command
@@ -41,11 +41,11 @@ gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 # Copying all fastq.gz files into a "nuclei_900" folder in the bucket.
 gsutil cp *.fastq.gz gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/nuclei_900/
 ```
-## Create sample sheet formatted for cell ranger count only
+## Create sample sheet for input fastqs
 
-The cell ranger count only sample sheet minimally contains the Sample, Reference and Flowcell (the location of the folder of fastqs for the sample).
+The sample sheet minimally contains the Sample, Reference and Flowcell (the location of the folder of fastqs for the sample).
 
-A detailed description of the samplesheet can be found at:
+A detailed description of the sample sheet for fastqs (aka. "cell ranger count only" mode) can be found at:
 https://kco-cloud.readthedocs.io/en/latest/cellranger.html#only-run-the-count-part
 
 For this tutorial, use the sample sheet below replacing the google bucket placeholder (gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx) with the google bucket address for your study. 
@@ -99,8 +99,8 @@ You have now uploaded all the data necessary to run cellranger_scCloud!
    - cellranger_scCloud_workflow.force_cells
 
 
-## Feel free to check in on the pipeline (click refresh as needed).
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/queued_workflow.png?raw=true)
+## Feel free to check in on the pipeline (click *Refresh Table* as needed).
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/running_workflow.png?raw=true)
 You can come back to the submission history to check on the status your workflows. Feel free to refresh as needed.
 
 # Step 4. Sync Your Outputs
