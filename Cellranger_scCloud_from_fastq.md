@@ -23,7 +23,7 @@ If you see the "Analysis" tab, you have a study that is set up correctly for you
 
 # Step 3. Upload data to a study
 
-For this tutorial, please download [1k Brain Nuclei from an E18 Mouse](https://support.10xgenomics.com/single-cell-gene-expression/datasets/2.1.0/nuclei_900), a public data set provided by 10x Genomics.
+For this tutorial, please download [1k Brain Nuclei from an E18 Mouse](https://support.10xgenomics.com/single-cell-gene-expression/datasets/2.1.0/nuclei_900), a  10x Genomics public data set.
 
 You will need to upload the fastq.gz files from the nuclei_900_fastqs folder to the bucket associated with the study you created in step 1.
 
@@ -59,7 +59,7 @@ nuclei_900,gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/nuclei_900,mm10
 
 From the Summary page for your study, select "Settings":
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/settings.png)
+<img src="https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/settings.png?raw=true" width="200"/>
 
 From the Settings page for your study, select "Upload/Edit Data":
 
@@ -76,11 +76,26 @@ You have now uploaded all the data necessary to run cellranger_scCloud!
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
 ## Select the pipeline “cellranger_scCloud_workflow”.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v2.png)
-## Set parameters and submit.
+## Set parameters and submit your analysis.
+
+**cellranger_scCloud_workflow.input_csv_file** should be autopopulated with your sample sheet if it is the only miscellaneous file that has been uploaded.
+
+#### Setup the following parameters
+
+**Output directory**: folder name of your choosing for your output files 
+**cellranger_scCloud_workflow.sc_cloud_output_prefix**: prefix applied to all files in the analysis  
+**cellranger_scCloud_workflow.run_mkfastq**: no
+ - Default settings for cellranger_scCloud:
+   - cellranger_scCloud_workflow.cellranger_version: 2.2.0
+   - cellranger_scCloud_workflow.run_count: yes
+   - cellranger_scCloud_workflow.run_mkfastq: yes
+   - cellranger_scCloud_workflow.sccloud_version: 0.6.0
+ - Optional settings for cellranger_scCloud:
+   - cellranger_scCloud_workflow.expect_cells
+   - cellranger_scCloud_workflow.force_cells
+
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/cellranger_scCloud_countonly_settings.png)
- - Version info:
-   - CellRanger: 2.2.0
-   - scCloud: 0.6.0
+
 ## Feel free to check in on the pipeline (click refresh as needed).
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/monitor_runs_v1.png)
 You can come back to the submission history to check on the status your workflows. Feel free to refresh as needed.
