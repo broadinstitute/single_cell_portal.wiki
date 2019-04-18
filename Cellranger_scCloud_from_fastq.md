@@ -6,7 +6,7 @@ This tutorial will demonstrate how to input fastq data to cellranger_scCloud in 
 
 By the end, you will reproduce the following interactive visualization in Single Cell Portal:
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/scCloud3Dnuclei900.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/scCloud3Dnuclei900.png?raw=true)
 
 # Step 1. Create a study
 
@@ -19,7 +19,7 @@ You will first need to create a study so there is a place to work with your file
 If you see the "Analysis" tab, you have a study that is set up correctly for you to run pipelines.
 
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png?raw=true)
 
 # Step 3. Upload data to a study
 
@@ -59,69 +59,77 @@ nuclei_900,gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/nuclei_900,mm10
 
 From the Summary page for your study, select "Settings":
 
-<img src="https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/settings.png?raw=true" width="400"/>
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/settings.png?raw=true)
 
 From the Settings page for your study, select "Upload/Edit Data":
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/upload_data.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/upload_data.png?raw=true)
 
 In the Upload Wizard, select the Miscellaneous tab and upload your sample sheet:
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/upload_sampleSheet.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/upload_sampleSheet.png?raw=true)
 
 You have now uploaded all the data necessary to run cellranger_scCloud!
 
 # Step 4. Run pipeline
 ## Go to the "Analysis" tab in your study.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/workflows_tab_v1.png?raw=true)
 ## Select the pipeline “cellranger_scCloud_workflow”.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v2.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/select_workflows_v2.png?raw=true)
 ## Set parameters and submit your analysis.
 
-**cellranger_scCloud_workflow.input_csv_file** should be autopopulated with your sample sheet if it is the only miscellaneous file that has been uploaded.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/cellranger_scCloud_countonly_settings.png?raw=true)
 
-#### Setup the following parameters
 
-**Output directory**: folder name of your choosing for your output files 
+**cellranger_scCloud_workflow.input_csv_file**: look in the dropdown menu for your uploaded sample sheet.
+
+### Setup the following parameters
+
+
+**Output directory**: your choice of folder name for your output files
 **cellranger_scCloud_workflow.sc_cloud_output_prefix**: prefix applied to all files in the analysis  
 **cellranger_scCloud_workflow.run_mkfastq**: no
- - Default settings for cellranger_scCloud:
+ - Default settings for the cellranger_scCloud workflow:
    - cellranger_scCloud_workflow.cellranger_version: 2.2.0
    - cellranger_scCloud_workflow.run_count: yes
    - cellranger_scCloud_workflow.run_mkfastq: yes
    - cellranger_scCloud_workflow.sccloud_version: 0.6.0
- - Optional settings for cellranger_scCloud:
+ - Optional settings for the cellranger_scCloud workflow ([defined](https://kco-cloud.readthedocs.io/en/latest/cellranger.html#cellranger-workflow-inputs)):
    - cellranger_scCloud_workflow.expect_cells
    - cellranger_scCloud_workflow.force_cells
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/cellranger_scCloud_countonly_settings.png)
 
 ## Feel free to check in on the pipeline (click refresh as needed).
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/running_workflows/monitor_runs_v1.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/queued_workflow.png?raw=true)
 You can come back to the submission history to check on the status your workflows. Feel free to refresh as needed.
-
-**Buttons:**   
-**View Run Info:** View submission information.   
-**Sync:** Copy the run outputs over to the portal. These will gain the sharing permissions of your study (eg. if the study is private or public, the synced files will be private or public respectively).   
-**Show Errors:** Show errors associated with errored workflow runs.   
-**Delete Submission:** Delete the submission and outputs generated by the submission but not the inputs.   
 
 # Step 4. Sync Your Outputs
 The portal is made to allow you to inspect your outputs of your pipelines before officially putting them in your study. This is particularly important if your study is public or shared, it gives you the ability to catch bad runs before publicizing or sharing the files.
+
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/submission_history_actions.png?raw=true)
 
 After running a pipeline, you have access to the files if you want to inspect them, but you will need them to be "Sync"ed to the portal study before you can make interactive plots with them. Click the Sync button to select what files to link to the portal. A couple of quick details:
    - You do not have to Sync all files.   
    - Un-Synced files will stay in your bucket unless deleted.   
    - You can sync some files now and some files later.   
 
+### Submission History Action Buttons     
+- **View Run Info:** View submission information.   
+- **Sync:** Copy the run outputs over to the portal. These will gain the sharing permissions of your study (eg. if the study is private or public, the synced files will be private or public respectively).   
+- **Show Errors:** Show errors associated with errored workflow runs.   
+- **Delete Submission:** Delete the submission and outputs generated by the submission but not the inputs.   
+
 # Step 5. Review and Sync!
 For every file found in the workspace, you will be prompted to provide details for each one. Depending on what type of file it is, the forms will update to match your selection. For 10X files we will make guesses for you on how you want to sync the run to optimize portal functionality. Feel free to edit or just use defaults. Click sync to sync each file. For more details, please read our [sync detail page](https://github.com/broadinstitute/single_cell_portal/wiki/Synchronizing-Study-Data).
 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/workflow_sync.png?raw=true)
+
+**Edit cluster file names**: edit the default portal file names for readability  (default names are long to ensure uniqueness during processing)  
+**add species to expression matrix**: annotate your expression matrix with the correct species  
+**click sync** for each file in from the workflow results
+
 **NOTE: If you do not want a file to show up in your study, you can either leave the form blank, or click "Don't Sync" to remove the form from the page.** The portal will ignore that file for now. You can add it in at a later date if you wish by re-running the 'Sync Workspace' function for this study.
 
-Here is an example form for syncing an expression matrix as well as the sync button to complete the action.
-
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/07_sync_expression_info.png)
 
 # Step 6. Enjoy Your Data in Your Study
-Ok, done! If you selected defaults, you should have a study full of interactive plots, metadata labels, and files to download and share.
+Ok, done! If you selected defaults, you should have a study with two interactive plots, metadata labels, and files to download and share.
