@@ -2,7 +2,7 @@
 
 [Single Cell Portal](https://portals.broadinstitute.org/single_cell) supports running [Cell Ranger](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger) and [scCloud](https://kco-cloud.readthedocs.io/en/latest/scCloud.html) for visualization of clustering results on the web. The cellranger_scCloud pipeline uses Cell Ranger to process Chromium single-cell RNA-seq output by aligning reads and generating a feature-barcode matrix. scCloud accepts the matrix and performs low quality cell filtration, variable gene selection, batch correction, dimensionality reduction, diffusion map calculation, graph-based clustering, 2D (e.g. t-SNE/FLE) and 3D (diffusion maps) visualization calculations. Running cellranger_scCloud in SCP is an easy way to visualize your scRNA-seq data and share your experiment with other researchers.
 
-This tutorial will demonstrate how to input fastq data to cellranger_scCloud in SCP by stepping through an example analysis workflow.  It should take 15-30 minutes.  Reach out to (<a href="scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>) or on the [#scp Slack channel](https://broadinstitute.slack.com/messages/C9YSEMSFR/) with any questions or comments.  
+This tutorial will demonstrate how to input fastq data to cellranger_scCloud in SCP by stepping through an example analysis workflow.  It should take 15-30 minutes to set up and about 2 hours for the analysis to run.  Reach out to (<a href="scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>) or on the [#scp Slack channel](https://broadinstitute.slack.com/messages/C9YSEMSFR/) with any questions or comments.  
 
 By the end, you will reproduce the following interactive visualization in Single Cell Portal:
 
@@ -59,7 +59,7 @@ nuclei_900,gs://xx-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/nuclei_900,mm10
 
 From the Summary page for your study, select "Settings":
 
-<img src="https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/settings.png?raw=true" width="200"/>
+<img src="https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/settings.png?raw=true" width="400"/>
 
 From the Settings page for your study, select "Upload/Edit Data":
 
