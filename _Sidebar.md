@@ -24,6 +24,7 @@
    - [Add Billing Projects](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects)
    - [Running inferCNV](https://github.com/broadinstitute/single_cell_portal/wiki/Running-inferCNV)
    - [Running cellranger_scCloud](https://github.com/broadinstitute/single_cell_portal/wiki/Running-cellranger_scCloud)
+      - [cellranger_scCloud from fastq](https://github.com/broadinstitute/single_cell_portal/wiki/Cellranger_scCloud_from_fastq)
 1. [Sorting Matrix Market Coordinate Matrices](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices)
 1. [Viewing Dot Plots](https://github.com/broadinstitute/single_cell_portal/wiki/Viewing-Dot-Plots)
 1. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
