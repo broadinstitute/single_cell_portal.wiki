@@ -25,9 +25,9 @@
 ***After completing the upload a notification will be shown on your screen.*** An email will follow once your file is checked and loaded into the portal.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/uploading_after_created/05_metadata_completed.png)
 
-## Step 3. Upload cluster coordinates
+## Step 3. Upload cluster file
 
-***Load a cluster coordinates files by entering a name, a description of the ordination, entering axes for the plot, and choosing a file to upload.*** The name will be used to refer to the plot in the portal. The description should comment on the biology being displayed and the method generating the plot. The Z axis is optional and only used for 3D plots. You can also optionally provide the domain of each axis if you would like your plots to render a certain way.  If not, the portal will size each plot automatically based on the input data provided.
+***Load a cluster files by entering a name, a description of the ordination, entering axes for the plot, and choosing a file to upload.*** The name will be used to refer to the plot in the portal. The description should comment on the biology being displayed and the method generating the plot. The Z axis is optional and only used for 3D plots. You can also optionally provide the domain of each axis if you would like your plots to render a certain way.  If not, the portal will size each plot automatically based on the input data provided.
 
 You can load as many of these files as you would like.
 
