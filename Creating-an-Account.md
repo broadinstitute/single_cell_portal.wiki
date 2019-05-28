@@ -14,6 +14,6 @@
 
 # Step 3. Finished creating account!
 
-***On successful account creation, you will be brought to your studies overview page.*** If you have need of assistance when creating an account please contact single_cell_portal@broadinstitute.org .
+***On successful account creation, you will be brought to your studies overview page.*** If you have need of assistance when creating an account please contact scp-support@broadinstitute.zendesk.com.
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/02_profile_menu.png)
