@@ -1,12 +1,12 @@
-# Synchronizing studies with FireCloud workspaces
+# Synchronizing studies with Terra workspaces
 
 ## What does synchronizing do?
 
-If you add or edit data directly to your FireCloud workspace outside of the portal, and would like to 'sync' the study with the workspace, you may do so in the portal.  This will have several effects on your study in the portal:
+If you add or edit data directly to your Terra workspace outside of the portal, and would like to 'sync' the study with the workspace, you may do so in the portal.  This will have several effects on your study in the portal:
 
 * Any files found in the workspace that do not have a matching entry in your study will be added to your study (you will have a chance to choose which files to include and provide details about each one before saving).
 
-* Your study permissions (i.e. people you have shared your study with) will be made to match the permissions of the FireCloud workspace.  In other words, if you have shared your workspace with someone outside of the portal, a matching share will be added in the portal for your study.  The converse is also true - if you remove a user's sharing of your workspace in FireCloud, then their share of you study in the portal will be removed as well.
+* Your study permissions (i.e. people you have shared your study with) will be made to match the permissions of the Terra workspace.  In other words, if you have shared your workspace with someone outside of the portal, a matching share will be added in the portal for your study.  The converse is also true - if you remove a user's sharing of your workspace in Terra, then their share of you study in the portal will be removed as well.
 
 ## Synchronizing a study 
 
@@ -16,11 +16,11 @@ If you add or edit data directly to your FireCloud workspace outside of the port
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/00_add_study_btn.png)
 
-### Use an existing FireCloud workspace
+### Use an existing Terra workspace
 
-**After you enter all of the normal information for a study (name, description, embargo date, public/private), select 'Yes' for 'Use an existing workspace?' and enter the name of your FireCloud workspace in the text field.** 
+**After you enter all of the normal information for a study (name, description, embargo date, public/private), select 'Yes' for 'Use an existing workspace?' and enter the name of your Terra workspace in the text field.** 
 
-_NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal.  Please email [single_cell_portal@broadinstitute.org](mailto:single_cell_portal@broadinstitute.org) for help creating a workspace in this project._
+_NOTE: The workspace must be in the 'single-cell-portal' FireCloud project to be used with the portal.  Please email [scp-support@broadinstitute.zendesk.com](mailto:scp-support@broadinstitute.zendesk.com) for help creating a workspace in this project._
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/sync_data/01_sync_from_workspace.png)
 
