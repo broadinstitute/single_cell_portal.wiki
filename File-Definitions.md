@@ -5,7 +5,7 @@ Several files are associated with different aspects of studies. Each section her
 [Fastq.gz or Fastq.tar.gz](https://github.com/broadinstitute/single_cell_portal/wiki/Fastq-Files)
 
 ## Visualization files  
-[Coordinates files](https://github.com/broadinstitute/single_cell_portal/wiki/Coordinates-Files)  
+[Cluster files](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files)  
 [Metadata file](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File)  
 [Expression file](https://github.com/broadinstitute/single_cell_portal/wiki/Expression-File)  
 
@@ -21,5 +21,5 @@ Several of the file types below can be checked with the [verify_portal_file.py s
 ```
 # To check the format of your file use the script verify_portal_file.py
 # Requires python 3.x
-python verify_portal_file.py --coordinates-file coordinates_1.txt coordinates_2.txt --metadata-file metadata_example.txt --expression-files expression_example.txt --gene_list genes_1.txt gene_2.txt
+python verify_portal_file.py --cluster-file cluster_1.txt cluster_2.txt --metadata-file metadata_example.txt --expression-files expression_example.txt --gene_list genes_1.txt gene_2.txt
 ```
