@@ -16,7 +16,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 * At the top of the page, your bucket id is listed in the 'General Info & Defaults' panel:
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/gsutil/02_study_details.png) 
 
-3b. Or, you can email us at single_cell_portal@broadinstitute.org and we will set up a bucket for you! When you get your first bucket, you will also get an email about registering for FireCloud. Please register with FireCloud (this is the framework we are using to access our underlying cloud services). You are also welcome to access your studies and data through FireCloud; many advanced services can be found here for expert users. [Read more here.](https://software.broadinstitute.org/firecloud/)
+3b. Or, you can email us at scp-support@broadinstitute.zendesk.com and we will set up a bucket for you! When you get your first bucket, you will also get an email about registering for Terra. Please register with Terra (this is the framework we are using to access our underlying cloud services). You are also welcome to access your studies and data through Terra; many advanced services can be found here for expert users. [Read more here.](https://terra.bio/)
 
 ## Let's Upload!
 
