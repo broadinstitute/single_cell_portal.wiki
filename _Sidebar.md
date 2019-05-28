@@ -6,7 +6,7 @@
 1. [Sharing Private Studies](https://github.com/broadinstitute/single_cell_portal/wiki/Sharing-Private-Studies)
 1. [File Definitions](https://github.com/broadinstitute/single_cell_portal/wiki/File-Definitions)
    - [Fastq Files](https://github.com/broadinstitute/single_cell_portal/wiki/Fastq-Files)
-   - [Coordinates Files](https://github.com/broadinstitute/single_cell_portal/wiki/Coordinates-Files)
+   - [Cluster Files](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files)
    - [Metadata File](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File)
    - [Expression File](https://github.com/broadinstitute/single_cell_portal/wiki/Expression-File)
    - [Gene Lists](https://github.com/broadinstitute/single_cell_portal/wiki/Gene-Lists)
