@@ -2,13 +2,13 @@
 
 * Choose a Billing Project 
   * SCP provides a default billing project that all users of the portal can utilize at no cost, but **analysis is disabled for the default billing project**. Providing [your own billing project](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects) will allow you to run analysis workflows from within the portal.
-  * Public studies using the default billing project are restricted to 0.5T daily download quota. For large data sets, consider providing [your own billing project](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects) to facilitate dissemination of your data set.
+  * Public studies using the default billing project are restricted to 0.5T daily download quota. For large data sets, consider providing your own billing project to facilitate dissemination of your data set.
 
 
 * Use SCP Accession URL in your publication
   * The SCP Accession URL is a permanent URL of the format:
     
-    <https://portals.broadinstitute.org/single_cell/study/SCPXXX>
+    `https://portals.broadinstitute.org/single_cell/study/SCPXXX`
 
     * The study name included at the end of the study URL is omitted from the accession URL.
 
