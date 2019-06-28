@@ -13,7 +13,7 @@
     * The study name included at the end of the study URL is omitted from the accession URL.
 
 
-* **Granting Reviewer Access******
+* **Granting Reviewer Access**
   * Pre-publication studies often start as private studies. To grant reviewers access to your private study, SCP recommends:
     * set up an email account that you can give to your reviewer
     * share your private study with the above email account (similar to [sharing a private study with specific individuals](https://github.com/broadinstitute/single_cell_portal/wiki/Sharing-Private-Studies), but grant "Reviewer" access instead of "View" permissions).
