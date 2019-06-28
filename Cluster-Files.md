@@ -17,6 +17,6 @@ _Rows:_ Rows are tab delimited. The first two rows are required. The first row s
 # Requires python 3.x
 python verify_portal_file.py --cluster-file cluster_example.txt
 
-# Checking multiple coordinates files at once
+# Checking multiple cluster files at once
 python verify_portal_file.py --cluster-file cluster_1.txt cluster_2.txt
 ```
