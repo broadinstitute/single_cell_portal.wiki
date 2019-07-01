@@ -3,6 +3,7 @@
 1. [Study Creation](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Overview-and-Permission)
    - [Overview and Permissions](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Overview-and-Permission)
    - [Creating a Study](https://github.com/broadinstitute/single_cell_portal/wiki/Study-Creation)
+   - [Publication Best Practices](https://github.com/broadinstitute/single_cell_portal/wiki/Publication-Best-Practices)
 1. [Sharing Private Studies](https://github.com/broadinstitute/single_cell_portal/wiki/Sharing-Private-Studies)
 1. [File Definitions](https://github.com/broadinstitute/single_cell_portal/wiki/File-Definitions)
    - [Fastq Files](https://github.com/broadinstitute/single_cell_portal/wiki/Fastq-Files)
