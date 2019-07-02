@@ -5,7 +5,7 @@
   * Public studies using the default billing project are restricted to 0.5T daily download quota. For large data sets, consider providing your own billing project to facilitate dissemination of your data set.
 
 
-* **Use SCP Accession URL in your publication**
+* **Use the SCP Accession URL in your publication**
   * The SCP Accession URL is a permanent URL of the format:
     
     `https://portals.broadinstitute.org/single_cell/study/SCPXXX`
@@ -14,10 +14,10 @@
 
 
 * **Granting Reviewer Access**
-  * Pre-publication studies often start as private studies. To grant reviewers access to your private study, SCP recommends:
-    * set up an email account that you can give to your reviewer
-    * share your private study with the above email account (similar to [sharing a private study with specific individuals](https://github.com/broadinstitute/single_cell_portal/wiki/Sharing-Private-Studies), but grant "Reviewer" access instead of "View" permissions).
-  * Reviewers do not have access to download your study files. 
+  * Pre-publication studies often start as private studies. To grant reviewers access to a private study, SCP recommends:
+    * set up an email account that can be given to your reviewer
+    * share the private study with the above email account (similar to [sharing a private study with specific individuals](https://github.com/broadinstitute/single_cell_portal/wiki/Sharing-Private-Studies), but grant "Reviewer" access instead of "View" permissions).
+  * Reviewers do not have access to download study files from a private study. 
 
 
 
