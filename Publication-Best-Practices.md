@@ -33,10 +33,11 @@ Researchers exploring studies in SCP often seek the following information in stu
 
 * **Publication information**
   * SCP provides a way to add a button in the study summary to link to your publication.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/publication_best_practices/publication_link.png)
   * From your user name on the top right of the homepage, navigate "My Studies" > "Edit Study" > near bottom of the edit page, click "+ Add an External Resource" to create the button linking to your publication.
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/publication_best_practices/create_publication_link.png)
 
 * **Analysis details**
-Portal visitors have expressed interest in these particular details for studies. We recommend providing this information when uploading your data.
   * **Units** - indicate the units for your expression matrices in the description field of each file (count, TPM, log(TPM), RPKM etc.).
 
   * **Method** - include the method used for dimensionality reduction in the description of your cluster file.
