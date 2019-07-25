@@ -1,3 +1,5 @@
+Include your SCP study URL in your paper to publicize your science! Researchers who read your paper can follow the link to your study, perform interactive visualization and explore your findings. In addition, SCP has special permissions for paper reviewers, so you can easily and securely share the study with your reviewers before making the study public to the world.
+
 ## Study setup considerations prior to publication:
 
 * **Choose a Billing Project** 
@@ -6,19 +8,21 @@
 
 
 * **Use the SCP Accession URL in your publication**
-  * The SCP Accession URL is a permanent URL of the format:
+  * Your study has a permanent URL of the format:
     
     `https://portals.broadinstitute.org/single_cell/study/SCPXXX`
 
-    * The study name included at the end of the study URL is omitted from the accession URL.
+    * Your browser displays a full URL with the study name included at the end of the study URL. The shorter SCP Accession URL will not change even if you modify your study name at a later time.
 
 
 * **Granting Reviewer Access**
   * Pre-publication studies often start as private studies. To grant reviewers access to a private study, SCP recommends:
     * set up an email account that can be given to your reviewer
     * share the private study with the above email account (similar to [sharing a private study with specific individuals](https://github.com/broadinstitute/single_cell_portal/wiki/Sharing-Private-Studies), but grant "Reviewer" access instead of "View" permissions).
-  * Reviewers do not have access to download study files from a private study. 
-
+  * you may grant your reviewer any of the following permissions:
+    * Reviewer: User will only have read access to this study (cannot download data or view FireCloud workspace)
+    * View: User will have read access to this study and its FireCloud workspace (cannot edit)
+    * Edit: User will have read/write access to this study and its FireCloud workspace
 
 
 ## Study summary content 
@@ -32,6 +36,7 @@ Researchers exploring studies in SCP often seek the following information in stu
   * From your user name on the top right of the homepage, navigate "My Studies" > "Edit Study" > near bottom of the edit page, click "+ Add an External Resource" to create the button linking to your publication.
 
 * **Analysis details**
+Portal visitors have expressed interest in these particular details for studies. We recommend providing this information when uploading your data.
   * **Units** - indicate the units for your expression matrices in the description field of each file (count, TPM, log(TPM), RPKM etc.).
 
   * **Method** - include the method used for dimensionality reduction in the description of your cluster file.
