@@ -32,9 +32,9 @@ Researchers exploring studies in SCP often seek the following information in stu
   * To handle privacy concerns, consider creating an email account for your SCP study.
 
 * **Publication information**
-  * SCP provides a way to add a button in the study summary to link to your publication.
+  * SCP provides a way to add a button in the study summary to link to your publication. (Link circled in screenshot below)
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/publication_best_practices/publication_link.png)
-  * From your user name on the top right of the homepage, navigate "My Studies" > "Edit Study" > near bottom of the edit page, click "+ Add an External Resource" to create the button linking to your publication.
+  * During new study creation or from your user name on the top right of the homepage, navigate "My Studies" > "Edit Study" > near bottom of the edit page, click "+ Add an External Resource" to create the button linking to your publication.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/publication_best_practices/create_publication_link.png)
 
 * **Analysis details**
