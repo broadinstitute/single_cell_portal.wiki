@@ -31,9 +31,9 @@ ls -l ../oligodendroglioma_*
 
 You should see:  
 ```
-../oligodendroglioma_expression_downsampled.counts.matrix.txt 
+../oligodendroglioma_expression_downsampled.counts.matrix.txt
+../oligodendroglioma_metadata.test.txt
 ../oligodendroglioma_observation_clusters.test.txt
-../oligodendroglioma_metadata.test.txt                        
 ../oligodendroglioma_reference_clusters.test.txt
 ```
 ### 1b: Create study
