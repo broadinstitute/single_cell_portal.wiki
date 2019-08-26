@@ -26,7 +26,7 @@ cp WDL/infercnv/test_data/oligodendroglioma_* ..
 
 Ensure your expected test data was copied successfully:  
 ```
-ls ../oligodendroglioma_*
+ls -l ../oligodendroglioma_*
 ```
 
 You should see:  
