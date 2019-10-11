@@ -8,7 +8,7 @@ When you add a study to a billing account, your billing account will be charged 
  
 # Obtain a Google Billing Account
 
-This process will differ per institute. [Set up Google Billing Account for Terra](https://software.broadinstitute.org/firecloud/documentation/article?id=9762) then add the billing object through Single Cell Portal (instructions below) and not FireCloud/Terra.
+This process will differ per institute. [Set up Google Billing Account for Terra](https://support.terra.bio/hc/en-us/articles/360026182251#How%20to%20create%20your%20own%20Google%20Billing%20Account) then add the billing object through Single Cell Portal (instructions below) and not FireCloud/Terra.
 
 ## Add a Google Billing Account to the Single Cell Portal
 
