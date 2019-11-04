@@ -28,3 +28,4 @@
       - [cellranger_scCloud from fastq](https://github.com/broadinstitute/single_cell_portal/wiki/Cellranger_scCloud_from_fastq)
 1. [Sorting Matrix Market Coordinate Matrices](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices)
 1. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
+   - [Service Notification 2019-11-05]https://github.com/broadinstitute/single_cell_portal/wiki/Service-Notification-2019-11-05
