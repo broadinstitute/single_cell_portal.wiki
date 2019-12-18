@@ -4,7 +4,7 @@ The Single Cell Portal metadata convention defines a set of metadata terms that 
 
 Using the SCP metadata convention will enable your data to be discovered through our upcoming faceted search interface. When metadata files for an SCP study are ingested using the SCP metadata convention, extra validation steps are applied to ensure your metadata conforms to the requirements of the metadata convention. Note that non-metadata convention metadata is not stored for faceted search.  
 
-Important aspects of working with the SCP metadata convention:
+Important aspects of working with the SCP metadata convention:  
 [Required Metadata](https://github.com/broadinstitute/single_cell_portal/wiki/Required-Metadata)  
 [Metadata Validation](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-Validation)  
 [Metadata Convention details](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata) ([Metadata Types](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata/#metadata-categories) and [Dependencies](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata/#metadata-with-complex-dependencies))  
