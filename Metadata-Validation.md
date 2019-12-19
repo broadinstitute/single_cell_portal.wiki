@@ -1,8 +1,14 @@
-Metadata Validation:
+
+## Metadata Validation
+
+Metadata files uploaded using the SCP Metadata convention are validated for the following properties:
 * Metadata names 
-  * must exactly match name in metadata convention for ingest to query database
+  * must exactly match name in metadata convention for metadata to be added to the query database
   * non-metadata convention names may only have alphanumeric characters or underscore
-* Ontology terms must be corrected formatted (&lt;ontology name&gt;_&lt;numeric ID&gt; or &lt;ontology name&gt;:&lt;numeric ID&gt;) and exist in the expected metadata ontology, as validated through [EBI OLS](https://www.ebi.ac.uk/ols/index).
-* Required ontology metadata must supply the human-readable label for the ontology ID and the ontology_label (&lt;metadata attribute&gt;__ontology_label &lt;- note the usage of double underscore) should exactly match the name as validated through [EBI OLS](https://www.ebi.ac.uk/ols/index)
-* Enforcement of controlled list values
+* Ontology terms 
+  * must be correctly formatted (&lt;ontology name&gt;_&lt;numeric ID&gt; or &lt;ontology name&gt;:&lt;numeric ID&gt;) 
+  * exist in the expected metadata ontology, validated through [EBI OLS](https://www.ebi.ac.uk/ols/index).
+  * Required ontology metadata must supply the human-readable label ontology label for the provided ontology ID (&lt;metadata attribute&gt;__ontology_label &lt;- note the usage of double underscore) 
+  * Provided ontology labels must exactly match the label in [EBI OLS](https://www.ebi.ac.uk/ols/index)
+* Metadata with controlled lists (type = enum) must match one of the enumerated values.
 * Metadata provided must match their type declarations in the metadata convention.
