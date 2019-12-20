@@ -1,8 +1,8 @@
 ###### Disclaimer: This document is describes a portal feature that is under development and not yet available.
 
-The Single Cell Portal metadata convention defines a set of metadata terms that are intended to be used in a consistent manner across participating studies within the Portal. Where possible, the metadata convention uses established biomedical ontologies for the communication of complex domain information in a clear and concise manner. For simpler concepts, a controlled list of terms is used to ensure the data is uniform across participating studies.  
+The Single Cell Portal Metadata Convention defines a set of metadata terms that are intended to be used in a consistent manner across participating studies within the Portal. Where possible, the Metadata Convention uses established biomedical ontologies for the communication of complex domain information in a clear and concise manner. For simpler concepts, controlled lists of terms are used to ensure the data is uniform across participating studies.  
 
-Using the SCP metadata convention will enable your data to be discovered through our upcoming faceted search interface. When metadata files for an SCP study are ingested using the SCP metadata convention, extra validation steps are applied to ensure your metadata conforms to the requirements of the metadata convention. Note that non-metadata convention metadata is not stored for faceted search.  
+While usage of the SCP Metadata Convention is optional, using the SCP Metadata Convention will enable your data to be discovered through our upcoming metadata search interface. When metadata files for an SCP study are ingested using the SCP Metadata Convention, extra validation steps are applied to ensure your metadata conforms to the requirements of the metadata convention. Note that non-Metadata Convention metadata is not stored for metadata search.  
 
 ## Important aspects of working with the SCP metadata convention:  
 [Required Metadata](https://github.com/broadinstitute/single_cell_portal/wiki/Required-Metadata)  
