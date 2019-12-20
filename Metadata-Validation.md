@@ -6,7 +6,7 @@ Metadata files uploaded using the SCP Metadata convention are validated for the 
   * must exactly match name in metadata convention for metadata to be added to the query database
   * non-metadata convention names may only have alphanumeric characters or underscore
 * Ontology terms 
-  * must be correctly formatted (&lt;ontology name&gt;_&lt;numeric ID&gt; or &lt;ontology name&gt;:&lt;numeric ID&gt;) 
+  * must be correctly formatted ("&lt;ontology name&gt;_&lt;numeric ID&gt;" or "&lt;ontology name&gt;:&lt;numeric ID&gt;") 
   * exist in the expected metadata ontology, validated through [EBI OLS](https://www.ebi.ac.uk/ols/index).
   * Required ontology metadata must supply the human-readable label ontology label for the provided ontology ID (&lt;metadata attribute&gt;__ontology_label &lt;- note the usage of double underscore) 
   * Provided ontology labels must exactly match the label in [EBI OLS](https://www.ebi.ac.uk/ols/index)
