@@ -1,3 +1,4 @@
+###### Disclaimer: This document describes a portal feature that is under development and not yet available.
 
 ## Metadata Validation
 
@@ -12,3 +13,5 @@ Metadata files uploaded using the SCP Metadata convention are validated for the 
   * Provided ontology labels must exactly match the label in [EBI OLS](https://www.ebi.ac.uk/ols/index)
 * Metadata with controlled lists (type = enum) must match one of the enumerated values.
 * Metadata provided must match their type declarations in the metadata convention.
+
+Return to [Metadata Convention main page](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-Convention)
