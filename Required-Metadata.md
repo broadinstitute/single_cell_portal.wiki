@@ -1,3 +1,5 @@
+###### Disclaimer: This document describes a portal feature that is under development and not yet available.
+
 ## SCP Metadata Convention - Required Metadata
 
 Studies uploaded using the SCP Metadata convention must include the following required metadata:
@@ -13,3 +15,5 @@ library_preparation_protocol | ontology | ontology identifier from [Experimental
 sex | controlled list (enum) | one of ["male", "female", "mixed", "unknown"]
 is_living | controlled list (enum) | one of ["yes", "no", "unknown"]
 sample_type | controlled list (enum) | one of ["cell line", "organoid", "direct from donor - fresh", "direct from donor - frozen", "cultured primary cells"]
+
+Return to [Metadata Convention main page](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-Convention)
