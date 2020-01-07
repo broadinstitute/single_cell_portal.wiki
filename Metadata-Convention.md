@@ -7,7 +7,7 @@ While usage of the SCP Metadata Convention is optional, using the SCP Metadata C
 ## Important aspects of working with the SCP metadata convention:  
 [Required Metadata](https://github.com/broadinstitute/single_cell_portal/wiki/Required-Metadata)  
 [Metadata Validation](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-Validation)  
-[Metadata Convention details](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata) ([Metadata Types](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata/#metadata-categories) and [Dependencies](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata/#metadata-with-complex-dependencies))  
+[Metadata Convention details](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata.html) ([Metadata Types](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata.html#metadata-categories) and [Dependencies](https://alexandria-scrna-data-library.readthedocs.io/en/latest/metadata.html#metadata-with-complex-dependencies))  
 
 ## How to upload your metadata file with the metadata convention (File upload wizard interface):
 To validate your metadata file against the metadata convention, select the "yes" option.
