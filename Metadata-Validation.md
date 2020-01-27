@@ -1,5 +1,3 @@
-###### Disclaimer: This document describes a portal feature that is under development and not yet available.
-
 ## Metadata Validation
 
 Metadata files uploaded using the SCP Metadata convention are validated for the following properties:
