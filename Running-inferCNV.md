@@ -1,6 +1,6 @@
 # How to run inferCNV in Single Cell Portal
 
-[Single Cell Portal](https://portals.broadinstitute.org/single_cell) supports running inferCNV workflows and visualizing results in interactive genomic heatmaps on the web.  InferCNV is an analysis method for inferring copy number variations (CNVs) from single-cell RNA-seq data.  It is useful for researching cancer genomes.  Running inferCNV in SCP is an easy way to explore your RNA-seq cancer data and share insightful visualizations with other researchers.
+[Single Cell Portal](https://singlecell.broadinstitute.org/single_cell) supports running inferCNV workflows and visualizing results in interactive genomic heatmaps on the web.  InferCNV is an analysis method for inferring copy number variations (CNVs) from single-cell RNA-seq data.  It is useful for researching cancer genomes.  Running inferCNV in SCP is an easy way to explore your RNA-seq cancer data and share insightful visualizations with other researchers.
 
 This tutorial will get you up and running with inferCNV in SCP by stepping through an example analysis workflow.  It should take 15-30 minutes.  Reach out to (<a href="scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>) or on the [#scp Slack channel](https://broadinstitute.slack.com/messages/C9YSEMSFR/) with any questions or comments.  
 
@@ -37,7 +37,7 @@ You should see:
 ../oligodendroglioma_reference_clusters.test.txt
 ```
 ### 1b: Create study
-Create a study at [https://portals.broadinstitute.org/single_cell](https://portals.broadinstitute.org/single_cell) by clicking the menu at upper right and “Add a Study”.  Name your study “inferCNV walkthrough for \<your name>”, e.g. “inferCNV walkthrough for Alice”.  Any unique study name will do.  Select “Public: No” to ensure your walkthrough is only visible to you. Then, select “FireCloud Billing Project: \<your billing project name>”. Note: if you would like to use our analysis test billing project that is free of charge, please contact us at <a href="mailto:scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>.
+Create a study at [https://singlecell.broadinstitute.org/single_cell](https://singlecell.broadinstitute.org/single_cell) by clicking the menu at upper right and “Add a Study”.  Name your study “inferCNV walkthrough for \<your name>”, e.g. “inferCNV walkthrough for Alice”.  Any unique study name will do.  Select “Public: No” to ensure your walkthrough is only visible to you. Then, select “FireCloud Billing Project: \<your billing project name>”. Note: if you would like to use our analysis test billing project that is free of charge, please contact us at <a href="mailto:scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>.
 
 Your study is ready.  It should look like this (with your name, not “eweitz”, in the “Name” field):
 

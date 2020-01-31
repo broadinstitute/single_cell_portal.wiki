@@ -4,7 +4,7 @@
 
 This tutorial will demonstrate how to input fastq data to cellranger_scCloud in SCP by stepping through an example analysis workflow.  It should take 15-30 minutes to set up and about 2 hours for the analysis to run.  Reach out to (<a href="scp-support@broadinstitute.zendesk.com">scp-support@broadinstitute.zendesk.com</a>) or on the [#scp Slack channel](https://broadinstitute.slack.com/messages/C9YSEMSFR/) with any questions or comments.  
 
-By the end, you will reproduce the following [interactive visualization](https://portals.broadinstitute.org/single_cell/study/SCP404/demo-cellranger-sccloud#study-visualize) in Single Cell Portal:
+By the end, you will reproduce the following [interactive visualization](https://singlecell.broadinstitute.org/single_cell/study/SCP404/demo-cellranger-sccloud#study-visualize) in Single Cell Portal:
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/cellranger_scCloud/scCloud3Dnuclei900.png?raw=true)
 

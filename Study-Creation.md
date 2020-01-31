@@ -5,7 +5,7 @@ Every study created in the portal also comes with a workspace in [FireCloud](htt
 # Creating a Study
 
 ## Start at the portal home page.
-[Visit the site here](https://portals.broadinstitute.org/single_cell)
+[Visit the site here](https://singlecell.broadinstitute.org/single_cell)
 
 ## Log in
 If you have not already, log in. 
