@@ -2,7 +2,7 @@
 
 # Step 1. Go to account sign in
 
-***At the portal's landing page, click "Login".*** [Click here to visit the landing page](https://portals.broadinstitute.org/single_cell).
+***At the portal's landing page, click "Login".*** [Click here to visit the landing page](https://singlecell.broadinstitute.org/single_cell).
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_account/00_home.png)
 
