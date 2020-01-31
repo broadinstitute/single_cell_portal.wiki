@@ -10,7 +10,7 @@ Include your SCP study URL in your paper to publicize your science! Researchers 
 * **Use the SCP Accession URL in your publication**
   * Your study has a permanent URL of the format:
     
-    `https://portals.broadinstitute.org/single_cell/study/SCPXXX`
+    `https://singlecell.broadinstitute.org/single_cell/study/SCPXXX`
 
     * Your browser displays a full URL with the study name included at the end of the study URL. The shorter SCP Accession URL will not change even if you modify your study name at a later time.
 
