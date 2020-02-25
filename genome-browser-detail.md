@@ -1,0 +1,7 @@
+# Genome Browser   
+
+Genome Browsers allow us to look at the read support for sequencing-based assays. In transcriptomics, this would be looking at the reads that are evidence of the expression of a gene; showing both read alignments and known annotations for a gene's location on the genome. We show an example of the read-support for GAD2 in [Brain MD70](https://singlecell.broadinstitute.org/single_cell/study/SCP478/single-nuclei-dataset-sn-vta-md720#study-summary). To view it live, please click on this [link](https://singlecell.broadinstitute.org/single_cell/study/SCP388/md783-at62-sn?scpbr=biccn-anatomy-and-morphology-project#study-summary), log in, and go to downloads where you can click on the BAM to view it.   
+
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/visualization/genome-browser.png)   
+
+This visualization shows several tracks (rows) of data showing the read-support of GAD2 expression in the selected BAM. At the very top, the position of GAD2 is shown in chromosome 2 (red line). The next track down shows annotations giving the context of known gene model for GAD2, and lower we see the reads that aligned to this region of the chromosome. This visualization uses IGV.js which is a complex offering significant functionality; these advanced features can be accessed using the gears to the right of the tracks.   
