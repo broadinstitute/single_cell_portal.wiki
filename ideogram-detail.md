@@ -1,0 +1,6 @@
+# Ideogram   
+
+This visualization enables one to view gene expression organized by genomic region. Specifically, average gene expression is shown along chromosomes and stratified by cell groups (or other labels provided by study creators). A live example of this demonstration ideogram can be found [here](https://singlecell.broadinstitute.org/single_cell/study/SCP384/demo-infercnv-oligodendroglioma#study-visualize).
+
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/visualization/ideogram-example.png)
+In this demonstration ideogram, the average gene expression is shown by genes ordered by genomic region (chromosomes shown at the bottom of the plot). In this picture, low average expression is shown in blue and high average expression is shown in red. Each row of expression are cells groups by labels (uploaded by the authors). Different groupings of cells, show expression patterns that point to potential gains or losses of genomic regions.   In this instance, the visualization is built by leveraging outputs of inferCNV, read more [here](https://github.com/broadinstitute/single_cell_portal/wiki/Running-inferCNV) or learn more about the method [here](https://github.com/broadinstitute/inferCNV/wiki).
