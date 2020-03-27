@@ -6,18 +6,18 @@ You can look for studies of interest through keyword search or by using the filt
 
 Search for interesting studies by typing a word of interest into the keyword search field, click the search icon and the portal will return matching results. Keyword search looks for text matches in either the study title or description.
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/keyword-search.png) 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/keyword-search.png | width=400px ) 
 
 Searching **more than one word** will return all studies that match ANY of the entered words. 
     
 To search for an **exact phrase**, surround your phrase with double quotes. Example: "heart disease" will find all studies with the exact phrase. Without quotes, studies with the word 'heart' AND studies with the word 'disease' will all match your search.
 
 ## Faceted Search
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/faceted-search.png) 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/faceted-search.png | width=400px ) 
 
 SCP studies can be found through search facets when study metadata is submitted using the SCP [metadata convention](Metadata-Convention.md). Such studies are filterable through facets such as species, organ and disease, providing a way to narrow down keyword search by applying filters in multiple dimensions. Studies returned are marked with badges showing the filters that matched each study.
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/search-logic.png) 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/search-logic.png | width=400px ) 
 
 A summary of the search logic for faceted search is shown under the search bar for reference and updated as additional filters are applied.
 
@@ -27,4 +27,4 @@ Searches using both keyword and facets will only return studies that match the c
 
 To find studies unavailable directly by faceted search, facet filters are converted to exact phrase keyword searches, to identify studies additional studies. Studies found by inferred search are marked with "text match only" indicators.
 
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/inferred-search.png) 
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/inferred-search.png | width=400px ) 
