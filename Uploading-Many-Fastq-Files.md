@@ -6,7 +6,7 @@ Depending on the assay you may need to upload many fastq files to the portal. In
    
 We recommend dividing up fastq files into multiple directories based on batches (potentially based on biological cohorts) so that other need not download all of your file just to get a specific group of interest.
 
-## Instructions on tarring a directory in UNIX/Linux computer/server.
+## How to tar a directory in Linux
 
 ```
 # Move to the directory using cd
@@ -18,12 +18,12 @@ cd /to/where/your/directory/is/located
 tar -czvf new_name.tar.fastq.gz directory_to_tar
 ```
 
-## Instructions on tarring a directory on a Mac computer.
+## How to tar a directory in Mac
 
-Open up the application called "Terminal" at Applications/Utilities/Terminal and follow the instructions for UNIX/Linux.
+Open up the application called "Terminal" at Applications/Utilities/Terminal and follow the instructions for Linux.
 
-## Instructions on tarring a directory on a windows computer.
+## How to tar a directory in Windows
 
-For windows machines you will need to download a program to create tar archives. Here is a great post to walk you through the process of making a GZip tar archive.
+For Windows machines you will need to download a program to create tar archives. Here is a great post to walk you through the process of making a GZip tar archive.
 
 https://linhost.info/2012/08/gzip-files-in-windows
