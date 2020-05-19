@@ -3,7 +3,7 @@
 Studies uploaded using the SCP Metadata convention must include the following required metadata:
 
 Metadata Name | Type | Description
----- |:----:| :----:
+---- |:----:| :----
 Name | string | unique identifier for each cell in the study, must be first column in metadata file
 biosample_id | string | unique identifier for each sample in the study
 donor_id | string | unique identifier for each biosample donor in the study
