@@ -31,7 +31,7 @@ Indicate if the study is private (only seen by the study owner and collaborators
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/05_add_study_public.png)
 
 ## Describe the study
-The description will be prominent on the portal and will be the main way to communicate to others the context and design of your study. You are welcome to add your abstract, pictures, links or other items to create a rich description of your science.
+The description will be prominent on the portal and will be the main way to communicate to others the context and design of your study. You are welcome to add your abstract, links or other items to create a rich description of your science.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/create_study/07_add_study_desc.png)
 
 ## Complete creating the study
