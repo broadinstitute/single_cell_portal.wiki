@@ -22,7 +22,7 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 ### The following steps only need to be executed once. Afterward, as long as you are logged in to the same server with the same username, you will already be configured.
 
-1. Authenticate to get access to the portal project.  ```gcloud init```
+1. Authenticate to get access to the portal project.  ```gcloud auth login```
 
 1. Type 'Y' to login.
 
