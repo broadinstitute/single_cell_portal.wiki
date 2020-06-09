@@ -8,7 +8,7 @@ _Columns:_ Columns 1 - 3 are required and are as follows: cell name ("NAME"), X 
 
 _Rows:_ Rows are tab delimited. The first two rows are required. The first row should start with "NAME", "X", "Y" and optionally "Z". Additional entries are the names of the optional plot-specific metadata you want to include in just this plot. These are the names the viewer will see when selecting metadata in the plot. The second row indicates what type of data is given in each column; "numeric" for continuous data or "group" for categorical labels. This row starts with "TYPE", "numeric", "numeric", and optionally "numeric" for the Z coordinate column. Additional entries will be either "numeric" or "group" indicating the data type of any additional columns. Starting at the third row, each row of this file is a point/cell in the plot with entries for each column (defining cell names, coordinates, and other associated metadata). **Please note, cell names should match other cell names in other study files**.
 
-[Example Cluster File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/cluster_example.txt)
+[Example Cluster File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/cluster_example.txt)
 
 **Note:** Required for study visualization.
 
