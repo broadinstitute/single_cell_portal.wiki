@@ -4,7 +4,7 @@
 
 **Format:** This is a tab or comma delimited file with columns as cells, rows as genes. The first column should be gene names, the first row should be cell names. When defining names, please use alphanumeric characters; underscores are also valid. **Please note, cell names and gene names should match other cell names or gene names in other study files**
 
-[Example Expression Matrices File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/expression_example.txt)
+[Example Expression Matrices File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/expression_example.txt)
 
 **Note:** Required for study visualization.
 
