@@ -8,7 +8,7 @@ _Columns:_ The first column contains the gene names, these names should match ge
 
 _Rows:_ The first row starts with the entry "GENE NAMES" and the name of the categorical groupings from metadata for which one would like to provide summary measurements (like averages within that group). Each row after the first row starts with a gene name and then the summary measurement for that gene in the cells that are a part of the metadata grouping for that column.
 
-[Example Marker Gene Lists File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/marker_gene_list_example.txt)
+[Example Marker Gene Lists File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/marker_gene_list_example.txt)
 
 **Note:** Not required for study visualization.
 
