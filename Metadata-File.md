@@ -8,7 +8,7 @@ _Columns:_ The first column is required and contains cell names; one should incl
 
 _Rows:_ The first of the two rows starts with the entry "NAME", after this the name of the metadata contained in each column is given. This is the name users will see and select in the portal. The second row starts with "TYPE" and then contains the value "group" or "numeric" describing the column of metadata. Additional rows describe a cell, given first a cell name and then metadata entries. The cell names should match cell names in other files. Please try to use descriptive metadata, naming groups in ways others will understand as they view them. Please use alphanumeric characters; underscores are also valid.
 
-[Example Metadata File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/metadata_example.txt)
+[Example Metadata File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/metadata_example.txt)
 
 **Note:** Required for study visualization.
 
