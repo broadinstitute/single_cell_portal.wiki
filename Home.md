@@ -1,10 +1,10 @@
-# Single-Cell Portal overview
+# Single Cell Portal overview
 
 **Please note the portal and wiki are in Beta! Your feedback is so valuable and thank you!**
 
 Welcome!
 
-The Single-Cell Portal was developed to facilitate sharing scientific results, and disseminating data generated from single cell technologies. We strive to make open science and open data interactive, easy, and powerful. We hope you will be a part of this amazing effort for science!
+The Single Cell Portal was developed to facilitate sharing scientific results, and disseminating data generated from single cell technologies. We strive to make open science and open data interactive, easy, and powerful. We hope you will be a part of this amazing effort for science!
 
 When you make a study in the portal, others will be able to:
 - Survey multiple highly interactive visualizations of how your cells and subsets of cells cluster. To enhance those plots, you may specify many metadata (categorical and continuous) for others to explore on your cell clusters using color.  
