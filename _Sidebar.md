@@ -17,7 +17,7 @@
    - [Miscellaneous Files](https://github.com/broadinstitute/single_cell_portal/wiki/Miscellaneous-Files)
 1. [Uploading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Data)
 1. [Synchronizing Study Data](https://github.com/broadinstitute/single_cell_portal/wiki/Synchronizing-Study-Data)
-1. [Search Studies] (https://github.com/broadinstitute/single_cell_portal/wiki/Search-Studies)
+1. [Search Studies](https://github.com/broadinstitute/single_cell_portal/wiki/Search-Studies)
 1. [Downloading Data](https://github.com/broadinstitute/single_cell_portal/wiki/Downloading-Data)
 1. [Managing Email Notifications](https://github.com/broadinstitute/single_cell_portal/wiki/Managing-email-notifications)
 1. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
