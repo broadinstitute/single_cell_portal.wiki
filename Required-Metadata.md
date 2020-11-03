@@ -12,7 +12,6 @@ disease | ontology | ontology identifier from [MONDO](https://www.ebi.ac.uk/ols/
 organ | ontology | ontology identifier from [Uberon](https://www.ebi.ac.uk/ols/ontologies/uberon)
 library_preparation_protocol | ontology | ontology identifier from [Experimental Factor ontology:library preparation](https://www.ebi.ac.uk/ols/ontologies/efo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FOBI_0000711)
 sex | controlled list (enum) | one of ["male", "female", "mixed", "unknown"]
-biosample_type | controlled list (enum) | one of ["CellLine","DerivedType_Organoid","DerivedType_InVitroDifferentiated","DerivedType_InducedPluripotentStemCell","PrimaryBioSample","PrimaryBioSample_BodyFluid","PrimaryBioSample_CellFreeDNA","PrimaryBioSample_PrimaryCell","PrimaryBioSample_PrimaryCulture","PrimaryBioSample_Stool","PrimaryBioSample_Tissue"]  
 
 
 Required ontology metadata must include corresponding ontology labels with column header &lt;ontology&gt;__ontology_label
