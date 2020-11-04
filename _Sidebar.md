@@ -11,7 +11,7 @@
    - [Fastq Files](https://github.com/broadinstitute/single_cell_portal/wiki/Fastq-Files)
    - [Cluster Files](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files)
    - [Metadata File](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File)
-      - [Metadata Convention](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-Convention)
+      - [SCP conventional format](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File#scp-conventional-file-format)
    - [Expression File](https://github.com/broadinstitute/single_cell_portal/wiki/Expression-File)
    - [Gene Lists](https://github.com/broadinstitute/single_cell_portal/wiki/Gene-Lists)
    - [Miscellaneous Files](https://github.com/broadinstitute/single_cell_portal/wiki/Miscellaneous-Files)
