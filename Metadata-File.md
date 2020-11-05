@@ -28,12 +28,12 @@ There is no restriction on the number of metadata to make available. These metad
 
 Single Cell Portal offers search across all studies with SCP Conventional Metadata using a faceted search interface:  
 <img src="https://user-images.githubusercontent.com/6005195/97318297-17bb6f80-1842-11eb-870f-16b45cb8299f.png" width=60% />  
-To make study data available as part of advanced search, submitted metadata files need to use SCP Conventional header names for common search metadata (Species, Organ, Disease etc) and supply values from designated ontologies or controlled lists as described below. Study owners are welcome to include non-Conventional metadata which will not be part of advanced search but is available for painting cells in plots.
+To make study data available as part of advanced search, submitted metadata files need to use SCP Conventional header names for common search metadata (Species, Organ, Disease etc) and supply values from designated ontologies or controlled lists as described below. Study owners are welcome to include unconventional metadata which will not be part of advanced search but is available for painting cells in plots.
 
 ## SCP Conventional File Format
 The Single Cell Portal Metadata Convention defines a set of metadata terms that are intended to be used in a consistent manner across participating studies within the Portal. Where possible, the Metadata Convention uses established biomedical ontologies for the communication of complex domain information in a clear and concise manner. For simpler concepts, controlled lists of terms are used to ensure the data is uniform across participating studies.  
 
-While usage of the SCP Metadata Convention is optional, using the SCP Metadata Convention will enable your data to be discovered through our advanced search interface. When metadata files for an SCP study are validated against the SCP Metadata Convention, extra steps are applied to ensure submitted metadata conforms to the requirements of the metadata convention. Note that non-Conventional metadata is not stored for advanced search. 
+While usage of the SCP Metadata Convention is optional, using the SCP Metadata Convention will enable your data to be discovered through our advanced search interface. When metadata files for an SCP study are validated against the SCP Metadata Convention, extra steps are applied to ensure submitted metadata conforms to the requirements of the metadata convention. Note that unconventional metadata is not stored for advanced search. 
 
 ### Conventional metadata file anatomy  
 <img src="https://user-images.githubusercontent.com/6005195/97747176-ed77e500-1ac1-11eb-9b76-c4a06e0456fc.png" width=90% />  
@@ -84,7 +84,7 @@ Additional optional convention metadata are listed in the SCP [Metadata conventi
 Metadata files uploaded using the SCP Metadata convention are validated for the following properties:
 * Metadata names 
   * must **exactly match** Metadata Name in metadata convention for metadata to be added to the query database
-  * non-metadata convention names may only have alphanumeric characters or underscore
+  * unconventional metadata names may only have alphanumeric characters or underscore
 * Ontology terms must
   * be correctly formatted ("&lt;ontology name&gt;_&lt;numeric ID&gt;" or "&lt;ontology name&gt;:&lt;numeric ID&gt;") 
     * example: MONDO_0000001 or MONDO:0000001
@@ -97,7 +97,7 @@ Metadata files uploaded using the SCP Metadata convention are validated for the 
 ### Example Conventional Metadata File 
 View an [example Conventional Metadata File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/mc_compliant_metadata_example.tsv) 
 
-The example conventional metadata file demonstrates a study with 5 samples from 3 donors. The "mouse1" donor contributes two samples "mm1_lymph" and "mm1_blood". The sample collection had both normal (PATO_0000461) samples and disease samples. Non-conventional metadata "average intensity" is included and can be used to paint cells in plots. The cells in this metadata file were annotated with the convention-optional "cell_type" metadata, so that cells from this study are findable through the Cell Type facet of advanced search if the metadata file is validated against the metadata convention.
+The example conventional metadata file demonstrates a study with 5 samples from 3 donors. The "mouse1" donor contributes two samples "mm1_lymph" and "mm1_blood". The sample collection had both normal (PATO_0000461) samples and disease samples. Unconventional metadata "average intensity" is included and can be used to paint cells in plots. The cells in this metadata file were annotated with the convention-optional "cell_type" metadata, so that cells from this study are findable through the Cell Type facet of advanced search if the metadata file is validated against the metadata convention.
 
 Download the [example Conventional Metadata File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/mc_compliant_metadata_example.tsv) 
 
@@ -112,6 +112,6 @@ The legacy SCP metadata file format is a tab delimited file with one required co
 
 _Columns:_ The first column is required and contains cell names; one should include all cells given in the expression file. Additional columns are different metadata to be viewed. **Please note, cell names should match other cell names in other study files**
 
-_Rows:_ The first of the two rows starts with the entry "NAME", after this the name of the metadata contained in each column is given. This is the name users will see and select in the portal. The second row starts with "TYPE" and then contains the value "group" or "numeric" describing the column of metadata. Additional rows describe a cell, given first a cell name and then metadata entries. The cell names should match cell names in other files. For non-convention metadata please try to use descriptive metadata, naming groups in ways others will understand as they view them. Please use only alphanumeric characters and underscore.
+_Rows:_ The first of the two rows starts with the entry "NAME", after this the name of the metadata contained in each column is given. This is the name users will see and select in the portal. The second row starts with "TYPE" and then contains the value "group" or "numeric" describing the column of metadata. Additional rows describe a cell, given first a cell name and then metadata entries. The cell names should match cell names in other files. For unconventional metadata please try to use descriptive metadata, naming groups in ways others will understand as they view them. Please use only alphanumeric characters and underscore.
 
 [Example Legacy Metadata File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/metadata_example.txt)
