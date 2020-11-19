@@ -53,7 +53,7 @@ Studies uploaded using the SCP Metadata convention must include the following re
 
 Metadata Name | Content | Description
 ---- |:----:| :----
-Name | string | unique identifier for each cell in the study, must be first column in metadata file
+NAME | string | unique identifier for each cell in the study, must be first column in metadata file ("CellID" in the convention schema, must use NAME in metadata file)
 biosample_id | string | unique identifier for each sample in the study
 donor_id | string | unique identifier for each biosample donor in the study
 species | ontology | ontology identifier from [NCBItaxon](https://www.ebi.ac.uk/ols/ontologies/ncbitaxon)
