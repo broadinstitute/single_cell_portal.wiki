@@ -86,6 +86,7 @@ Additional optional convention metadata are listed in the SCP [Metadata conventi
 Metadata files uploaded using the SCP Metadata convention are validated for the following properties:
 * Metadata names 
   * must **exactly match** Metadata Name in metadata convention for metadata to be added to the query database
+  * are case-sensitive and must also case-match the conventional metadata name in the schema
   * unconventional metadata names may only have alphanumeric characters or underscore
 * Ontology terms must
   * be correctly formatted ("&lt;ontology name&gt;_&lt;numeric ID&gt;" or "&lt;ontology name&gt;:&lt;numeric ID&gt;") 
