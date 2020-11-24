@@ -44,6 +44,11 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 1. Once this is complete, log back into the portal, click 'My Studies' in your profile menu, and then click 'Sync' next to the study from above.  This will let you 'synchronize' the data in the bucket to the study.
 
+## Notes on gsutil and compression
+* If your local file is uncompressed and you wish to compress the file while stored in your google bucket:
+```gsutil cp -Z file.fastq gs://bucket_id```
+Note that the file will be automatically be decompressed upon download therefore the file name should not include ".gzip" or ".gz"
+
 ## Troubleshooting:
 
 1. If you get a syntax error for a *.py file on the gcloud init command, set up your system to point to a version of python 2.7.X. Use the following command with the path to your python install and try again.
