@@ -13,7 +13,7 @@ Cluster files are subsampled randomly within metadata values, this is to assure 
 
 For any combination of cluster file, metadata (annotation), and threshold, the subsampling methodology is the same.   
 
-## 1. Dividing cells into populations
+## 1. Dividing cells into groups
 
 All of the cells (and associated coordinates) are separated into distinct populations based on cluster metadata. For instance, if the metadata is called "organ", and it has 4 distinct values (brain, heart, lung, and liver), all of the cells - along with their x, y, and z coordinates - are separated into those 4 groups.  If the annotation is a continuous value (indicated as numeric in the cluster file), then the values are ordered and separated into 20 different windows.  In both cases, this ensures the entire range of possible values will be present after subsampling from those groups into subsampled bins.   
 
