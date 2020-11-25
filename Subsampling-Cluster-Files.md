@@ -21,7 +21,7 @@ All of the cells (and associated coordinates) are separated into distinct popula
 
 Once the cells/points are in groups, we can determine the number of cells we want to sample from each group population for the subsampled bin.  This is simply the sampling threshold divided by the number of groups. From our earlier example of "organ", if we are using a threshold of 1000, this works out to 1000 cells / 4 groups, or 250 cells in each bin.  In the case of the continuous values, sampling size would be 1000 cells / 20 windows, or 50 cells in each bin.
 
-## 3. Sorting populations by size
+## 3. Sorting groups by size
 
 Before subsampling begins, the last step is to sort the cells based on their group size, the smallest to the largest group.  This ensures that smaller groups are well represented, and determines the order in which each group is sampled.  For instance, in our example, let us say that the cluster file has 2000 total cells, and the original "organ" metadata divides up cells as such: 
 
