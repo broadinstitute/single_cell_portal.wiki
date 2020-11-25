@@ -1,8 +1,10 @@
-# Why Are Cluster Files Subsampled?
+# Why are Cluster files subsampled?
 
-In Single Cell Portal, all [Cluster](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files) files with more than 1000 individual cells are subsampled immediately after being ingested into the portal database.  The reason for this is for visualization performance - attempting to render hundreds of thousand (or millions) of individual points in a browser window can take a while, depending on the speed of the connection, and available resources on the client (RAM on your computer, CPU/video processing power, etc).  In order to show cluster-based visualizations more quickly, cluster files are subsampled at various different thresholds (1000, 10000, 20000, and 100000 points) depending on the number of cells contained in the original cluster file.  This allows users to see cluster-based visualizations more quickly, and if greater resolution is desired in the plot, they can load higher thresholds, or visualize all points by selecting "All Cells" from the "Subsampling threshold" dropdown menu.
+In Single Cell Portal, all [Cluster](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files) files with more than 1000 individual cells are subsampled immediately after being ingested into the portal database.  The reason for this is for visualization performance - attempting to render hundreds of thousand (or millions) of individual points in a browser window can take a while, depending on the speed of the connection, and available resources on the client (RAM on your computer, CPU/video processing power, etc).  
 
-# How Are Cluster Files Subsampled?
+In order to show cluster-based visualizations more quickly, cluster files are subsampled at various different thresholds (1000, 10000, 20000, and 100000 points) depending on the number of cells contained in the original cluster file.  This allows users to see cluster-based visualizations more quickly, and if greater resolution is desired in the plot, they can load higher thresholds, or visualize all points by selecting "All Cells" from the "Subsampling threshold" dropdown menu.
+
+# How are Cluster files subsampled?
 
 Cluster files are subsampled in a representative fashion, meaning that all "populations" within the cluster file (i.e. all possible values of group-based annotations) are sampled in a pseudo-random fashion.  To achieve this, there are three required elements for subsampling:
 1. a cluster file,
@@ -47,8 +49,10 @@ Total subsampled cells: 1000
 
 # Implementation Notes
 
-In the case where the source annotation comes from the study's metadata file, the annotation values themselves do not need to be subsampled, as the data is already accessible in a key-value form, which easily allows for the selection of requested cells from a cluster file when rendered.  However, if the annotation is sourced from the cluster file directly (e.g. extra columns of annotation values after the coordinates), these values are also sampled along with the cells and coordinates.  This is due to how clustering data is represented in the portal database (arrays of values like coordinates, cells, or annotations, rather than individual values).
+In the case where the source annotation comes from the study's metadata file, the annotation values themselves do not need to be subsampled, as the data is already accessible in a key-value form, which easily allows for the selection of requested cells from a cluster file when rendered.  
 
-# Source Code
+However, if the annotation is sourced from the cluster file directly (e.g. extra columns of annotation values after the coordinates), these values are also sampled along with the cells and coordinates.  This is due to how clustering data is represented in the portal database (arrays of values like coordinates, cells, or annotations, rather than individual values).
+
+# Source code
 
 The source code used for subsampling is a part of the [Single Cell Portal Ingest Pipeline](https://github.com/broadinstitute/scp-ingest-pipeline), which is Python-based, and deployed via a Docker container launched through the Google Pipelines API once a file has been uploaded to the portal.  Subsampling methods can be found in the [subsample.py](https://github.com/broadinstitute/scp-ingest-pipeline/blob/development/ingest/subsample.py) module.  Specifically, it leverages the [numpy](https://numpy.org/) and [pandas](https://pandas.pydata.org/pandas-docs/stable/index.html) libraries to efficiently bin and sample data.
