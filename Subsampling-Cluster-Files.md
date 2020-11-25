@@ -1,6 +1,6 @@
 # Why are Cluster files subsampled?
 
-In Single Cell Portal, all [Cluster](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files) files with more than 1000 individual cells are subsampled immediately after being ingested into the portal database.  The reason for this is for visualization performance - attempting to render hundreds of thousand (or millions) of individual points in a browser window can take a while, depending on the speed of the connection, and available resources on the client (RAM on your computer, CPU/video processing power, etc).  
+In Single Cell Portal, all [Cluster](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files) files with more than 1000 individual cells are subsampled immediately after being ingested into the portal database.  The reason for this is for visualization performance - attempting to render hundreds of thousand (or millions) of individual points in a browser window can take a while, depending on the speed of the connection, and available resources on the client (RAM on your computer, CPU/video processing power, etc). Additionally, if millions of points were actually plotted on your screen, you would only see a small fraction of them (as most points will be plotted over by other points).    
 
 In order to show cluster-based visualizations more quickly, cluster files are subsampled at various different thresholds (1000, 10000, 20000, and 100000 points) depending on the number of cells contained in the original cluster file.  This allows users to see cluster-based visualizations more quickly, and if greater resolution is desired in the plot, they can load higher thresholds, or visualize all points by selecting "All Cells" from the "Subsampling threshold" dropdown menu.
 
@@ -30,15 +30,15 @@ Before subsampling begins, the last step is to sort the populations based on siz
 * Lung: 100 cells
 * Liver: 1000 cells
 
-This then means the order of sampling would be: Lung, Heart, Brain, and Liver.  For continuous values, the populations are identical in size if they are equally divisible by 20 (bins). In cases in which they are not, one cluster will be slightly larger as it would contain the remainder of leftover cells.
+Here the order of sampling would be: Lung, Heart, Brain, and Liver.  For continuous values, the populations are identical in size if they are equally divisible by 20 (bins). In cases in which they are not, one cluster will be slightly larger as it would contain the remainder of leftover cells.
 
 ## 4. Sampling populations
 
-Once our data is prepared, we can begin sampling all of the populations.  This is achieved by shuffling the cells/coordinates and then selecting cells up to the requested sample size.  If the requested size is larger than the size of the entire population being sampled, then the entire population is taken.
+With this information, we can begin sampling cells from bins.  This is achieved by shuffling the cells/coordinates and then selecting cells up to the requested number of cells.  If the requested amount is larger than the size of the entire bin being sampled, then the entire bin of cells is taken.
 
 ## 5. Recomputing sample size and repeat
 
-After the first population is sampled, we have to recompute our sample size.  To do so, we subtract the number of cells already sampled, subtract one from the number of groups, and then recalculate the sample size.  Using our current example, our first population (Lung) was only 100 cells, and our requested sample was 250.  Therefore, we took the entire population, and now have 900 cells remaining to sample with only 3 groups left.  This makes our new sample size 300 (900 / 3).  The next population is then sampled, and we recompute and repeat until we get to the last group.  Here, we simply take the number of cells left to sample.  In the end, our example will end up being sampled as this:
+Some of the groups of cells may contain less cells than would be required to evenly sample between all bins. To detect and compensate for the difference between the actual number of cells and the needed number of cells to sample for even sampling, we sample from smallest to largest group and, if needed, compensate by sampling more cells in later (larger) groups to make sure we hit the exact threshold of sampling that was requested. To compensate, after each bin is sampled we calculate how many cells need to be sampled to reach our threshold and evenly distribute that number over the remaining bins. Using our current example, our first cell group (Lung) had only 100 cells, and our requested bin size was 250.  Therefore, we sampled all of the group (Lung), and now have 900 cells remaining to sample with only 3 groups left.  This makes our new sampling size 300 cells per bin (900 cells / 3 bins).  The next population is then sampled, and we recompute and repeat until we get to the last group.  Here, we simply take the number of cells left to sample.  In the end, our example will end up being sampled as this:
 
 * Lung: 100 cells total, sample size: 250 (1000 / 4), 100 sampled, 900 left
 * Heart: 400 cells total, sample size: 300 (900 / 3), 300 sampled, 600 left
@@ -46,6 +46,8 @@ After the first population is sampled, we have to recompute our sample size.  To
 * Liver: 1000 cells total, sample size: 300 (300 / 1), 300 sampled, 0 left
 
 Total subsampled cells: 1000
+
+This process allows the portal to dynamically compensate for the actual size of cell groups and, in real-time, distribute the remaining sampling over the remaining bins, while assuring we sample exactly the threshold requested.   
 
 # Implementation notes
 
