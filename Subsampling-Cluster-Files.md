@@ -1,0 +1,54 @@
+# Why Are Cluster Files Subsampled?
+
+In Single Cell Portal, all [Cluster](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files) files with more than 1000 individual cells are subsampled immediately after being ingested into the portal database.  The reason for this is for visualization performance - attempting to render hundreds of thousand (or millions) of individual points in a browser window can take a while, depending on the speed of the connection, and available resources on the client (RAM on your computer, CPU/video processing power, etc).  In order to show cluster-based visualizations more quickly, cluster files are subsampled at various different thresholds (1000, 10000, 20000, and 100000 points) depending on the number of cells contained in the original cluster file.  This allows users to see cluster-based visualizations more quickly, and if greater resolution is desired in the plot, they can load higher thresholds, or visualize all points by selecting "All Cells" from the "Subsampling threshold" dropdown menu.
+
+# How Are Cluster Files Subsampled?
+
+Cluster files are subsampled in a representative fashion, meaning that all "populations" within the cluster file (i.e. all possible values of group-based annotations) are sampled in a pseudo-random fashion.  To achieve this, there are three required elements for subsampling:
+1. a cluster file,
+1. an annotation from the study's metadata file, or from the cluster file itself (a map of cells to individual annotation values),
+1. a total amount of cells to sample (the threshold)
+
+For any combination of cluster file, annotation, and threshold, the subsampling methodology is the same:
+
+## 1. Dividing cells into populations
+
+All of the cells (and associated coordinates) are separated into distinct populations based off of their annotation value, which comes from the annotation map.  For instance, if the annotation is called "organ", and it has 4 distinct values (brain, heart, lung, and liver), all of the cells - along with their x, y, and z coordinates - are separated into those 4 groups.  If the annotation is numeric (continuous values), then the values are sorted from largest to smallest, and separated into 20 different batches.  In both cases, this ensures the entire range of possible values will be represented in the eventual subsampled data, rather than randomly sampling the entire range at once.
+
+## 2. Computing the sample size
+
+Once the cells/points are divided, we can determine the number of cells we want to sample from each population.  This is simply the threshold divided by the number of groups. From our earlier example of "organ", if we are using a threshold of 1000, this works out to 1000 / 4, or 250.  The numeric annotation would be 1000 / 20, or 50.
+
+## 3. Sorting populations by size
+
+Before subsampling begins, the last step is to sort the populations based on size, smallest to largest.  This ensures that smaller populations are well represented, and determines the order in which each population is sampled.  For instance, in our example, let us say that the cluster file has 2000 total cells, and the original "organ" annotation was divided up as such: 
+
+* Brain: 500 cells
+* Heart: 400 cells
+* Lung: 100 cells
+* Liver: 1000 cells
+
+This then means the order of sampling would be: Lung, Heart, Brain, and Liver.  For numeric annotations, the populations are usually identical in size as they were divided equally into 20 groups, though cluster files with cell counts that don't equally divide into 20 end up with the last group slightly larger than the rest.
+
+## 4. Sampling populations
+
+Once our data is prepared, we can begin sampling all of the populations.  This is achieved by shuffling the cells/coordinates randomly (maintaining the associations between them), and then selecting the requested sample size.  If the requested size is larger than the size of the entire population being sampled, then the entire population is taken.
+
+## 5. Recomputing sample size and repeat
+
+After the first population is sampled, we have to recompute our sample size.  To do so, we subtract the number of cells already sampled, subtract one from the number of groups, and then recalculate the sample size.  Using our current example, our first population (Lung) was only 100 cells, and our requested sample was 250.  Therefore, we took the entire population, and now have 900 cells remaining to sample with only 3 groups left.  This makes our new sample size 300 (900 / 3).  The next population is then sampled, and we recompute and repeat until we get to the last group.  Here, we simply take the number of cells left to sample.  In the end, our example will end up being sampled as this:
+
+* Lung: 100 cells total, sample size: 250 (1000 / 4), 100 sampled, 900 left
+* Heart: 400 cells total, sample size: 300 (900 / 3), 300 sampled, 600 left
+* Brain: 500 cells total, sample size: 300 (600 / 2), 300 sampled, 300 left
+* Liver: 1000 cells total, sample size: 300 (300 / 1), 300 sampled, 0 left
+
+Total subsampled cells: 1000
+
+# Implementation Notes
+
+In the case where the source annotation comes from the study's metadata file, the annotation values themselves do not need to be subsampled, as the data is already accessible in a key-value form, which easily allows for the selection of requested cells from a cluster file when rendered.  However, if the annotation is sourced from the cluster file directly (e.g. extra columns of annotation values after the coordinates), these values are also sampled along with the cells and coordinates.  This is due to how clustering data is represented in the portal database (arrays of values like coordinates, cells, or annotations, rather than individual values).
+
+# Source Code
+
+The source code used for subsampling is a part of the [Single Cell Portal Ingest Pipeline](https://github.com/broadinstitute/scp-ingest-pipeline), which is Python-based, and deployed via a Docker container launched through the Google Pipelines API once a file has been uploaded to the portal.  Subsampling methods can be found in the [subsample.py](https://github.com/broadinstitute/scp-ingest-pipeline/blob/development/ingest/subsample.py) module.  Specifically, it leverages the [numpy](https://numpy.org/) and [pandas](https://pandas.pydata.org/pandas-docs/stable/index.html) libraries to efficiently bin and sample data.
