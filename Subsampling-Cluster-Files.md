@@ -17,7 +17,7 @@ For any combination of cluster file, metadata (annotation), and threshold, the s
 
 All of the cells (and associated coordinates) are separated into distinct populations based on cluster metadata. For instance, if the metadata is called "organ", and it has 4 distinct values (brain, heart, lung, and liver), all of the cells - along with their x, y, and z coordinates - are separated into those 4 groups.  If the annotation is a continuous value (indicated as numeric in the cluster file), then the values are ordered and separated into 20 different windows.  In both cases, this ensures the entire range of possible values will be present after subsampling from those groups into subsampled bins.   
 
-## 2. Computing the sample size
+## 2. Computing the sampling size
 
 Once the cells/points are in groups, we can determine the number of cells we want to sample from each group population for the subsampled bin.  This is simply the sampling threshold divided by the number of groups. From our earlier example of "organ", if we are using a threshold of 1000, this works out to 1000 cells / 4 groups, or 250 cells in each bin.  In the case of the continuous values, sampling size would be 1000 cells / 20 windows, or 50 cells in each bin.
 
@@ -32,11 +32,11 @@ Before subsampling begins, the last step is to sort the cells based on their gro
 
 Here the order of sampling would be (from the smallest to the largest group): Lung, Heart, Brain, and Liver.  For continuous values, the populations are identical in size if they are equally divisible by 20 (windows). In cases in which they are not, one group will be slightly larger as it would contain the remainder of leftover cells from the division.
 
-## 4. Sampling populations
+## 4. Sample groups into bins
 
 With this information, we can begin sampling cells from groups into bins.  This is achieved by shuffling the cells/coordinates and then selecting cells up to the requested number of cells.  If the requested amount is larger than the size of the entire group being sampled, then the entire group of cells is used.
 
-## 5. Recomputing sample size and repeat
+## 5. Recompute sampling size and repeat
 
 Some of the groups of cells may contain less cells than would be required to evenly sample between all bins. To detect and compensate for the difference between the actual number of cells in a group and the needed number of cells to sample into a bin, we sample from smallest to largest group and, if needed, compensate by sampling more cells in later (larger) groups to make sure we hit the exact threshold of sampling that was requested. Specifically, after each bin is sampled we calculate how many cells need to be sampled to reach our threshold and evenly distribute that number over the remaining bins. Using our current example, our first cell group (Lung) had only 100 cells, and our requested bin size was 250.  Therefore, we sampled all of the group (Lung), and now have 900 cells remaining to sample with only 3 groups left.  This makes our new sampling size of 300 cells per bin (900 cells / 3 remaining groups).  The next group is then sampled, and we recompute and repeat until we sample the last group (for which we simply sample the number of cells left to met the threshold).  In the end, our example will end up being sampled as this:
 
