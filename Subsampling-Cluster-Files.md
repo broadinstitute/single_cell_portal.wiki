@@ -47,7 +47,7 @@ After the first population is sampled, we have to recompute our sample size.  To
 
 Total subsampled cells: 1000
 
-# Implementation Notes
+# Implementation notes
 
 In the case where the source annotation comes from the study's metadata file, the annotation values themselves do not need to be subsampled, as the data is already accessible in a key-value form, which easily allows for the selection of requested cells from a cluster file when rendered.  
 
