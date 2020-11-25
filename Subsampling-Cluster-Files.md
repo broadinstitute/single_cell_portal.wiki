@@ -6,7 +6,7 @@ In order to show cluster-based visualizations more quickly, cluster files are su
 
 # How are Cluster files subsampled?
 
-Cluster files are subsampled in a representative fashion, meaning that all "populations" within the cluster file (i.e. all possible values of group-based annotations) are sampled in a pseudo-random fashion.  To achieve this, there are three required elements for subsampling:
+Cluster files are subsampled in a representative fashion, meaning that all "populations" within the cluster file (i.e. all possible values of group-based annotations) are sampled in a pseudo-random fashion.  To achieve this, there are three required elements for subsampling.
 1. a cluster file,
 1. an annotation from the study's metadata file, or from the cluster file itself (a map of cells to individual annotation values),
 1. a total amount of cells to sample (the threshold)
