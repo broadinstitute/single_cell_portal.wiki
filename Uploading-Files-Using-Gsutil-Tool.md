@@ -42,7 +42,8 @@ Our wizard is useful if you want to upload a couple, small files into the portal
 
 1. Or copy all compressed fastq files to the bucket.  ```gsutil cp *.fastq.gz gs://bucket_id```
 
-1. Once this is complete, log back into the portal, click 'My Studies' in your profile menu, and then click 'Sync' next to the study from above.  This will let you 'synchronize' the data in the bucket to the study.
+1. Once this is complete, log back into the portal, click 'My Studies' in your profile menu, and then click ['Sync'](https://github.com/broadinstitute/single_cell_portal/wiki/Synchronizing-Study-Data#log-in-and-view-list-of-studies) next to the study from above.  This will let you 'synchronize' the data in the bucket to the study.
+
 
 ## Notes on gsutil and compression
 * If your local file is uncompressed and you wish to compress the file while stored in your google bucket:
