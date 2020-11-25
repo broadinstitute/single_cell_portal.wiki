@@ -15,11 +15,11 @@ For any combination of cluster file, annotation, and threshold, the subsampling 
 
 ## 1. Dividing cells into populations
 
-All of the cells (and associated coordinates) are separated into distinct populations based off of their annotation value, which comes from the annotation map.  For instance, if the annotation is called "organ", and it has 4 distinct values (brain, heart, lung, and liver), all of the cells - along with their x, y, and z coordinates - are separated into those 4 groups.  If the annotation is numeric (continuous values), then the values are sorted from largest to smallest, and separated into 20 different batches.  In both cases, this ensures the entire range of possible values will be represented in the eventual subsampled data, rather than randomly sampling the entire range at once.
+All of the cells (and associated coordinates) are separated into distinct populations based off of their annotation value, which comes from the annotation map.  For instance, if the annotation is called "organ", and it has 4 distinct values (brain, heart, lung, and liver), all of the cells - along with their x, y, and z coordinates - are separated into those 4 groups.  If the annotation is numeric (continuous values), then the values are sorted from largest to smallest, and separated into 20 different bins.  In both cases, this ensures the entire range of possible values will be represented in the eventual subsampled data, rather than randomly sampling the entire range.
 
 ## 2. Computing the sample size
 
-Once the cells/points are divided, we can determine the number of cells we want to sample from each population.  This is simply the threshold divided by the number of groups. From our earlier example of "organ", if we are using a threshold of 1000, this works out to 1000 / 4, or 250.  The numeric annotation would be 1000 / 20, or 50.
+Once the cells/points are binned, we can determine the number of cells we want to sample from each binned population.  This is simply the threshold divided by the number of groups. From our earlier example of "organ", if we are using a threshold of 1000, this works out to 1000 cells / 4 bins, or 250 cells per bin.  In the case of the continuous values, sample size would be 1000 cells / 20 bins, or 50 cells per bin.
 
 ## 3. Sorting populations by size
 
@@ -30,11 +30,11 @@ Before subsampling begins, the last step is to sort the populations based on siz
 * Lung: 100 cells
 * Liver: 1000 cells
 
-This then means the order of sampling would be: Lung, Heart, Brain, and Liver.  For numeric annotations, the populations are usually identical in size as they were divided equally into 20 groups, though cluster files with cell counts that don't equally divide into 20 end up with the last group slightly larger than the rest.
+This then means the order of sampling would be: Lung, Heart, Brain, and Liver.  For continuous values, the populations are identical in size if they are equally divisible by 20 (bins). In cases in which they are not, one cluster will be slightly larger as it would contain the remainder of leftover cells.
 
 ## 4. Sampling populations
 
-Once our data is prepared, we can begin sampling all of the populations.  This is achieved by shuffling the cells/coordinates randomly (maintaining the associations between them), and then selecting the requested sample size.  If the requested size is larger than the size of the entire population being sampled, then the entire population is taken.
+Once our data is prepared, we can begin sampling all of the populations.  This is achieved by shuffling the cells/coordinates and then selecting cells up to the requested sample size.  If the requested size is larger than the size of the entire population being sampled, then the entire population is taken.
 
 ## 5. Recomputing sample size and repeat
 
