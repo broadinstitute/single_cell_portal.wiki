@@ -6,7 +6,7 @@ In order to show cluster-based visualizations more quickly, cluster files are su
 
 # How are Cluster files subsampled?
 
-Cluster files are subsampled randomly within metadata values, this is to assure all groups of cells annotated with that metadata are present after subsampling. To achieve this, there are three required elements for subsampling:
+Cluster files are subsampled randomly within provided metadata values to ensure that all groups of cells annotated with that metadata are present after subsampling. To achieve this, there are three required elements for subsampling:
 1. a cluster file,
 1. an annotation from the study's metadata file, or from the cluster file itself (a map of cells to individual annotation values),
 1. a total amount of cells to sample (the threshold)
@@ -19,18 +19,18 @@ All of the cells (and associated coordinates) are separated into distinct popula
 
 ## 2. Computing the sampling size
 
-Once the cells/points are in groups, we can determine the number of cells we want to sample from each group population for the subsampled bin.  This is simply the sampling threshold divided by the number of groups. From our earlier example of "organ", if we are using a threshold of 1000, this works out to 1000 cells / 4 groups, or 250 cells in each bin.  In the case of the continuous values, sampling size would be 1000 cells / 20 windows, or 50 cells in each bin.
+Once the cells/points are in groups, we can determine the number of cells we want to sample from each group population for the subsampled bin.  This is simply the sampling threshold divided by the number of groups.  From our earlier example of "organ", if we are using a threshold of 1000, this works out to 1000 cells / 4 groups, or 250 cells in each bin.  In the case of the continuous values, sampling size would be 1000 cells / 20 windows, or 50 cells in each bin.
 
 ## 3. Sorting groups by size
 
-Before subsampling begins, the last step is to sort the cells based on their group size, the smallest to the largest group.  This ensures that smaller groups are well represented, and determines the order in which each group is sampled.  For instance, in our example, let us say that the cluster file has 2000 total cells, and the original "organ" metadata divides up cells as such: 
+Before subsampling begins, the last step is to sort the bins based on their group size, from the smallest to the largest group.  This ensures that smaller groups are well represented, and determines the order in which each group is sampled.  For instance, in our example, let us say that the cluster file has 2000 total cells, and the original "organ" metadata divides up cells as such: 
 
 * Brain: 500 cells 
 * Heart: 400 cells
 * Lung: 100 cells
 * Liver: 1000 cells
 
-Here the order of sampling would be (from the smallest to the largest group): Lung, Heart, Brain, and Liver.  For continuous values, the populations are identical in size if they are equally divisible by 20 (windows). In cases in which they are not, one group will be slightly larger as it would contain the remainder of leftover cells from the division.
+Here the order of sampling would be (from the smallest to the largest group): Lung, Heart, Brain, and Liver.  For continuous values, the populations are identical in size if they are equally divisible by 20 (windows).  In cases in which they are not, one group will be slightly larger as it would contain the remainder of leftover cells from the division.
 
 ## 4. Sample groups into bins
 
