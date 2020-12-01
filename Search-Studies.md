@@ -21,5 +21,5 @@ A summary of the search logic for faceted search is shown under the search bar f
 
 ## Inferred Search (available under 'Advanced Search')
 
-To find studies unavailable directly by faceted search, facet filters are also converted to exact phrase keyword searches, to identify studies additional studies. Studies found by inferred search are marked with "text match only" indicators.
+To find studies unavailable directly by faceted search, facet filters are also converted to exact phrase keyword searches, to identify additional studies. Studies found by inferred search are marked with "text match only" indicators.  
 <img src="https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/search_studies/inferred-search.png" width="400">
