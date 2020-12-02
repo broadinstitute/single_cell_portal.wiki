@@ -10,6 +10,7 @@
 1. [File Definitions](https://github.com/broadinstitute/single_cell_portal/wiki/File-Definitions)
    - [Fastq Files](https://github.com/broadinstitute/single_cell_portal/wiki/Fastq-Files)
    - [Cluster Files](https://github.com/broadinstitute/single_cell_portal/wiki/Cluster-Files)
+      - [Subsampling Cluster Files](https://github.com/broadinstitute/single_cell_portal/wiki/Subsampling-Cluster-Files)
    - [Metadata File](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File)
       - [SCP conventional format](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-File#scp-conventional-file-format)
    - [Expression File](https://github.com/broadinstitute/single_cell_portal/wiki/Expression-File)
@@ -23,5 +24,4 @@
 1. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
    - [Add Billing Projects](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects)
    - [Running inferCNV](https://github.com/broadinstitute/single_cell_portal/wiki/Running-inferCNV)
-1. [Sorting Matrix Market Coordinate Matrices](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices)
 1. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
