@@ -13,7 +13,6 @@ A tab or comma delimited file with columns as cells, rows as genes. The first co
 ***MM Coordinate Matrix File (aka sparse feature-barcode matrix)***  
 An “MM Coordinate Matrix”, as seen in [10x Genomics](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/matrices), is a [Matrix Market](https://math.nist.gov/MatrixMarket/formats.html) file that contains a sparse matrix in coordinate form accompanied by a barcodes file, corresponding to column indices of the sparse matrix and a feature or genes file, corresponding to row indices of the sparse matrix.
 
-Before upload, the sparse matrix file must be [sorted](https://github.com/broadinstitute/single_cell_portal/wiki/Sorting-Matrix-Market-Coordinate-Matrices).
 
 
 ```
