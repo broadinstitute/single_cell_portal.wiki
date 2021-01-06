@@ -41,7 +41,6 @@ While usage of the SCP Metadata Convention is optional, using the SCP Metadata C
 
 [Click to view full size Conventional metadata file anatomy image](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/metadata_file/mc_compliant_metadata_image_full.jpg?raw=true)
 
-Download the [example Conventional Metadata File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/mc_compliant_metadata_example.tsv) 
 
 Conventional metadata files must: 
 * have NAME and TYPE rows (as described in [Legacy Metadata File Format](Metadata-File#Legacy-Metadata-File-Format))  
@@ -49,6 +48,8 @@ Conventional metadata files must:
 * include all [Required Conventional Metadata](Metadata-File#Required-Conventional-Metadata)  
 * follow [Metadata Validation Rules](Metadata-File#Metadata-Validation-Rules) 
 * be uploaded to the Portal with [Metadata Validation](Metadata-File#Metadata-Validation)  
+
+Download the [example Conventional Metadata File](https://raw.githubusercontent.com/broadinstitute/single_cell_portal/master/demo_data/mc_compliant_metadata_example.tsv) 
 
 ### Required Conventional Metadata  
 Studies uploaded using the SCP Metadata convention must include the following required metadata:
