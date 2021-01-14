@@ -3,7 +3,7 @@
 [Purpose of the metadata file](Metadata-File#Purpose)  
 * [Making metadata accessible for Advanced Search](Metadata-File#Metadata-powered-Advanced-Search)  
 
-[SCP Conventional File Format (recommended)](Metadata-File#scp-conventional-file-format) 
+[SCP Conventional File Format](Metadata-File#scp-conventional-file-format) 
 * [Anatomy of an SCP Conventional Metadata File](Metadata-File#Conventional-metadata-file-anatomy)   
 * [Required Conventional Metadata](Metadata-File#Required-Conventional-Metadata)  
 * [Metadata Validation Rules](Metadata-File#Metadata-Validation-Rules)  
