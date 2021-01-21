@@ -99,6 +99,7 @@ Metadata files uploaded using the SCP Metadata convention are validated for the 
 * Ontology labels must **exactly match** the label in [EBI OLS](https://www.ebi.ac.uk/ols/index)
 * Metadata with controlled lists (type = enum) must **exactly match** one of the enumerated values.
 * Metadata values provided must match their type and class declarations in the [metadata convention](https://github.com/broadinstitute/scp-ingest-pipeline/blob/development/schema/alexandria_convention/alexandria_convention_schema.tsv).
+* Array-valued metadata must be delimited with the pipe symbol (\|)
 
 ### Example Conventional Metadata File 
 View an [example Conventional Metadata File](https://github.com/broadinstitute/single_cell_portal/blob/master/demo_data/mc_compliant_metadata_example.tsv) 
