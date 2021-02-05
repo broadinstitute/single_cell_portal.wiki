@@ -19,6 +19,6 @@ On the study overview page, click the 'Download' tab to show the list of data fi
 
 ## Download data
 
-Click the buttons on the right to download respective data.
+Right-click the buttons on the right to download respective data. (On MacOS, choose "Save Link As..."; for Windows, look for "Save Target As")
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/downloading_data/02_download_data.png)
 
