@@ -11,14 +11,21 @@ Currently, the portal employs a daily cap on the amount of data that you are all
 # To download 
 ## Select a study
 At the portal home page, select your study of interest.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/downloading_data/00_select_study.png)
+![](https://user-images.githubusercontent.com/37722472/111353437-af87f180-865b-11eb-9532-f73e39f62afc.png)
 
 ## Click download tab
 On the study overview page, click the 'Download' tab to show the list of data files available to download.
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/downloading_data/01_select_download_tab.png)
+![](https://user-images.githubusercontent.com/37722472/111353423-ac8d0100-865b-11eb-998d-7a5354b767d8.png)
 
 ## Download data
 
-Right-click the buttons on the right to download respective data. (On MacOS, choose "Save Link As..."; for Windows, look for "Save Target As")
-![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/downloading_data/02_download_data.png)
+Right-click the buttons on the right to download respective data. (On MacOS, choose "Save Link As..."; for Windows, look for "Save Target As"). You can download all the data by clicking the bulk download button.
+![](https://user-images.githubusercontent.com/37722472/111353427-adbe2e00-865b-11eb-9422-922aab071270.png)
 
+## Bulk download data
+
+After clicking "Bulk Download", click “Get download command for all study data” to download all study files. Or, you can download files in specific folders by clicking “Get download command” for a given folder. 
+![](https://user-images.githubusercontent.com/37722472/111353433-aeef5b00-865b-11eb-8118-0733c6ff9f01.png)
+
+Copy and paste the curl command in your terminal. The files will download to the directory the curl command is ran. Curl command is valid for 30 minuets. 
+![](https://user-images.githubusercontent.com/37722472/111353398-a5fe8980-865b-11eb-9a7f-7ecdcc95c324.png)
