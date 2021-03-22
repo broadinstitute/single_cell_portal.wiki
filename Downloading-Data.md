@@ -11,11 +11,11 @@ Currently, the portal employs a daily cap on the amount of data that you are all
 # To download 
 ## Select a study
 At the portal home page, select your study of interest.
-![](https://user-images.githubusercontent.com/37722472/111353437-af87f180-865b-11eb-9532-f73e39f62afc.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/downloading_data/00_select_study.png)
 
 ## Click download tab
 On the study overview page, click the 'Download' tab to show the list of data files available to download.
-![](https://user-images.githubusercontent.com/37722472/111353423-ac8d0100-865b-11eb-998d-7a5354b767d8.png)
+![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/downloading_data/01_select_download_tab.png)
 
 ## Download data
 
