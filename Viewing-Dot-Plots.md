@@ -1,6 +1,6 @@
 # How to view dot plots in the portal.
 
-Instructions on how to view dot plot of multiple gene's expresion.
+Instructions on how to view dot plot of multiple gene's expression.
 
 ![Dot Plot View](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/viewing_dotplots/dot_plot_view.png)
 
@@ -38,7 +38,7 @@ To change the color scheme, interact with the color bar at the top of the color 
 
 ![Change Dotplot Shape](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/viewing_dotplots/dot_plot_shape.png)
 
-To view gene names, go to the annotations tab, and change row anotations to `id`.
+To view gene names, go to the annotations tab, and change row annotations to `id`.
 
 ![View Gene Annotations](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/viewing_dotplots/dotplot_annotations.png)
 
