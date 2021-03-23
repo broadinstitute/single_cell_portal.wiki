@@ -4,4 +4,4 @@ Dot plots are often used when visualizing multiple genes/isoforms over groups of
 
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/visualization/dot-plot.png)
 
-These plots show both the magnitude of expression (eg. average expression over the group) and prevalence (eg. proportion of cells expressing the gene/isoform) of the gene's activity. These summaries combined help give an overview of sparse measurements like single-cell transcriptomics.
+These plots show both the magnitude of expression (i.e. average expression over the group) and prevalence (i.e. proportion of cells expressing the gene/isoform) of the gene's activity. These summaries combined help give an overview of sparse measurements like single-cell transcriptomics.
