@@ -1,6 +1,6 @@
 ## Expression file
 
-**Purpose:** This file contains the measurements of a study; in RNA-Seq, this would be the expression of your cells. The values are used throughout the study in many visualizations. Although the form of the expression data is ultimately up to the author of the study, we recommend some variant of log2(TPM +1). You will be able to indicate what format you are uploading in the upload wizard so that, when viewing expression, the axes are correctly labeled. We encourage you to also upload a raw matrix of measurements (like a count matrix), this can be done as a miscellaneous file in the wizard.
+**Purpose:** This file contains the measurements of a study; in RNA-Seq, this would be the expression of your cells. The values are used throughout the study in many visualizations. Although the units of the expression data are up to the author of the study, we recommend some variant of log2(TPM +1). You will be able to indicate what format you are uploading in the upload wizard so that, when viewing expression, the axes are correctly labeled. We encourage you to also upload a raw matrix of measurements (like a count matrix), this can be done as a miscellaneous file in the wizard.
 
 **Accepted formats:** 
 
