@@ -23,5 +23,4 @@
 1. [Managing Email Notifications](https://github.com/broadinstitute/single_cell_portal/wiki/Managing-email-notifications)
 1. [Running Pipelines](https://github.com/broadinstitute/single_cell_portal/wiki/Running-Pipelines)
    - [Add Billing Projects](https://github.com/broadinstitute/single_cell_portal/wiki/Billing-Projects)
-   - [Running inferCNV](https://github.com/broadinstitute/single_cell_portal/wiki/Running-inferCNV)
 1. [Maintenance Window](https://github.com/broadinstitute/single_cell_portal/wiki/Maintenance-Window)
