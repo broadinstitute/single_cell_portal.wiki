@@ -9,6 +9,7 @@
 * [Metadata Validation Rules](Metadata-File#Metadata-Validation-Rules)  
 * [Example Conventional Metadata File](Metadata-File#Example-Conventional-Metadata-File)  
 * [Metadata Validation](Metadata-File#Metadata-Validation)  
+* [Metadata Validation Errors FAQ](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-Validation-Errors-FAQ)  
 
 [Legacy Metadata File Format](Metadata-File#Legacy-Metadata-File-Format)  
 [](Metadata-File#)  
@@ -112,6 +113,8 @@ Download the [example Conventional Metadata File](https://raw.githubusercontent.
 #### How to upload your metadata file with the metadata convention (File upload wizard interface):
 To validate your metadata file against the metadata convention, select the "yes" option.
 ![](https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/metadata_convention/upload_with_metadata_convention.png)  
+
+Visit our [Metadata Validation Errors FAQ](https://github.com/broadinstitute/single_cell_portal/wiki/Metadata-Validation-Errors-FAQ) for information on common metadata file issues and solutions.
 
 ## Legacy Metadata File Format
 
