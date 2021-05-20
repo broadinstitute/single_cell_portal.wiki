@@ -7,4 +7,4 @@ Dot plots are often used when visualizing multiple genes/isoforms over groups of
 These plots show both the magnitude of expression (i.e. average expression over the group) and prevalence (i.e. proportion of cells expressing the gene/isoform) of the gene's activity. These summaries combined help give an overview of sparse measurements like single-cell transcriptomics.
 
 # Scaled mean expression
-The color of each dot represents scaled mean expression.  Scaling is relative to each gene's expression for all cells in each annotation selection, i.e. cells associated with the each column label in the dot plot.
+The color of each dot represents scaled mean expression of the cells associated with each column label in the dot plot. Scaling is relative to each gene’s expression for all cells in the selected clustering. (0.5 = the mean gene expression across all cells in the clustering)
