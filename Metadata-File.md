@@ -36,6 +36,8 @@ The Single Cell Portal Metadata Convention defines a set of metadata terms that 
 
 While usage of the SCP Metadata Convention is optional, using the SCP Metadata Convention will enable your data to be discovered through our advanced search interface. When metadata files for an SCP study are validated against the SCP Metadata Convention, extra steps are applied to ensure submitted metadata conforms to the requirements of the metadata convention. Note that unconventional metadata is not stored for advanced search. 
 
+Conventional metadata files are tab delimited (without quotes).
+
 ### Conventional metadata file anatomy  
 <img src="https://github.com/broadinstitute/single_cell_portal/blob/master/site_figures/metadata_file/mc_compliant_metadata_image_crop.jpg?raw=true" />  
 <p>
@@ -118,7 +120,7 @@ Visit our [Metadata Validation Errors FAQ](https://github.com/broadinstitute/sin
 
 ## Legacy Metadata File Format
 
-The legacy SCP metadata file format is a tab delimited file with one required column and two required rows.
+The legacy SCP metadata file format is a tab delimited file (without quotes) that has one required column and two required rows.
 
 _Columns:_ The first column is required and contains cell names; one should include all cells given in the expression file. Additional columns are different metadata to be viewed. **Please note, cell names should match other cell names in other study files**
 
