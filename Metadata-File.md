@@ -99,7 +99,7 @@ Metadata files uploaded using the SCP Metadata convention are validated for the 
     * example: MONDO_0000001 or MONDO:0000001
   * exist in the expected metadata ontology, validated through [EBI OLS](https://www.ebi.ac.uk/ols/index).
   * supply the human-readable label ontology label for the provided ontology ID, if the metadata is Required (&lt;metadata attribute&gt;__ontology_label &lt;- note the usage of double underscore) 
-* Ontology labels must **exactly match** the label in [EBI OLS](https://www.ebi.ac.uk/ols/index)
+* Ontology labels must **exactly match** the label or synonym in [EBI OLS](https://www.ebi.ac.uk/ols/index)
 * Metadata with controlled lists (type = enum) must **exactly match** one of the enumerated values.
 * Metadata values provided must match their type and class declarations in the [metadata convention](https://github.com/broadinstitute/scp-ingest-pipeline/blob/development/schema/alexandria_convention/alexandria_convention_schema.tsv).
 * Array-valued metadata must be delimited with the pipe symbol (\|)
