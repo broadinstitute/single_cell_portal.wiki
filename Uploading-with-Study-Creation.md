@@ -1,5 +1,5 @@
 # Uploading during study creation
-## Step 1. Upload the study expression Matrix
+## Step 1. Upload the study expression matrix
 **Load your study expression matrix file by filling an axis label to use when plotting expression and the following information:**
 
 1. Enter a description of the file here.
