@@ -1,3 +1,8 @@
+
+**# Please see the Zendesk article [here](https://singlecell.zendesk.com/hc/en-us/articles/360061006151) for the most up-to-date information on creating and sharing annotations in Single Cell Portal**
+
+
+
 # Creating and sharing Single Cell Portal annotations
 
 You can annotate cell populations during or after the creation of a Single Cell Portal study. If a study already exists, anyone who can view the study can directly annotate cell groups using Single Cell Portal tools. Additionally, you can share these new annotations with other portal users. This document provides step-by-step instructions for annotating existing Single Cell Portal studies.
