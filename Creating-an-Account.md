@@ -1,6 +1,6 @@
 
 ***
-# Please see the Zendesk article [here](https://singlecell.zendesk.com/hc/en-us/articles/360060609872-Creating-an-Account) for the most up-to-date information on creating and sharing annotations in Single Cell Portal
+# Please see the Zendesk article [here](https://singlecell.zendesk.com/hc/en-us/articles/360060609872-Creating-an-Account) for the most up-to-date information.
 ***
 ***
 ***
